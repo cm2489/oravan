@@ -70,16 +70,23 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
           chosen so the two cells of a row end at about the same depth (round
           2's newspaper columns split a paragraph and sent the reader back up
           the page; one paragraph per cell left holes beside the long ones):
-          p1 and p2 beside p3, p7 and p4; then p8 beside p9 and p5. The DOM
-          order is the reading order, so every "above" still points to a
-          paragraph read earlier and every "below" to one read later, and the
-          rows keep them true on screen as well: p8's rate limiting (p3) and
-          reading message (p4) stand in the row above it, and p7, the
-          "explained below" of p1, starts lower down, in the cell beside it. */}
+          p1 and p2 beside p3 and p7 (round 4: the two runs are within a line
+          of each other; with p4 under p7 the right cell ran about 225px
+          longer); then p4 on a row of its own, in the left cell; then p8
+          beside p9 and p5. No run of whole paragraphs in this order gives p4
+          a partner of its height, so its row is one cell. The DOM order is
+          the reading order, so every "above" still points to a paragraph read
+          earlier and every "below" to one read later, and the rows keep them
+          true on screen as well: p8's rate limiting (p3) and reading message
+          (p4) stand in rows above it, and p7, the "explained below" of p1,
+          starts lower down, in the cell beside it. p9's "same test as above"
+          is p8, read just before it in the cell beside it: putting p8 in a
+          row above p9 would leave p8, the longest paragraph, alone on a row. */}
       <h1 className="text-h2-loud font-extrabold">{t('title')}</h1>
       <div className="mt-6 space-y-5 xl:grid xl:max-w-[calc(2*var(--container-read)_+_4rem)] xl:grid-cols-2 xl:items-start xl:gap-x-16 xl:gap-y-8 xl:space-y-0">
         <div className={CELL}>{paragraphs.slice(0, 2)}</div>
-        <div className={CELL}>{paragraphs.slice(2, 5)}</div>
+        <div className={CELL}>{paragraphs.slice(2, 4)}</div>
+        <div className={`${CELL} xl:col-span-2 xl:max-w-read`}>{paragraphs.slice(4, 5)}</div>
         <div className={CELL}>{paragraphs.slice(5, 6)}</div>
         <div className={CELL}>{paragraphs.slice(6)}</div>
         {/*

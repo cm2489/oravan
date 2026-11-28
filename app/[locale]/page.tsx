@@ -245,6 +245,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   // In the news: a short list (owner: three items, H16), without the crown's
   // bill, which the week already headlines.
   const news = newsRaw.filter((b) => b.slug !== featureSlug).slice(0, 3);
+  // From lg the news stands in a third beside the specimen only while it is
+  // short enough to end near it: one or two rows. Three run across the full
+  // width instead (see the wrapper below).
+  const newsBeside = news.length > 0 && news.length < 3 && Boolean(specimen);
 
   /*
    * A bill's own calendar date, e.g. "Sep 24, 2026". PINNED TO UTC ON
@@ -783,13 +787,16 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       {/* IN THE NEWS BESIDE THE SPECIMEN (layout pass 2026-11-28): one
           wrapper, two blocks side by side from lg (news a third, specimen two
           thirds), each still its own block with its own AI line; news first in
-          the DOM, as option B orders them. Either alone takes the full width. */}
+          the DOM, as option B orders them. Either alone takes the full width.
+          THREE OR MORE NEWS ROWS (round 4): stacked in a third, three rows
+          ran about 420px past the specimen and left that much blank under
+          it, so the news runs three across the full width as its own row,
+          as it does from md to lg, and the specimen follows at full width.
+          The DOM order is the same either way, and a phone sees no change. */}
       {(news.length > 0 || specimen) && (
         <div
           className={`mx-auto max-w-page px-4 pt-8 md:pt-12 ${
-            news.length > 0 && specimen
-              ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:items-start lg:gap-x-12'
-              : ''
+            newsBeside ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:items-start lg:gap-x-12' : ''
           }`}
         >
           {/* IN THE NEWS (H16): three rows, each saying why it is here, from
@@ -799,8 +806,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               the two headings share one rule weight and one top edge (round
               2); below lg, as before, no rule of its own. */}
           {news.length > 0 && (
-            <div className={`min-w-0 ${specimen ? 'lg:border-t-[1.5px] lg:border-line-strong lg:pt-6' : ''}`}>
-              <NewsLens bills={news} rows stack={Boolean(specimen)} note={aiLine(t('aiNews'))} />
+            <div className={`min-w-0 ${newsBeside ? 'lg:border-t-[1.5px] lg:border-line-strong lg:pt-6' : ''}`}>
+              <NewsLens bills={news} rows stack={newsBeside} note={aiLine(t('aiNews'))} />
             </div>
           )}
 
@@ -810,7 +817,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               since option B (live had it beside the hero). */}
           {specimen && (
             <section
-              className={`min-w-0 ${news.length > 0 ? 'pt-8 lg:pt-0' : ''}`}
+              className={`min-w-0 ${news.length > 0 ? `pt-8${newsBeside ? ' lg:pt-0' : ''}` : ''}`}
               aria-labelledby="specimen-title"
             >
               <div className="border-t-[1.5px] border-line-strong pt-6">

@@ -117,11 +117,16 @@ const POSITION_TERM: Record<VotePosition, GlossaryTermId> = {
 /** The words behind which a card prints the bill page's own sentence. */
 const SETTLED_SENTENCE: ReadonlySet<StatusWord> = new Set(['rejected', 'vetoed', 'agreed']);
 
-/** The first cards when more are folded: from 80rem the list spans both
- *  rows of the shared three-column grid and lays its cards on that grid's
- *  own tracks, so the disclosure can stand in the sixth slot. */
+/** The first cards when more are folded: from 80rem the list is placed on
+ *  rows 1 and 2 of the shared three-column grid, all three columns, and lays
+ *  its cards on that grid's own tracks, so the disclosure can stand in the
+ *  sixth slot. The placement is explicit: auto-placed, a two-row, three-column
+ *  item could not start where the disclosure already holds row 2, column 3,
+ *  so the list fell to rows 3 and 4 and the disclosure stood alone above it
+ *  (round 3). The list's own sixth cell holds no card, so the disclosure,
+ *  later in the DOM and painted over that cell, covers nothing. */
 const FOLD_LIST =
-  'mt-4 grid min-w-0 gap-4 lg:grid-cols-2 xl:col-span-3 xl:row-span-2 xl:mt-0 xl:grid-cols-subgrid xl:grid-rows-subgrid';
+  'mt-4 grid min-w-0 gap-4 lg:grid-cols-2 xl:col-[1/-1] xl:row-[1/3] xl:mt-0 xl:grid-cols-subgrid xl:grid-rows-subgrid';
 
 /** The closed disclosure from 80rem: a framed tile in the sixth slot (column
  *  3, row 2), stretched to the row's height. Open, it takes its own row

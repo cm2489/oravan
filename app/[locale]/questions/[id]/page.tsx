@@ -585,15 +585,16 @@ export default async function MomentPage({
    * "deciding". So reader questions stay in column 1 under "deciding" (row
    * 2), and the list stands beside both. Four is where the two arrangements
    * cross: each item is about 150px, so four or more fill more height than
-   * "deciding" does. At 80rem the list is not sticky and its heading keeps
-   * its own size, as in round 1 (the layout SPEC: at xl nothing on this
-   * page is sticky). Round 2 made it sticky with an h2-size heading, and a
-   * focused "Read + call" then ended a third of a pixel outside the window
-   * at 1280×720 in WebKit (rule 7, tests/question-pages.spec.ts). The likely
-   * reason, worked out on paper and not measured: the 34px × 1.15 heading
-   * moved every link down a fractional 6.6px, and the focus scroll lands
-   * on a whole pixel. The links' scroll margin (below) is there to cover any
-   * fraction a later change brings back.
+   * "deciding" does. At 80rem the list is not sticky (the layout SPEC: at
+   * xl nothing on this page is sticky). Round 2 made it sticky with an
+   * h2-size heading, and a focused "Read + call" then ended a third of a
+   * pixel outside the window at 1280×720 in WebKit (rule 7,
+   * tests/question-pages.spec.ts). The likely reason, worked out on paper
+   * and not measured: the 34px × 1.15 heading moved every link down a
+   * fractional 6.6px, and the focus scroll lands on a whole pixel. The
+   * links' scroll margin (below) is there to cover any fraction a later
+   * change brings back, and the heading, h2-size again from round 4 to
+   * match "deciding", has a whole-pixel line box (RAIL_HEADING below).
    *
    * With no "where it stands", row 4 is what's moved | why, and the closing
    * notes run below. With nothing to sit beside "deciding" (no list and no
@@ -615,6 +616,17 @@ export default async function MomentPage({
    */
   const wide = !panel;
   const hasRail = wide && railItems.length > 0;
+  /* The list's heading beside "deciding" (round 4): the same size, tracking
+   * and look as that heading from 62rem, where the two share a top rule.
+   * text-h2 is 34px from 62rem (3.5vw is past the clamp's ceiling at 992px
+   * and up), so the heading's line box is pinned at a whole 39px (34 × 1.15
+   * is 39.1): the links below it move by whole pixels only, and the rail's
+   * height cap (the window less 2rem) is untouched. The hairline over the
+   * first item goes, as "deciding" has none under its heading; the rest keep
+   * theirs. The component (components/MomentStillOpenRail.tsx) is unchanged. */
+  const RAIL_HEADING =
+    'min-[62rem]:[&_#still-open-rail]:text-h2 min-[62rem]:[&_#still-open-rail]:leading-[39px] ' +
+    'min-[62rem]:[&_#still-open-rail+ul>li:first-child]:border-t-0';
   const longRail = hasRail && railItems.length >= 4;
   const besideDeciding = wide && (hasRail || readerQuestionsFor(id) !== null);
   const hasWhere = Boolean(summaryRevision && !VERBATIM_MODE);
@@ -649,8 +661,8 @@ export default async function MomentPage({
       ? ` ${COL1} ${hasWhere ? 'xl:col-start-2 xl:row-start-6 xl:border-t xl:border-line xl:pt-4' : 'xl:col-span-2 xl:col-start-1 xl:row-start-5'}`
       : '',
   };
-  // The bills' full-width row: the cards run two across and keep their own
-  // height (no stretched blank inside the shorter one).
+  // The bills' full-width row: the cards run two across, each row's two the
+  // same height, their call buttons level at the foot (round 4).
   const billsRow = besideDeciding;
   // On that row, one settled record row stands beside the note under the
   // cards; two or more run two across (see the note above `wide`).
@@ -810,7 +822,7 @@ export default async function MomentPage({
             <div className={place.beside}>
               {hasRail && (
                 <div
-                  className={`hidden min-w-0 min-[62rem]:flex min-[62rem]:max-h-[calc(100dvh-2rem)] min-[62rem]:max-xl:sticky min-[62rem]:max-xl:top-4 min-[62rem]:max-xl:col-start-2 min-[62rem]:max-xl:row-start-1 min-[62rem]:max-xl:row-span-7 min-[62rem]:max-xl:self-start min-[62rem]:[&_a]:scroll-my-3 ${place.rail.trim()}`}
+                  className={`hidden min-w-0 min-[62rem]:flex min-[62rem]:max-h-[calc(100dvh-2rem)] min-[62rem]:max-xl:sticky min-[62rem]:max-xl:top-4 min-[62rem]:max-xl:col-start-2 min-[62rem]:max-xl:row-start-1 min-[62rem]:max-xl:row-span-7 min-[62rem]:max-xl:self-start min-[62rem]:[&_a]:scroll-my-3 ${RAIL_HEADING} ${place.rail.trim()}`}
                 >
                   <MomentStillOpenRail heading={t('moments.stillOpenRailHeading')} items={railItems} />
                 </div>
@@ -860,9 +872,12 @@ export default async function MomentPage({
             </div>
 
             {/* STILL OPEN. One card per row in the reading column; two across
-                on the bills' full-width row (from 80rem, no panel), each card
-                its own height. Authoring order, as data/moments.json lists
-                them, read left then right. */}
+                on the bills' full-width row (from 80rem, no panel), the two
+                cards of a row the same height (round 4: the card is a flex
+                column whose call button sits at its foot, so the buttons line
+                up and the shorter card's extra room falls above its button).
+                Authoring order, as data/moments.json lists them, read left
+                then right. */}
             {openVehicles.length > 0 && (
               <div className="mt-6" data-still-open>
                 {stillOpenHeading && (
@@ -870,7 +885,7 @@ export default async function MomentPage({
                     {t('moments.stillOpenHeading', { count: openVehicles.length })}
                   </h3>
                 )}
-                <div className={`mt-4 grid gap-4${billsRow ? ' xl:grid-cols-2 xl:items-start' : ''}`}>
+                <div className={`mt-4 grid gap-4${billsRow ? ' xl:grid-cols-2' : ''}`}>
                   {openVehicles.map(vehicleCard)}
                 </div>
               </div>
