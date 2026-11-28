@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-11-28T12:55:15.827Z",
+    "fetched_at": "2026-11-28T20:53:31.895Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-11-28T12:55:15.827Z"
+        "checked_at": "2026-11-28T20:53:31.895Z"
       },
       "most_viewed": {
         "status": "error",
         "week": "2026-11-22",
         "week_label": null,
         "entries": 0,
-        "checked_at": "2026-11-28T12:55:15.827Z"
+        "checked_at": "2026-11-28T20:53:31.895Z"
       },
       "leans": {
         "center": {
@@ -238,6 +238,18 @@
           "firstSeen": "2026-11-25",
           "lastSeen": "2026-11-25",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRWRCVXZodnFDVHo4TTZPaTRzSnVzZW9nVkhielliVWRfSk1DTHRtTy1LMXB3cEVUamh1T2JHM3RCMlo2aHpReVZWOWI2ZWNySFczWkVJR05qeTdNbmNnRl83OHU2VEhvUGcwOC1La1ZJajVvV2RSUlBqQ0RjYVN5dENVZ0NSZTk1eWxvOGVRVzl5RXBfS1c1aGp1TnRmUGdnXy1OdDQ4Z1M2VjZXaThxU2VEak5FenpucTVqeEFpODRmejVCa0s1aWVfYlZ5ZkZDWFd6S3JfNU45TEhQMEE?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-11124-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "quiverquant.com",
+          "firstSeen": "2026-11-28",
+          "lastSeen": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORUx6VW91dUJGdGEwY09waG9KTzBoUFJESHRRVU9xcUlFeEphbHQzczd2MzdNUHV0SjlwQ01KSXptTkNRMlZib0lOQUZncDdaSlN0TXNvTXB6TC1uc0F4Y2V6RHJQcUZ6eEc5T3lER2hKWUZ3cWEzTVVwYk9CRXdha1ZucmZmQVNURjJMeGZaOHVmcjhzYWZBTUpaZzVxbFBYX284SGlIYnd6bGxoaE0wVnV0Z2RBQ0EwOF9jYml6Q09XVkx6WUEwSG9BT0F2Z19uZ18tNUlLWkpQUGtKS29HNkhKNFVMaHM2NHZRelg0NjQ4RkFFVVZ4YXdSUlRaRzlkWjJraFhB?oc=5"
         }
       ],
       "mostViewed": null
