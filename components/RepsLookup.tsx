@@ -214,19 +214,22 @@ export function RepsLookup({ initial, legacy, preview, switchboard, continuation
          2026-09-28): SavedZipLookup reads it in the browser and looks it up.
          `?change=1` is the "Change ZIP code" link's way in, so there the
          prompt stays put and the saved ZIP only pre-fills it.
-         From 64rem (layout pass 2026-11-28, round 2): the prompt fills a
-         wide first column, the preview's note stands in a 22rem column
-         beside it, and the ghost cards span both (the preview's own
-         classes, app/[locale]/reps/page.tsx). DOM order: prompt, note,
-         ghosts, as on a phone. */
-      <div className="mt-8 lg:grid lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-x-12">
-        {asking ? (
-          prompt
-        ) : (
-          <SavedZipLookup arrival={currentEntry} onLookup={(entry) => lookup(entry, 'replace', true)}>
-            {prompt}
-          </SavedZipLookup>
-        )}
+         From 64rem (layout pass 2026-11-28, round 4): one three-column
+         grid on the ghost cards' own columns and gap, so the prompt spans
+         the first two cards, the preview's note stands over the third, and
+         the ghosts run all three under them (the preview's own classes,
+         app/[locale]/reps/page.tsx): every edge in the first row is a card
+         edge. DOM order: prompt, note, ghosts, as on a phone. */
+      <div className="mt-8 lg:grid lg:grid-cols-3 lg:gap-x-4">
+        <div className="min-w-0 lg:col-span-2">
+          {asking ? (
+            prompt
+          ) : (
+            <SavedZipLookup arrival={currentEntry} onLookup={(entry) => lookup(entry, 'replace', true)}>
+              {prompt}
+            </SavedZipLookup>
+          )}
+        </div>
         {preview}
       </div>
     );

@@ -30,7 +30,7 @@ export default async function TermsPage({ params }: { params: Promise<{ locale: 
           left; the phone, your data and the law on the right. The split is
           the one round 2's pictures showed ending within a few pixels of
           each other; a cell per paragraph left a hole beside the short ones. */}
-      <h1 className="text-h2-loud font-extrabold">{t('title')}</h1>
+      <h1 className="text-h1-bill font-extrabold">{t('title')}</h1>
       <div className="mt-6 space-y-5 xl:grid xl:max-w-[calc(2*var(--container-read)_+_4rem)] xl:grid-cols-2 xl:items-start xl:gap-x-16 xl:space-y-0">
         <div className="min-w-0 space-y-5">
           {(['p1', 'operator', 'p2', 'p3'] as const).map((p) => (

@@ -82,7 +82,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
           starts lower down, in the cell beside it. p9's "same test as above"
           is p8, read just before it in the cell beside it: putting p8 in a
           row above p9 would leave p8, the longest paragraph, alone on a row. */}
-      <h1 className="text-h2-loud font-extrabold">{t('title')}</h1>
+      <h1 className="text-h1-bill font-extrabold">{t('title')}</h1>
       <div className="mt-6 space-y-5 xl:grid xl:max-w-[calc(2*var(--container-read)_+_4rem)] xl:grid-cols-2 xl:items-start xl:gap-x-16 xl:gap-y-8 xl:space-y-0">
         <div className={CELL}>{paragraphs.slice(0, 2)}</div>
         <div className={CELL}>{paragraphs.slice(2, 4)}</div>
@@ -101,10 +101,13 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
          * across its top at the reading measure, then the services in rows
          * of two, in the order the page names them: Vercel beside Anthropic,
          * then Upstash beside the three short ones (Census, GitHub, Stripe).
+         * It opens on the 3px ink rule the approved pages give a new section
+         * (round 4), so the page's second part reads as its own group; a
+         * phone keeps no rule there, as before.
          */}
         <section
           aria-labelledby="privacy-services"
-          className="min-w-0 space-y-5 pt-4 xl:col-span-2 xl:grid xl:grid-cols-2 xl:items-start xl:gap-x-16 xl:gap-y-8 xl:space-y-0"
+          className="min-w-0 space-y-5 pt-4 xl:col-span-2 xl:border-t-[3px] xl:border-ink xl:grid xl:grid-cols-2 xl:items-start xl:gap-x-16 xl:gap-y-8 xl:space-y-0"
         >
           <div className="min-w-0 space-y-5 xl:col-span-2 xl:max-w-read">
             <h2 id="privacy-services" className="text-h3 font-extrabold">

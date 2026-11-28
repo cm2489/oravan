@@ -72,7 +72,7 @@ export default async function FollowPage({ params }: { params: Promise<{ locale:
     <article className="mx-auto max-w-page px-4 pt-6 pb-12 md:pt-8">
       <div>
         <div className="max-w-read">
-          <h1 className="text-h2-loud font-extrabold">{t('title')}</h1>
+          <h1 className="text-h1-bill font-extrabold">{t('title')}</h1>
           <p className="mt-3 text-lede text-ink-2">{t('intro')}</p>
         </div>
 

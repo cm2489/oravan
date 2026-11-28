@@ -512,8 +512,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 (components/ZipForm.tsx, `inline`), so the figures above hold:
                 EN 676–720, ES 696–740, and with a ZIP saved at worst ES
                 738–782: 13px clear of today's bar (top 795) and 6px clear of a
-                floating bar whose top is at 788. */}
-            <p className="mt-8 max-w-note text-sm">
+                floating bar whose top is at 788.
+                From lg (layout pass 2026-11-28, round 4) it sits with the
+                ZIP group it belongs to, mt-3, rather than floating 32px under
+                it; no phone figure above changes. */}
+            <p className="mt-8 max-w-note text-sm lg:mt-3">
               <RememberLocaleLink
                 href="/"
                 locale={locale === 'es' ? 'en' : 'es'}

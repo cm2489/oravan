@@ -654,8 +654,8 @@ export default async function BillPage({
             the full width from 80rem (it wrapped to five lines when it shared
             the row with the facts), and the record facts sit under it on one
             3px rule in the desk's two tracks: status, citation and sponsor
-            over the reading column; the AI label, the parent question and the
-            official text over the rail. DOM order is the reading and tab
+            over the reading column, with the AI label under them (round 4);
+            the parent question and the official text over the rail. DOM order is the reading and tab
             order (left track, then right). Below 62rem it is one column in
             the same order and looks as it did before the pass. The header's
             first <p> is still the status line. */}
@@ -688,8 +688,8 @@ export default async function BillPage({
                 citation (SY-33) — as its own <p>, so that first <p> is unchanged.
                 Since round 2 of the layout pass (2026-11-28) the rule sits on
                 the facts wrapper above, so it spans both tracks on the desk;
-                the AI mark opens the right track, still directly under the
-                headline it labels. On a phone nothing moved. */}
+                since round 4 the AI mark closes the left track, at the left
+                edge under the headline it labels. On a phone nothing moved. */}
             <div className="min-w-0">
               <p>
                 <Chip tone="status">{t(statusLabelKey)}</Chip>
@@ -747,13 +747,17 @@ export default async function BillPage({
                   })}
                 </p>
               )}
-            </div>
-            <div className="min-w-0">
+              {/* The AI mark closes the left track (2026-11-28, round 4): on
+                  the left edge with the headline's facts, under the headline it
+                  labels, in the same DOM place it held before the layout pass,
+                  so a phone reads status, sponsor, AI label as it always did. */}
               {hasDecode && (
-                <Chip tone="ai" marker={t('bill.aiMarker')} className="mt-2 min-[62rem]:mt-0">
+                <Chip tone="ai" marker={t('bill.aiMarker')} className="mt-2">
                   {t('bill.aiLabel')}
                 </Chip>
               )}
+            </div>
+            <div className="min-w-0">
               {/* PART OF A BIGGER QUESTION (repositioning spec §7.2). Until now
                   a bill page said nothing about the Moment it is a vehicle of —
                   the link existed in one direction only. It lands here, after
@@ -1032,9 +1036,14 @@ export default async function BillPage({
               stamp straddles its closing rule and certifies the dates inside
               it — and it is the only place the sync date is printed. */}
           <section aria-labelledby="journey-h" className="relative min-[62rem]:col-start-1">
-            <h2 id="journey-h" className="text-h3 font-extrabold text-ink">
-              {t('bill.sec.journey')}
-            </h2>
+            {/* On the desk it opens the way "In plain words" does: the 3px rule
+                and the h2 size, so the reading column has one section
+                treatment (round 4). A phone keeps the smaller, unruled head. */}
+            <div className="min-[62rem]:border-t-[3px] min-[62rem]:border-ink min-[62rem]:pt-4">
+              <h2 id="journey-h" className="text-h3 font-extrabold text-ink min-[62rem]:text-h2">
+                {t('bill.sec.journey')}
+              </h2>
+            </div>
             <div
               role="group"
               aria-label={t('bill.trackerLabel')}

@@ -122,7 +122,7 @@ export default async function McpPage({ params }: { params: Promise<{ locale: st
           the tools note's "citation envelope below" is the envelope section,
           a row under the tools; "shown below" (envelope) has its quotes
           under it in the same cell. */}
-      <h1 className="text-h2-loud font-extrabold">{t('title')}</h1>
+      <h1 className="text-h1-bill font-extrabold">{t('title')}</h1>
 
       <div className={SECTIONS}>
         {/* Row 1, left: the intro (its first cell from 80rem). */}

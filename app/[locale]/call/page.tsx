@@ -144,9 +144,14 @@ export default async function CallHubPage({ params }: { params: Promise<{ locale
           (not sticky: three members' cards can run taller than a laptop
           window, and a sticky box would keep its last links below the fold),
           and the list's own container query drops it to two across.
-          With no ZIP the empty wrapper is hidden, so it adds no gap. */}
+          With no ZIP the empty wrapper is hidden, so it adds no gap.
+          From lg the week opens on the 3px ink rule the approved pages give
+          their sections (round 4). */}
       <div className="mt-8 grid gap-12 xl:has-[[data-call-reach]]:grid-cols-[minmax(0,1fr)_22rem] xl:has-[[data-call-reach]]:items-start">
-        <section aria-labelledby="week-h" className="@container min-w-0">
+        <section
+          aria-labelledby="week-h"
+          className="@container min-w-0 lg:border-t-[3px] lg:border-ink lg:pt-4"
+        >
           <div className="lg:flex lg:flex-wrap lg:items-baseline lg:gap-x-4">
             <h2 id="week-h" className="text-h2 font-extrabold text-ink">
               {t('weekTitle')}
@@ -255,7 +260,11 @@ export default async function CallHubPage({ params }: { params: Promise<{ locale
                       )}
                     </p>
                     {liveChamber && <CallHubRouting chamber={liveChamber} />}
-                    <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-3">
+                    {/* Under its own record line, not pinned to the row's foot
+                        (round 4): each bill reads as one tight group, and a
+                        long record sentence in one card no longer opens a
+                        blank above the others' buttons. */}
+                    <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-3">
                       {/* "Read + call" opens the bill AT its call panel, the
                           same deep link Big Question cards use (SY-10). */}
                       <Link

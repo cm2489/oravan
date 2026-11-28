@@ -95,7 +95,7 @@ export default async function GlossaryPage({ params }: { params: Promise<{ local
           columns); the intro, with the AI label, stays first in the DOM. */}
       <div className="lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-16">
         <div className="max-w-read min-w-0">
-          <h1 className="text-h2-loud font-extrabold">{t('title')}</h1>
+          <h1 className="text-h1-bill font-extrabold">{t('title')}</h1>
           <p className="mt-3 text-lede text-ink-2">{t('intro')}</p>
           <p className="mt-3 text-sm text-ink-2">{t('scopeNote')}</p>
           {/* The AI label, above the first definition, and where it is made
