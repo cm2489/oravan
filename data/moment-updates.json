@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-11-28T12:55:17.346Z"
+    "generated_at": "2026-11-28T21:46:02.184Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1280,6 +1280,80 @@
           "updates:+2"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_59df79e6",
+        "generated_at": "2026-11-28T21:46:08.564Z",
+        "as_of_day": "2026-11-28",
+        "text": {
+          "en": "The latest action in the official record on these measures is dated November 19, 2026.",
+          "es": "La última acción del registro oficial sobre estas medidas es del 19 de noviembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hconres-93-119": "floor_vote",
+            "hconres-89-119": "floor_vote",
+            "hconres-86-119": "passed_chamber",
+            "sjres-185-119": "floor_vote",
+            "sjres-200-119": "committee",
+            "sjres-211-119": "committee",
+            "sjres-180-119": "floor_vote",
+            "sjres-181-119": "floor_vote",
+            "sjres-172-119": "floor_vote",
+            "hconres-38-119": "floor_vote"
+          },
+          "vehicle_status_keys": {
+            "hconres-93-119": "rejected",
+            "hconres-89-119": "rejected",
+            "hconres-86-119": "adopted",
+            "sjres-185-119": "floor_activity",
+            "sjres-200-119": "committee",
+            "sjres-211-119": "committee",
+            "sjres-180-119": "floor_activity",
+            "sjres-181-119": "floor_activity",
+            "sjres-172-119": "floor_activity",
+            "hconres-38-119": "rejected"
+          },
+          "update_ids": [
+            "u_51f964da",
+            "u_d8ec3f89",
+            "u_9b0d169e"
+          ],
+          "roll_calls": [
+            "s-119-2-269"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-199",
+            "h-119-2-282",
+            "h-119-2-307",
+            "h-119-2-85",
+            "s-119-2-129",
+            "s-119-2-174",
+            "s-119-2-184",
+            "s-119-2-192",
+            "s-119-2-207",
+            "s-119-2-216",
+            "s-119-2-244",
+            "s-119-2-269"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/93",
+            "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/89",
+            "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/86",
+            "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/185",
+            "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/200",
+            "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/211",
+            "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/180",
+            "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/181",
+            "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/172",
+            "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/38",
+            "https://www.congress.gov/crs-report/R42699"
+          ]
+        },
+        "changed_because": [
+          "reanchor:7d"
+        ],
+        "model": "record-only"
       }
     ],
     "summary_attempts": {
@@ -2388,13 +2462,13 @@
     ],
     "summary_revisions": [],
     "summary_attempts": {
-      "day": "2026-11-27",
+      "day": "2026-11-28",
       "count": 1
     },
     "summary_refusals": {
-      "count": 4,
-      "day": "2026-11-27",
-      "reason": "es: the English and the Spanish state different numbers — only in the English: 19; only in the Spanish: none"
+      "count": 5,
+      "day": "2026-11-28",
+      "reason": "en: absence claim \"no other action\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; es: absence claim \"no muestra otra acción\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing ha…"
     }
   },
   "permitting-reviews-for-energy-and-building-projects": {
