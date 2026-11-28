@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-11-28T20:53:31.895Z",
+    "fetched_at": "2026-11-28T21:33:03.997Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-11-28T20:53:31.895Z"
+        "checked_at": "2026-11-28T21:33:03.997Z"
       },
       "most_viewed": {
         "status": "error",
         "week": "2026-11-22",
         "week_label": null,
         "entries": 0,
-        "checked_at": "2026-11-28T20:53:31.895Z"
+        "checked_at": "2026-11-28T21:33:03.997Z"
       },
       "leans": {
         "center": {
@@ -270,6 +270,18 @@
         "lastSeen": "2026-11-16",
         "lastWeek": "2026-11-08"
       }
+    },
+    "hr-1479-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "indiatribune.com",
+          "firstSeen": "2026-11-28",
+          "lastSeen": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ucVhra0NLTldZcWF1UVdHTEJJSkVmcnowQkxZZ3BSUjBrTFhCU2s5WDRuQjhvUVFhUzItWTM2alpJMV9rRUN0YnpIcGwxaWtObTdiLVUwamJlMmhQY2Z5U0REdXY5RmFPQ1RYdFB1SHFiLTlzaWdwb3g5TlBuZEE?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-1520-119": {
       "outlets7d": [],
@@ -1364,6 +1376,19 @@
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcnB4R0dEZUVYZk5WRVljTFFXWUtodXBabldReUZuc3FVRVZtc1dkZU1zNGdvQVBmS3J6MWdSTGxTYjN5QzBfcnhtZFl5UW1QejNIanZrY05PQnVxSURVYV8yYzZ6SU42cjhtREdvSmE2WUpEc3FFckFMN18yUGJDVnJLMDRKbzFMb3g0SWhmRTdpQnowc3ZrbDl6OVNQclRzck40MVVyeGNXTXhjZXFQeDJ3OXBjZ3l3R2NuTG9OZHZ1eDlCV3V0djZzaDM?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "s-4513-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-11-28",
+          "lastSeen": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPem9aUmZhTnFHaG41anRiM3lUYzlkWFptNEhSc05ZLUNLQTNoc05VSXVZeFJ6OThZMnhwcWR1ZFRCeHJVTGEyWjg2YkpTQ01IV1l3ZXB0YWVWdnZFLXV2QVVob24xWWVqRC1McGNsd0hCdTE1LXVkUlc3cWllMWdFUNIBhgFBVV95cUxPMjJzUkdDaHphc1FTdWFaMzJoeV9hY0xSMnJoamVWMGd2YnFRRFd3Rzd5NGQ5SWV5anRfT3J0OHNndGt3eEdlT09yWEdYRDNJczdLVXAyWk1VOW54d3UwOXU2NGpnQnoyS3dyTHJwTHp2el9lMlZUQm9xSFhJMFc3dkRZWTQ4dw?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "s-4579-119": {
