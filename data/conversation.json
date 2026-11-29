@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-11-29T10:15:55.203Z",
+    "fetched_at": "2026-11-29T19:12:00.923Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-11-29T10:15:55.203Z"
+        "checked_at": "2026-11-29T19:12:00.923Z"
       },
       "most_viewed": {
         "status": "error",
         "week": "2026-11-22",
         "week_label": null,
         "entries": 0,
-        "checked_at": "2026-11-29T10:15:55.203Z"
+        "checked_at": "2026-11-29T19:12:00.923Z"
       },
       "leans": {
         "center": {
@@ -357,6 +357,18 @@
           "firstSeen": "2026-11-29",
           "lastSeen": "2026-11-29",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYUhPSjN2MFpLWFJobGtPcVdFaElXQ3RHdzdnUVhHcHctU3BTODA1TmdKM1VsQVE4Mi13YnhsREZGclZIM2JaQ2FoR3ZqajJhSDR5MkZ6UFFqRTUtVFJmZEcwcE9wSklyRFluM0RGdDgtUHAyNXp6a3BxUmlsWVFZR0k3Qkd0TF9zRXZ6UjduZGRUQVJGSnJIbFBqeVpKOEZ5V1VrT2taeHdfdDZ5aVhUd0l6cGJBODM0REc4Y19sZkVLV05mU3B0aHVrdC05TVVGQnJBa2lwWERJeGE3d04xeFYtb0UyVjVyYkdIUw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-20-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "legis1.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nNWtmT0tMdTJEaW5keDY0azhXMnNoNjNBLWp5bXhkM1JSNC1LYWhEel96bko4TTE5eENsWHdlM1dBNFJCMGZsNVhRU0otRXRwQjFWNXRCSGxTdXNwb1lROFJKRnNKcG9qOEFENXJOblZ5c3FvdUpYUjZxbw?oc=5"
         }
       ],
       "mostViewed": null
@@ -1024,7 +1036,14 @@
     },
     "hr-9237-119": {
       "outlets7d": [],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "ledgertranscript.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaEI4MDRBRWtPMnVVUUc3X2tvM3V5M1VFTnpPdHVUOXRWQTUzVTFMcU94cXJVbGtBVDU3MnlBS3kxQzJJUm1fOWdVSDNkSl9VTGptUEFTM2hHYXEwN0V3ZTVFV0ZQVmRqclJidEZNYXVrWmlJTGNfd2FYaHA5Qlo1RTdPODY?oc=5"
+        }
+      ],
       "mostViewed": {
         "weeksOnList": 2,
         "lastRank": 5,
