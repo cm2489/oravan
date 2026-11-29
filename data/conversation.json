@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-11-29T19:12:00.923Z",
+    "fetched_at": "2026-11-29T21:29:35.992Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-11-29T19:12:00.923Z"
+        "checked_at": "2026-11-29T21:29:35.992Z"
       },
       "most_viewed": {
         "status": "error",
         "week": "2026-11-22",
         "week_label": null,
         "entries": 0,
-        "checked_at": "2026-11-29T19:12:00.923Z"
+        "checked_at": "2026-11-29T21:29:35.992Z"
       },
       "leans": {
         "center": {
@@ -190,6 +190,18 @@
       ],
       "mostViewed": null
     },
+    "hjres-19-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "timesofindia.indiatimes.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTFQ1Q3hqYzk0d0xrTlhUY1BvUldqZ21XTXV5aklaWHY5ZWdhalFiNXpMUk9qUjR4RmlNOGZoQ2I5SWZna0FOUGJGNmZ1ZWg0S2NocThmT2hrX3JuRXNhRnBtLVdmUEVQY1liLTh5TWRwLU92M2RuV0NQeWpMMExQd3hralAxUDRiV2xDTFNrbFRfZnpFbnpOS3doazI4VUFTSmZ0Q2xhQ3diR3NLellxN3BLYnk3UWhYWWpNUTB1TkVTWmQzaXJvRzZ5VUIyTG95SjRUOEpOWF9PeHRGTldmanhwX3hRQmlLMXhfS0trMy0yTG_SAfgBQVVfeXFMUEJfLTVCbEd5MXZWbFdKUXNXd1BwVFh2cVRpY2FQYVByRS0tcGpXbjlFOWZBM3Z6QWM5MWJOWklKM2Q0TTA0Ql9UQ0drVHpEd3dFSWFNSlpGd3VnQXU1RUI3R2Itbzgwd21mNmRpRDZ1QUViTzI2RS0yT3FlTjQ3a1RqY0JWZnVXeE9PMllsdmxUTXQtODltaE16NFV4bk9yOGZtdlBPT1BURHRTeWkxc3ZHOVJWUTI4eDFmcDRCbzQ5M0htQUEwNm9oQXZvTUZ2TG1MNFl5ckpxbGZQRmVHM3dKRXBXWjVDN1FzcWJKbG8xVzZ2UHcwZGQ?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-1-119": {
       "outlets7d": [],
       "unratedOutlets7d": [],
@@ -323,6 +335,12 @@
           "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOHZfLUotVzJ1OFZLTzd5d08yOS11b2Fwb1EzNWJ1bXBCTnowX3hRZ2FXRGM2Y1BBS0lEdGd4cTNTZUh1T2RTMmxaRjgyMVpMbmgzaTEtN3BLcWxRaVZuOFNLWGRNUk9HM3ZJZVNjZkxkUWtpWG8talB3ZmdQdXJyLXNxWHJGQzVneTVaTFotbHdlOWZhT1Jwc2JWS0ZWcTNMQlVqLTlBQ0JpVEtWZlpyaWlPS1ROT1pVZ0NaZmJoQWEyYU8zLUs0N1YzeFctMkxLem1FUGQtSlFxYVFVTlA4Vi1CUVppQmwwR1RZbVpna0M3Vi1YTmRRWGJOaGZnV2dNSWYzWkk5TjFtX3ZnT25ZbXF4WjA3SWs?oc=5"
         },
         {
+          "domain": "moneycontrol.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON19UbTBRQy1VUl9lN2JBR1R0M3VrcEtMZV95OElSb1J5eG5QYk1zVHBuSTRNUnp1SGJOQlYyVTE2LVNYTUM4ejhSeU1aeEMwc0ZSWVJpNS1Ha3VfOWh5VXYtNjAtOUtURFBGR1FhWjZmUjkzN3BwbFhJZVZNMWFlaTM3LURFc1BORUpBSzV6NGZOMjA3eWR6SjRqX1pMNFdCTi05NVpaS1RnLWN1d0lQc3RuSFdkTGtMeW44RmNuMXJCcE9wYURMQzA5NFFqT1d3QjJUS0YwajMyaHFBa0lmWXdkNl9rMzhmbEZscm92R2d0MkJFT01r?oc=5"
+        },
+        {
           "domain": "newindianexpress.com",
           "firstSeen": "2026-11-29",
           "lastSeen": "2026-11-29",
@@ -357,6 +375,12 @@
           "firstSeen": "2026-11-29",
           "lastSeen": "2026-11-29",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYUhPSjN2MFpLWFJobGtPcVdFaElXQ3RHdzdnUVhHcHctU3BTODA1TmdKM1VsQVE4Mi13YnhsREZGclZIM2JaQ2FoR3ZqajJhSDR5MkZ6UFFqRTUtVFJmZEcwcE9wSklyRFluM0RGdDgtUHAyNXp6a3BxUmlsWVFZR0k3Qkd0TF9zRXZ6UjduZGRUQVJGSnJIbFBqeVpKOEZ5V1VrT2taeHdfdDZ5aVhUd0l6cGJBODM0REc4Y19sZkVLV05mU3B0aHVrdC05TVVGQnJBa2lwWERJeGE3d04xeFYtb0UyVjVyYkdIUw?oc=5"
+        },
+        {
+          "domain": "theweek.in",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1hPSXVuWFEzZm84SkgxUGdQUFR0QWh3SDJfLU1leW1kMUNmdkV3MWs2TEtPSml5RkxBSmlvS01veHdOSjBCaGktOVpjSXVEUVIzc2xRZW1pNkVFN21NZ2Y5V1NETkZQcmJCdG1yVk9sWlRVaDV5OXhHaG01c2NMMnE4ZENjT250X3NFc3BkODFwRXloeDN4Qi1qWWloTXpQWHBBaGdHTVhSNFMwOENmWGFB0gGyAUFVX3lxTE4zWE9JdW5YUTNmbzhKSDFQZ1BQVHRBaHdIMl8tTWV5bWQxQ2Z2RXcxazZMS09KaXlGTEFKaW9LTW94d05KMEJoaS05WmNJdURRUjNzbFFlbWk2RUU3bU1nZjlXU0RORlByYkJ0bXJWT2xaVFVoNXk5eEdobTVzY0wycThkQ2NPbnRfc0VzcGQ4MXBFeWh4M3hCLWpZaWhNelBYcEFoZ0dNWFI0UzA4Q2ZYYUE?oc=5"
         }
       ],
       "mostViewed": null
@@ -788,6 +812,18 @@
       ],
       "mostViewed": null
     },
+    "hr-7375-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "morungexpress.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkdVVFVPd2lCcVBOakNmRmthalZVOGJZaXpCMnFHYlRzSjk1cEZhTkJCN1lXZEtBN3JoU0tNR1RsRGFEUVUwY3hkekxybzFNSnp3Uld6NWVrWlJFUHBGTUlJcTNZbnI1Y0ZMX3BjaDZqNUx2TVlWVHVnaDlxbEFNb0ZjMzg3SlViVU9DVjN5Y1RQb2x3TTQ1V3oyRmttSjZTQS1rZjhxa18wdU1ITGp6Vg?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-7567-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -840,6 +876,19 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREpGdUVneEhJd0w2OXNtRl9QOGJZUnVCcUxTZEVZREdkZW9rQURtS2x1WXg0eXd4RVRkRGJldGYzZTFodjBMWndNX3RyeXZrV2xIaE5wWXU0S1d6dGdZNDdQd0pPT3Z4Q3EwRzRHTGhGYXZqajYwdG5CZ3BmNFFsV2FCRGhqUGJOT2xPbjduSnVpMUtTMko4eE1EZ3otZ2dlVGtz?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-808-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://thehill.com/homenews/house/6247295-ro-hanna-trades-more-stocks-than-anyone-in-congress/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-8170-119": {
