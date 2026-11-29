@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-11-29T02:00:16.034Z",
+    "fetched_at": "2026-11-29T03:21:09.957Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-11-29T02:00:16.034Z"
+        "checked_at": "2026-11-29T03:21:09.957Z"
       },
       "most_viewed": {
         "status": "error",
         "week": "2026-11-22",
         "week_label": null,
         "entries": 0,
-        "checked_at": "2026-11-29T02:00:16.034Z"
+        "checked_at": "2026-11-29T03:21:09.957Z"
       },
       "leans": {
         "center": {
@@ -310,6 +310,18 @@
         }
       ],
       "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hr-2072-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "goodmenproject.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFN3OUZtZEZ6dTBHX1BLN05fai1OUzhJVktrM3plblB2ZWVHX0lkekFnWmxQLUdsbC1HZVJ5RnlyZDVhV1lWeE1aRlhFNFNpZmdWWURNYWpKTERqTlRjSVFJWUhhTk1BQ2RvSHFmRjhCNklJS0dJOVRRbHBnNmxTR3ZLRFl1MUtwdWlXZk1SZWJzeVRPM1lacmdlQmxoNS1HcEFudlFCaTZXb2sxeFE?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-2102-119": {
