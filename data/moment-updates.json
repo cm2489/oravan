@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-11-28T21:46:02.184Z"
+    "generated_at": "2026-11-29T10:15:56.988Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1414,43 +1414,6 @@
           "source_system": "House floor actions"
         },
         "ai": true
-      },
-      {
-        "id": "u_c9918aa9",
-        "class": "press_cluster",
-        "vehicle": "s-4668-119",
-        "day": "2026-09-29",
-        "occurred_at": "2026-09-29",
-        "occurred_precision": "day",
-        "recorded_at": "2026-09-29T19:50:53.562Z",
-        "text": {
-          "en": "ABC News, Oann, and Reason published coverage of S. 4668.",
-          "es": "ABC News, Oann y Reason publicaron cobertura sobre S. 4668."
-        },
-        "source": {
-          "kind": "press",
-          "refs": [
-            "https://abcnews.com/Politics/trump-celebrates-senate-passage-legislation-overhaul-college-sports/story?id=136851143",
-            "https://www.oann.com/newsroom/senate-overwhelmingly-passes-protect-college-sports-act-with-bipartisan-support/",
-            "https://reason.com/2026/09/29/the-protect-college-sports-act-passed-the-senate-it-faces-a-tougher-road-in-the-house-and-in-the-courts/"
-          ],
-          "outlets": [
-            "abcnews.go.com",
-            "oann.com",
-            "reason.com"
-          ],
-          "outlet_names": [
-            "ABC News",
-            "Oann",
-            "Reason"
-          ],
-          "lean_set": [
-            "left",
-            "right"
-          ]
-        },
-        "record": null,
-        "ai": true
       }
     ],
     "summary_revisions": [
@@ -1878,9 +1841,7 @@
           "vehicle_status_keys": {
             "s-4668-119": "passed_chamber"
           },
-          "update_ids": [
-            "u_c9918aa9"
-          ],
+          "update_ids": [],
           "roll_calls": [
             "s-119-2-250",
             "s-119-2-249",
@@ -1934,8 +1895,7 @@
           },
           "update_ids": [
             "u_9f7caf03",
-            "u_c46f6482",
-            "u_c9918aa9"
+            "u_c46f6482"
           ],
           "roll_calls": [
             "s-119-2-250",
@@ -1987,8 +1947,7 @@
           },
           "update_ids": [
             "u_9f7caf03",
-            "u_c46f6482",
-            "u_c9918aa9"
+            "u_c46f6482"
           ],
           "roll_calls": [],
           "roll_calls_on_record": [

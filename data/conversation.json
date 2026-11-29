@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-11-29T03:21:09.957Z",
+    "fetched_at": "2026-11-29T10:15:55.203Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-11-29T03:21:09.957Z"
+        "checked_at": "2026-11-29T10:15:55.203Z"
       },
       "most_viewed": {
         "status": "error",
         "week": "2026-11-22",
         "week_label": null,
         "entries": 0,
-        "checked_at": "2026-11-29T03:21:09.957Z"
+        "checked_at": "2026-11-29T10:15:55.203Z"
       },
       "leans": {
         "center": {
@@ -309,7 +309,56 @@
           "url": "https://www.politico.com/live-updates/2026/11/23/congress/bloc-deciding-whether-to-act-like-one-01180251"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "indiatoday.in",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRko2ZmN2a3dTMnJEM25icENsNm5hRnk0U3RLeGRqTDBqZHJYeEQ1XzZwOWN0c25qblRONUZSNGMzVkhTalF6VmRpNk03cWtDTk9NbWNoSUN3am92SWdkOEdSSjRPd19PRlNkSkh5SUdRdS05VFhXZDZKclBhclNNMkdJek5RTkR5Nm9paTZGNnpyUWpQYU9wQTZRTmFRbFJhWmlOSXgzUFNLNFNQc2dtV0xqWjFPMDhNSmNzYXZFZXRFMk1JQm5icHJaTWpoVjZmUGl0Yy1fOGl4c0tXaWh4RdIB5gFBVV95cUxQa1FReXNLa1RDX0E2c1Rfd2dSelJMekxEa3VZNjNFY0RKcHBwU3g5dVhfMU9aRDhxOUFXa3pROGdUTDJaQUQ2ZlFTQUhGRmtRV2VzeS13YXJIZ0R6cUhLS0puZ2djMkVjam4wRFZtaWJBQ1BFd1QtbWZqSjlMMTJUT19iMWZ5X25FdFpoXzBnYXVDYXNqUnZ2N3lNY2pRZU9fR3FRTG9hazZrLTZfb3hnc2lCaVFnMGpUNUUtTlN4SWxLUU0zZU02azBTWXhLQkFzRURmVG03YXJ0dElUV2ZFOGdSdXJUQQ?oc=5"
+        },
+        {
+          "domain": "maktoobmedia.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOHZfLUotVzJ1OFZLTzd5d08yOS11b2Fwb1EzNWJ1bXBCTnowX3hRZ2FXRGM2Y1BBS0lEdGd4cTNTZUh1T2RTMmxaRjgyMVpMbmgzaTEtN3BLcWxRaVZuOFNLWGRNUk9HM3ZJZVNjZkxkUWtpWG8talB3ZmdQdXJyLXNxWHJGQzVneTVaTFotbHdlOWZhT1Jwc2JWS0ZWcTNMQlVqLTlBQ0JpVEtWZlpyaWlPS1ROT1pVZ0NaZmJoQWEyYU8zLUs0N1YzeFctMkxLem1FUGQtSlFxYVFVTlA4Vi1CUVppQmwwR1RZbVpna0M3Vi1YTmRRWGJOaGZnV2dNSWYzWkk5TjFtX3ZnT25ZbXF4WjA3SWs?oc=5"
+        },
+        {
+          "domain": "newindianexpress.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdENZTzNnWEZ1eU9kZDNtTFFzLWJYSVJkSGlFT1U1RFNJb3VzVVM1TGJfWFFwdURUbWNabkV0QWptNk0yM251b1h0VUY1cF9yM08wRXZ2OVJjcHVfSWw0ZGFVWDdmRndPNVFxS0tDeWk4cnUxRm1mVGY3MnlXbjRnNEZ6UlZnN1VMX1Z6SUlSUm1pUWV2NWJCWGlabVdjUThOTGZKNTAyZjZDY3lhYlZzWktFMVA3bk8zTklheEFBYzN1VVVXdWU1b0FFMDhCMTYwMURCYWpQdXd4Vlkt0gHqAUFVX3lxTE5qd3FLNnNldjlNa0NJUmRIR1lUM1lORktoeV85R2pYX0ZMUTEwZWRKNXQ4Y1huc0doYTI3ck1MZDZoZlVzSng1MmctdURPZG5yZkFHXzJGNy02MHRBMHBwbno2UWhhakQ2ekFyRjA3SEItcFg5N0xWWUlxTFB5WjhEN1Z5MnBWYW83ZEdlUHNuZVlRM1ZVczkzUndDYTZPLVNjbGoweWk4NDU0eHJIUllsN3pHMm1iYjRPU0llR2ZiOUVLV2YzQUs0eUc2RENXd2xvYklNWXN4UGkxQVNQXzUtZloxRUhqZ2Rydw?oc=5"
+        },
+        {
+          "domain": "openthemagazine.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR1JJQklUQmlHb0lESDBEb0p3dUxCUHJCb3VJbnh6VWdBWU9hOXhRME9aWm5sU1J5WEFWcXBRd2ZLMkxHN1ZSOVh3aldUREdJVzhabGN1OFFTX0NGTFlINEl5N0VNRTl2ZVhOa0RSY2lIQXBiTElhUzM5Z1RIR2lfOEdmU0JpSVZ3SjFxSHN4Vm45ZXNsOG1TYXhKYTVrSVhGU0lpM2F6UUhNelE0Yl84Z1EyTnJ4Q0UxdzlGWEFyNA?oc=5"
+        },
+        {
+          "domain": "telegraphindia.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWDJsZGgtNUNlRkpqa2t2Q2U3amNRc3NDNlh4eWc0aUpwOWpkVFlrLWRYVGh0WGF6N0dkWWFUZDJzR1RIcVl6MGhJVTdRUVh6dVdGblhqT0Qta24yeWFlelhkVXNFLTNuMTB4aWxGOXVwR3VoOVNpTjNSaDM5OTdxWWxYSzBrXzJsbDdQNWdJb1hMU215REMxNzdDampuVkR5a0wyUndUTTNpSFlLUHNTSlIzVVd3Z3p4WHE5QVpYRzB5SG85bTlqRVhjYlR3NW1pWk11NVBR0gHbAUFVX3lxTE9tVHJqM2ZCYVNSVEhUdE9HYTFwUFB1dXVwcWxyZFBjWWVRaTdSQWlKdTRzOGV6WFE2X05hTXVZXzYzYkNJM3FhalJ5VzJlQ1hBRWtzdzJRRkIyZkp3RTlyWjhSdG05WGVaNHA2V0FFOEM0R295cXBYSHo5Z0JjY2VrVzZjd2dyM2NpbUpXTzZoaDFUNTcyV0ZUWTBlZjV1clZnYkdKOHQzYjhqcjRJYzBaS1owLVo4c0JVbHlrb1Q1eWF1UXBzQjRabkg3eElGa2NJQ0NFVVJCNVYwYw?oc=5"
+        },
+        {
+          "domain": "thehindu.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRUp1V2E2Zkk1Q3pDT01KN21PZFN0SXpHT3NDM0prU3NMQVZvVHFsZXBxcEFXU1N5SWdVVmo3bGc1dHlqVkhuRGNHQVA2ZFJSQU81Yk13cVB3OGs4NThOQU9aWE43Tm9pb0ppbGdwbGxaZU1aNWpmOGU2anVmVFRyS0NiQlhmbmhJcUpCNUhoVUpKWjh5RGVER1VPQVE5em8tRmdjZXN6dGFJWlhxZVg0ZDRJSUxEMDhqbmQtZ1Z3T2xFZjJnOGVWU3ZhWkhqYjFVWXZzS1ZRa1N1R0Q20gHjAUFVX3lxTFB2bnNNaFlVaC1HaWFQOUtRQ001QlJCSFVMaG9hRm1wMGZEODd0MUZjRktrejFQSzdoR0xCb3BLb0ZDTEo0Qkg1dHRQOEl4Q2VlY1FQTkJ5OGd4OHhFY0daRm5PX0RjdVpFN1hENGNIa3c5UlY1enhuM3o3alhmejBHVFMzekFBYUpBcnQwT2s2aDBZV3BqQnZxS0ZRMVNhaTN0NG5vUkplMXVZbXVPMDVVR2VqRGZadE9PampaSUFNNHBSZnl1bk9GUFZFZFgzQnRSTUQ5MzJjZG1iakVPa0N1QkEw?oc=5"
+        },
+        {
+          "domain": "thenewsminute.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTB5MEw2U0NQbzYzY1llbDd6dXFwSUdyQk9WTjJldVhKS3dXN2lQR1M0X2ZuM1VNYUQwT2tLc1BDb05iemNFS0YyTWpjb19lSDE3OUdEVnY4dUJSLUtsUWRfWVR4S2kzQnplRXpwUXVDWUNPRFJJVWE3a2tKQ1cwUFhqeVIxR2JNSllMbXZ2akxXZzlkdHNkcVNnTVpFRFNReDlxWHZuVmJLUE14TzhxakExRGx5clRGdmt5NkZqRVVPLTdaUjREQWNB?oc=5"
+        },
+        {
+          "domain": "thesouthfirst.com",
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYUhPSjN2MFpLWFJobGtPcVdFaElXQ3RHdzdnUVhHcHctU3BTODA1TmdKM1VsQVE4Mi13YnhsREZGclZIM2JaQ2FoR3ZqajJhSDR5MkZ6UFFqRTUtVFJmZEcwcE9wSklyRFluM0RGdDgtUHAyNXp6a3BxUmlsWVFZR0k3Qkd0TF9zRXZ6UjduZGRUQVJGSnJIbFBqeVpKOEZ5V1VrT2taeHdfdDZ5aVhUd0l6cGJBODM0REc4Y19sZkVLV05mU3B0aHVrdC05TVVGQnJBa2lwWERJeGE3d04xeFYtb0UyVjVyYkdIUw?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-2072-119": {
