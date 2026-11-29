@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-11-29T10:15:56.988Z"
+    "generated_at": "2026-11-29T21:46:17.239Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2419,15 +2419,43 @@
         "ai": false
       }
     ],
-    "summary_revisions": [],
+    "summary_revisions": [
+      {
+        "id": "s_d2854f50",
+        "generated_at": "2026-11-29T21:46:22.624Z",
+        "as_of_day": "2026-11-29",
+        "text": {
+          "en": "On November 19, 2026, the Senate Committee on Agriculture, Nutrition, and Forestry was discharged from S. 4035 by unanimous consent. The same day, the Senate passed S. 4035 with an amendment by voice vote. On November 20, 2026, S. 4035 was received in the House. It was then held at the desk. The Senate action came without a recorded roll call, and the measure now sits in the House after passing one chamber.",
+          "es": "El 19 de noviembre de 2026, el Comité de Agricultura, Nutrición y Silvicultura del Senado fue relevado de S. 4035 por consentimiento unánime. Ese mismo día, el Senado aprobó S. 4035 con una enmienda por votación a viva voz. El 20 de noviembre de 2026, S. 4035 fue recibido en la Cámara de Representantes. Después quedó retenido en el escritorio. La medida está ahora en la Cámara de Representantes tras ser aprobada por una cámara."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4035-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "s-4035-119": "passed_chamber"
+          },
+          "update_ids": [
+            "u_a5ac32ce",
+            "u_d9566cfd",
+            "u_1ead1297",
+            "u_4ff91e7e"
+          ],
+          "roll_calls": [],
+          "roll_calls_on_record": [],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
+          ]
+        },
+        "changed_because": [
+          "first-summary"
+        ],
+        "model": "claude-sonnet-5-5"
+      }
+    ],
     "summary_attempts": {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "count": 1
-    },
-    "summary_refusals": {
-      "count": 5,
-      "day": "2026-11-28",
-      "reason": "en: absence claim \"no other action\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; es: absence claim \"no muestra otra acción\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing ha…"
     }
   },
   "permitting-reviews-for-energy-and-building-projects": {
