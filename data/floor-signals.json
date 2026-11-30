@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schema": "floor-signals/v1",
-    "fetched_at": "2026-11-28T12:55:06.956Z",
+    "fetched_at": "2026-11-30T11:29:13.579Z",
     "sources": {
       "daily-digest": {
         "status": "quiet",
         "detail": "Senate program: pro forma session",
-        "checked_at": "2026-11-28T12:55:06.956Z",
+        "checked_at": "2026-11-30T11:29:13.579Z",
         "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-27/html/CREC-2026-11-27-pt1-PgD1063-6.htm",
         "published": "2026-11-27",
         "covers": "2026-11-30",
@@ -14,12 +14,12 @@
         "via": "govinfo"
       },
       "billsthisweek": {
-        "status": "data_stale",
-        "detail": "no schedule published for this week (404)",
-        "checked_at": "2026-11-28T12:55:06.956Z",
-        "url": "https://docs.house.gov/billsthisweek/20261123/20261123.xml",
-        "published": "2026-11-23",
-        "covers": "2026-11-23",
+        "status": "ok",
+        "detail": "23 scheduled measure(s)",
+        "checked_at": "2026-11-30T11:29:13.579Z",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-30",
+        "covers": "2026-11-30",
         "covers_label": null,
         "via": "docs.house.gov"
       }
@@ -41,6 +41,444 @@
     },
     "dropped": []
   },
-  "signals": {},
+  "signals": {
+    "hr-11142-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Stop Insider Trading Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered pursuant to a rule",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-25",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "rule",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-1520-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-1628-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "761st Tank Battalion Congressional Gold Medal Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-1669-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-2332-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "SHARE Act of 2026, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-2347-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Bipartisan American Affordability and Jobs Act of 2026",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered pursuant to a rule",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-25",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "rule",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-3100-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "CHILD Act of 2026, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-3495-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Direct Seller and Real Estate Agent Harmonization Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered pursuant to a rule",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-25",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "rule",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-3514-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Improving Seniors’ Timely Access to Care Act of 2025, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-4382-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-4449-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Advocating for Small Business Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-4624-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Muhammad Ali American Boxing Revival Act of 2026",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-5267-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "American Franchise Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered pursuant to a rule",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-25",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "rule",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "hr-9503-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-1157-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Women and Lung Cancer Research and Preventive Services Act of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-162-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Recruiting Families Using Data Act of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-3296-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-4394-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Promoting Police Leadership Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-4631-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Expanding Whistleblower Protections for Contractors Act of 2026, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-4850-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Diversity Jurisdiction Inflation Adjustment Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-494-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "National Plan for Epilepsy Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-645-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "North Platte Canteen Congressional Gold Medal Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    },
+    "s-921-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Tyler’s Law, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
+        "published": "2026-11-24",
+        "covers": "2026-11-30",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-11-30T11:29:13.579Z",
+      "first_seen": "2026-11-30T11:29:13.579Z",
+      "stale": false
+    }
+  },
   "nominations": {}
 }

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-11-30T01:55:26.084Z",
+    "fetched_at": "2026-11-30T11:29:21.228Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-11-30T01:55:26.084Z"
+        "checked_at": "2026-11-30T11:29:21.228Z"
       },
       "most_viewed": {
         "status": "error",
         "week": "2026-11-22",
         "week_label": null,
         "entries": 0,
-        "checked_at": "2026-11-30T01:55:26.084Z"
+        "checked_at": "2026-11-30T11:29:21.228Z"
       },
       "leans": {
         "center": {
@@ -801,6 +801,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "ndtv.com",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNck1jMF9wYjZ5emd4U1VLd2V2SEotNk9ReDlFVURQbUduaUQ4c2hNNElOUWh3WTJYUldOalNzLUZNWWZvalUxam81VkFoQlBTLThMQnM2ckswTFlRQ0hmdk9tMXBGSGFlZDF1QW02MkFkeHJZWkx0dWNTSHd0YmJ0cVRTYVVMMmpRM0E2YWVXU2RkeHE4NVJwM0lLM1o4elJGV3ppamFjU0lwdVNtajY3ZTQxcEFjZDU0dGdJQ1lTYnN6M2ZUUnlRY3RtcktzTFXSAdcBQVVfeXFMT3FuNXJkaHJ3RVRMOFVwVi1hRDBGb21OdEZZZDBNd3NlYWc1cHRKRHRfendmMnJuMlVhV3NOYlJSVWlzUlZ1TVZQbFhkRU1IVF9MWEJpNS05cmp1UDFyZ25Ic1diYlN3RnVkZTZ1cE1zUlQ2UWlzMW1nMWJPWkEzZExYOEszX0piNVJVY2IycGhWUmJyczVLb2N1YnpiTW0zdXdQc0gtbklfX05wT3QwSGhzZmJPQS14OERUbHRybHdDUVd3Tkh2MlJGNlhsTUlxVjNPN2tpVGM?oc=5"
+        },
+        {
           "domain": "morungexpress.com",
           "firstSeen": "2026-11-29",
           "lastSeen": "2026-11-29",
@@ -989,6 +995,19 @@
       ],
       "mostViewed": null
     },
+    "hr-8902-119": {
+      "outlets7d": [
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQalBPLU81SXJnMWcxakxHRXRxdFlsNld5S3cyWWo3M1pPWEM2UTFKeWR5Rng1MHR4ZFMtd3VqWEhHRUhkbGhBSFNCZDkxZko3RUpGY0x1cTBncGVndEZsd1dzSDZlZUJOdXVQeHBGSWlVY0xXaHNqeWdQN3NSRUJscWRFa0lXVWI5ZENHZQ?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-8908-119": {
       "outlets7d": [
         {
@@ -1005,6 +1024,12 @@
     "hr-8957-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "coinpaper.com",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONlpVd3pVdDVZbzhUc05oaXhGTTNDVjNTdTR4T21mNW16MlBoOXctdUFxbnVxMnMtWG9ZNUt3c0g1YlhKYnV3bE5LRzF6WFpxZ3lUdmRNVWlnN2JYcERDVW9iUlZ1R0ItUEpnNUtDNXJGbkVSV3FUb1RLS3J1RXVqVTdTcEdVS3cyanZkQVc5aUlwdw?oc=5"
+        },
         {
           "domain": "247wallst.com",
           "firstSeen": "2026-11-26",
@@ -1368,6 +1393,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "cardinalnews.org",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdXJhcGh0SEpRWjR4bXF2Ty1RMkMzSlU5a1Q4a0NGYTI5S04tX1lrOUxnRUJwWW1EeVdqLVNybmNhcTEtNFlON0o1Tk55aThlSlUxUGlPS1hvVUU5aVZlT25haUhscHYyLVhueHNvVzhPbUYxbVFVSlB6WDZza0dJVXkydmw0RWNHa3dNMzBUWmd2MFhPaWRCMC1pRUdtQlpQeFc2ajM3QVlUYm1aN19GSVEyOWJDSTg0VVdyX1ByX3p5ekVLQlY4Q0VMSGlENm1MS1A5RnNTUm50YUZGVHZhcDJ2dl9US2dLY1RXQnVzRG5qbFM4YXV1MFFZaG1RT1dqcHNZ?oc=5"
+        },
+        {
           "domain": "wvmetronews.com",
           "firstSeen": "2026-11-29",
           "lastSeen": "2026-11-29",
@@ -1533,8 +1564,8 @@
           "domain": "reason.com",
           "lean": "right",
           "firstSeen": "2026-11-24",
-          "lastSeen": "2026-11-24",
-          "url": "https://reason.com/2026/11/24/archives-december-2026/"
+          "lastSeen": "2026-11-30",
+          "url": "https://reason.com/2026/11/30/brickbats-december-2026/"
         }
       ],
       "unratedOutlets7d": [],

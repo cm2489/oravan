@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-11-29T21:46:17.239Z"
+    "generated_at": "2026-11-30T11:30:02.921Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2233,40 +2233,7 @@
     }
   },
   "stock-trading-by-members-of-congress": {
-    "updates": [
-      {
-        "id": "u_5f4ee2e5",
-        "class": "vote",
-        "vehicle": "hr-7008-119",
-        "day": "2026-09-30",
-        "occurred_at": "2026-09-30",
-        "occurred_precision": "day",
-        "recorded_at": "2026-11-24T21:08:47.838Z",
-        "text": {
-          "en": "“Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 253.”",
-          "es": "Registro oficial, en inglés: “Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 253.”"
-        },
-        "source": {
-          "kind": "congress_actions",
-          "refs": [
-            "https://www.congress.gov/bill/119th-congress/house-bill/7008",
-            "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.xml"
-          ]
-        },
-        "record": {
-          "action_text": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 253.",
-          "action_code": null,
-          "action_type": "Floor",
-          "source_system": "Senate",
-          "roll_call": {
-            "chamber": "senate",
-            "number": 253
-          },
-          "day_position": 0
-        },
-        "ai": false
-      }
-    ],
+    "updates": [],
     "summary_revisions": [
       {
         "id": "s_42478848",
@@ -2460,6 +2427,32 @@
   },
   "permitting-reviews-for-energy-and-building-projects": {
     "updates": [
+      {
+        "id": "u_474fb177",
+        "class": "scheduled",
+        "vehicle": "hr-2347-119",
+        "day": "2026-11-25",
+        "occurred_at": "2026-11-25",
+        "occurred_precision": "day",
+        "recorded_at": "2026-11-30T11:30:02.921Z",
+        "text": {
+          "en": "The Senate amended H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026.",
+          "es": "El Senado enmendó H.R. 2347, la Ley Bipartidista de Asequibilidad y Empleos de Estados Unidos de 2026."
+        },
+        "source": {
+          "kind": "tier0_feed",
+          "refs": [
+            "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
+          ]
+        },
+        "record": {
+          "action_text": "Senate amendment to H.R. 2347 — Bipartisan American Affordability and Jobs Act of 2026",
+          "action_code": null,
+          "action_type": "Items that may be considered pursuant to a rule",
+          "source_system": "docs.house.gov floor schedule, week of 2026-11-30"
+        },
+        "ai": true
+      },
       {
         "id": "u_01b1e52c",
         "class": "vote",
@@ -2778,60 +2771,6 @@
           "day_position": 0
         },
         "ai": false
-      },
-      {
-        "id": "u_81b92c10",
-        "class": "floor_action",
-        "vehicle": "hr-2347-119",
-        "day": "2026-09-30",
-        "occurred_at": "2026-09-30",
-        "occurred_precision": "day",
-        "recorded_at": "2026-11-24T23:28:09.718Z",
-        "text": {
-          "en": "“Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5241)”",
-          "es": "Registro oficial, en inglés: “Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5241)”"
-        },
-        "source": {
-          "kind": "congress_actions",
-          "refs": [
-            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
-          ]
-        },
-        "record": {
-          "action_text": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5241)",
-          "action_code": null,
-          "action_type": "Floor",
-          "source_system": "Senate",
-          "day_position": 1
-        },
-        "ai": false
-      },
-      {
-        "id": "u_9d087ef9",
-        "class": "floor_action",
-        "vehicle": "hr-2347-119",
-        "day": "2026-09-30",
-        "occurred_at": "2026-09-30",
-        "occurred_precision": "day",
-        "recorded_at": "2026-11-24T23:28:09.718Z",
-        "text": {
-          "en": "“Motion to proceed to consideration of measure made in Senate. (CR S5241)”",
-          "es": "Registro oficial, en inglés: “Motion to proceed to consideration of measure made in Senate. (CR S5241)”"
-        },
-        "source": {
-          "kind": "congress_actions",
-          "refs": [
-            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
-          ]
-        },
-        "record": {
-          "action_text": "Motion to proceed to consideration of measure made in Senate. (CR S5241)",
-          "action_code": null,
-          "action_type": "Floor",
-          "source_system": "Senate",
-          "day_position": 0
-        },
-        "ai": false
       }
     ],
     "summary_revisions": [
@@ -2891,5 +2830,36 @@
       "day": "2026-11-24",
       "count": 1
     }
+  },
+  "franchisor-joint-employer-standard": {
+    "updates": [
+      {
+        "id": "u_be67dc11",
+        "class": "scheduled",
+        "vehicle": "hr-5267-119",
+        "day": "2026-11-25",
+        "occurred_at": "2026-11-25",
+        "occurred_precision": "day",
+        "recorded_at": "2026-11-30T11:30:02.921Z",
+        "text": {
+          "en": "H.R. 5267, the American Franchise Act, was scheduled for consideration.",
+          "es": "H.R. 5267, la Ley de Franquicia Estadounidense, fue programada para consideración."
+        },
+        "source": {
+          "kind": "tier0_feed",
+          "refs": [
+            "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
+          ]
+        },
+        "record": {
+          "action_text": "H.R. 5267 — American Franchise Act",
+          "action_code": null,
+          "action_type": "Items that may be considered pursuant to a rule",
+          "source_system": "docs.house.gov floor schedule, week of 2026-11-30"
+        },
+        "ai": true
+      }
+    ],
+    "summary_revisions": []
   }
 }
