@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-01T11:27:19.608Z",
+    "fetched_at": "2026-12-01T19:09:17.237Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-01T11:27:19.608Z"
+        "checked_at": "2026-12-01T19:09:17.237Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-01T11:27:19.608Z"
+        "checked_at": "2026-12-01T19:09:17.237Z"
       },
       "leans": {
         "center": {
@@ -289,6 +289,19 @@
         "lastWeek": "2026-11-08"
       }
     },
+    "hr-1403-119": {
+      "outlets7d": [
+        {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-1479-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -310,6 +323,18 @@
         "lastSeen": "2026-11-27",
         "lastWeek": "2026-11-22"
       }
+    },
+    "hr-161-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "legis1.com",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yOHhLUk5vNnNpT05VMjlPTWZwSG9tdVhMSHhIc3pvTmREOFZJeTc5MUo2dkU3V2pGR0pfcEp5cF9VVDhCUFI0cWtmYkhRM0xBbF84cm56amlCQ3dMRFdvZTQ0aDJDWVZkYmplaw?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-1630-119": {
       "outlets7d": [],
@@ -343,6 +368,13 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
+        },
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://thehill.com/homenews/house/6250825-watch-live-house-democrats-outline-lame-duck-priorities/"
         }
       ],
       "unratedOutlets7d": [
@@ -646,6 +678,24 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb2MtWTNWMUhjZEFsRWR1dFA0NHlxMWREeDVKNzB6WFpvWnRDd3JKMXdDRnhXWVNITlFHbnRyak5OemdaTC1LS0w2NWxUdG02eUtBblNDVmhHU09BSkRfdFVrNXkzdEJYaUJSNkZhcEJnRld6dUFFWGw0a2VsU1pGNnVXYlBVVzJucUx3dkc1MGwyVkpKbHdZX3lTanhkUUZmOGxGWnpVUVNwVGRnMTV5WGgzakZtamNwb2R4N3hLX0p6UDFzN053VmVPX3J5Y1JESVNTNGJVZ1NndkZIeTNOb0YtRHZGZElJa3c?oc=5"
+        },
+        {
+          "domain": "sportsbusinessjournal.com",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONm9KbTJIZzFTVmFvdkpzdmc0T0tvNHNKajd0b00xYVRHZXNsRmVPWUROMWVCYTZITk94Q2N0NHI5ZmZxNHN5b2lldWVNcDNmeThwUmVlUHY4MGxBeWlBU25CckxRYU5xMjVzdmZZMzNUbjdYbElyQmJfOV9MN1NpNmpET3pVb2hLaUZ6X2NVV1lJN3loV1U1aTlQLVpNNE5uSl9ubVZsNy1ENUppZGVpaFRFRmpJQ2ZHMlUyMFF6S1ZHSjVvSEE?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-4840-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "hollywoodreporter.com",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNemtiYklzZEFNVXRnTWpSWmFEcURVdDdzQ2RUalI0a3hkOTk4dnJzbjA0cHhuTk1RRlhoTTFwQ1JoalJYY3RwZWYyeVRKU092NzBNbjM4RmtxbFpIQkFiYlg3TW9WbHNWODB5aU5FQkNyNnhzM0k0bjFhQmZJZEhTd0s0Y2xSbmlfQTVqQlRDbUhzUlVUekJJekIxZVl6NUVuYVJZajFCT0xmWjU4emNUTVUxYVVvZnFyVHYtTlpXdDR0WUN2?oc=5"
         }
       ],
       "mostViewed": null
@@ -985,6 +1035,40 @@
       ],
       "mostViewed": null
     },
+    "hr-7814-119": {
+      "outlets7d": [
+        {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://www.cbsnews.com/news/epstein-files-thomas-massie-house-vote-justice-department/"
+        },
+        {
+          "domain": "nbcnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0RSaGtscmNKLU5ZRURJTFVXTk5iZjhTb2JmdGU3Mkx6QnhKTEh0RmFfWFBrLVg3WGw3WUZfTXEzWE5vZXY5dUhuNnBFelZJQmxxQzdXczgyb2R4SVlTMVk3LTAxLUphQlJvODB4MlhBWmtDTi1OUEI5MW1TT0FveGxqaEkyejY0N3dGaWJ2c2w1OV85OHF6VXlPbjNVYVd2bkpIdjRBd1BaUXpHdFJ1OEIwYjBJeVVyRGc4aWMyTQ?oc=5"
+        },
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://thehill.com/homenews/house/6250605-massie-epstein-transparency-act-vote/"
+        },
+        {
+          "domain": "usnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPamd1RERFLUhHNms1QXRJT3ZGSE50aWJYZzMtNW1XdHlqWFRreWI4Z1ZDZ202cDFndHBEbFBjeU5PTldqSmZjVHo3QlcyWG1CYW8zaWJRREZGNlFmc2hCV1ZKSE0xbVMzQzNvVEYyTWxISXF4SnVBMl9ZdnlYSnpkMmp6ZVdERDk2WVAyaER1Q2p3eEh4RUJVOWZRbXlyRWY0XzRrRTRwcTR3MTVYdVZucTdoMnBiaE9jb1o5aWZLT1czOEdjd3ZB?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-7866-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1139,6 +1223,31 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWhKR014SG04VjZyTE5ZbjhQRzJjVG1ucDUxcmdOR3pGb3lZLU1zMHBJUHdPaFQ2YTFKcnNRRVlDaFpFSkVVazhUUEVXTmhCTUNYYmkxblVTZXdROHJ1RGRVVm9WRWoyMlhtbk1lTkNJMkR0QUZIVGVPYmtvOUV4RndYRFo2aGZYbVdsNFIxMkVJTGw0RkxtYmwzcExPVnZadXlPZHhGQXBCVWpRT1ZWS3JURUdHSkE?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-8823-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "dermatologytimes.com",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb3pfV3lJN1h0VHFqdTFycm5KVWhWdUpGZUk4cXN6amNoeHJBeTlEUk1lelZyQmtGeWlZMzA1WXZpd0tvUkVScGxrMzZ3QkdtN3B3YUozQ2RRck5oT3JMZEFGMXo0RjJ0NWRmWjBXdXRmLVlNdjhLdk1fZHY3VkhwcXE5S1ROS3pKTVpram1yNFdsQnJKcUs5cHJOS3ZyLTJp?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-8870-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://thehill.com/opinion/congress-blog/economy-budget/6249443-congress-delays-infrastructure-investment/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-8902-119": {
@@ -1780,7 +1889,15 @@
       "mostViewed": null
     },
     "sjres-185-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "url": "https://www.politico.com/live-updates/2026/12/01/congress/senate-democrats-iran-war-funding-01186437"
+        }
+      ],
       "unratedOutlets7d": [
         {
           "domain": "realclearworld.com",
