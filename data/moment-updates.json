@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-11-30T11:30:02.921Z"
+    "generated_at": "2026-12-01T04:43:46.501Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2824,10 +2824,59 @@
           "first-summary"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_95a87484",
+        "generated_at": "2026-12-01T04:43:55.322Z",
+        "as_of_day": "2026-11-30",
+        "text": {
+          "en": "The Senate passed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, with an amendment on November 19, 2026, by a recorded vote of 62 to 33 (Roll no. 270). 47 Republicans and 14 Democrats voted yes. On November 18, 2026, the Senate agreed to a motion to waive budgetary discipline, 70 to 26 (Roll no. 266), adopted amendment S.Amdt. 6883, 69 to 27 (Roll no. 267), and invoked cloture on the bill, 65 to 31 (Roll no. 268). On November 16, 2026, it agreed to cloture on S.Amdt. 6883, 70 to 27 (Roll no. 264). The bill is now back in the House to settle the changes. A House vote on the Senate amendment is scheduled for November 25, 2026.",
+          "es": "El Senado aprobó el H.R. 2347, la Ley Bipartidista de Asequibilidad y Empleo para Estados Unidos de 2026, con una enmienda el 19 de noviembre de 2026, por votación nominal de 62 a 33 (votación núm. 270). 47 republicanos y 14 demócratas votaron a favor. El 18 de noviembre de 2026, el Senado aprobó una moción para dispensar la disciplina presupuestaria, 70 a 26 (votación núm. 266), adoptó la enmienda S.Amdt. 6883, 69 a 27 (votación núm. 267), e invocó el cierre del debate sobre el proyecto, 65 a 31 (votación núm. 268). El 16 de noviembre de 2026, aprobó el cierre del debate sobre la S.Amdt. 6883, 70 a 27 (votación núm. 264). El proyecto está de vuelta en la Cámara para resolver los cambios. Una votación de la Cámara sobre la enmienda del Senado está programada para el 25 de noviembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-2347-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "hr-2347-119": "passed_back_house"
+          },
+          "update_ids": [
+            "u_474fb177",
+            "u_01b1e52c",
+            "u_b5e3c06c",
+            "u_b6e3c1ff",
+            "u_bbe3c9de",
+            "u_eb8dc8fc",
+            "u_f15be224"
+          ],
+          "roll_calls": [
+            "s-119-2-270",
+            "s-119-2-268",
+            "s-119-2-267",
+            "s-119-2-266",
+            "s-119-2-264"
+          ],
+          "roll_calls_on_record": [
+            "s-119-2-257",
+            "s-119-2-258",
+            "s-119-2-264",
+            "s-119-2-266",
+            "s-119-2-267",
+            "s-119-2-268",
+            "s-119-2-270"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+          ]
+        },
+        "changed_because": [
+          "updates:+1"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-11-24",
+      "day": "2026-11-30",
       "count": 1
     }
   },
@@ -2860,6 +2909,15 @@
         "ai": true
       }
     ],
-    "summary_revisions": []
+    "summary_revisions": [],
+    "summary_attempts": {
+      "day": "2026-11-30",
+      "count": 1
+    },
+    "summary_refusals": {
+      "count": 1,
+      "day": "2026-11-30",
+      "reason": "en: absence claim \"no roll call vote\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; es: absence claim \"no muestra ninguna votación\" over a record that is not empty — the grounding holds a vote or action in this window, so \"not…"
+    }
   }
 }
