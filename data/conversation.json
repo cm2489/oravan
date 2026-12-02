@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-02T15:37:35.837Z",
+    "fetched_at": "2026-12-02T18:05:06.188Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-02T15:37:35.837Z"
+        "checked_at": "2026-12-02T18:05:06.188Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-02T15:37:35.837Z"
+        "checked_at": "2026-12-02T18:05:06.188Z"
       },
       "leans": {
         "center": {
@@ -252,6 +252,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "legis1.com",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41S0VrQTJudUtNRzUzRjhGTHotSGdReU5IaUhPTFVHWi1hT0xOVlpvTzkyU2NnVHo5UWhzQ3ZGNmlnUk5MQThZb3NITjdORXlrWWhOM3Z5VUpTclRXR0F1eExtNmoxbVg5dl9MNWpSWHBpRWhzQmZ3YkNxMjg?oc=5"
+        },
+        {
           "domain": "news.bloomberglaw.com",
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
@@ -379,6 +385,27 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0Uxd2NURlRuT0ZHd0hfRnF3dmYzTFBDZ2ZQSUE0aEFIVlFCMW4tVkNKV3FTTDY4clRVck9pZ19fMDhISzM4RzdjWWJnSWZFR0V1ZEF4OWpxTEZNcXpWSUtOcklwS2NPMGZaSzROdFVJdmIzQXg4dHg5MHlEdS1wYW9sUQ?oc=5"
         },
         {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/"
+        },
+        {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
+        },
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
+        },
+        {
           "domain": "nbcnews.com",
           "lean": "left",
           "firstSeen": "2026-12-02",
@@ -398,6 +425,13 @@
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlV6YndhRGxDUnk1dWRjMFEwa0MwUTRzeEdVazF5M2J4UkhEc1JhLWF2U0VhblQ2N2N6bVB1QXNIUFI4RlFLNG9aaHV2aGd3U1Q5ZU5mSWxxb2lncWY0Nkl3TXduU0hEc0RDUW43aC1mVC1za2tQZ1pnbnZ0VjV0bkk0RXVyNEJ0N01YWDNsbEVQcXBIMnRGNHVlTFppMjdNZDRsZ3lqam5vb08zbGlnbVVGem5ZN0HSAbwBQVVfeXFMUDVXZUg0OEVva0s1N1NEWXZCcTZOcVpodmJsSmhuNEltWTJNX3dpWk5ya1IxcjBFc0hINDFxWXZnbXlKcTVqRW1ZbGFXSEhyY0M3bFJEMi01amVnazdpVGlpa2VrMF9kdExPTU9SckprVms2cU50U2hQaDJ1Z1pNTjhwWTBVUG1hbEVmWWZSeWEtTkJ2VWZYc0VyX2JiTkNJbThESFdkMEd5cTBrdHVkcXU5aTJzOHhRSmhRcGw?oc=5"
+        },
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://www.politico.com/news/2026/12/02/senate-epstein-files-release-01188508"
         },
         {
           "domain": "reuters.com",
@@ -423,16 +457,46 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "france24.com",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmNoZEltUWh2djZtRjFkaEpxWEkyQk83R08wZmt0Z3Q2TXpBeWR2R0FqWV9KRE95RDRrZUdoWHZXNE5xOGNRWHFjUnBoQTJLMWFUQkFRVDBURDJRd19oMmpJeUx3TG1sdXZHYm93NDJyeTZBMU9XTHFpVVRKWkFSSVAzQ1VVbGh5dnJMTXFXcWZFcTZQZGVYVE02cEJTbnYtby1VaTJHOUpRR3gtb0E?oc=5"
+        },
+        {
+          "domain": "livenowfox.com",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03YWoyenUwem81d296SWUtTGo1UmpYUlJleWpOMTVHOGpxSnJmYjV3QXZGMzBEZUFXM2hOWmJhNmIwek43a0JSaTlrbDhpVHYtaEZoOVlEQkFQaUdjVURRZlFaSdIBaEFVX3lxTE05bWpWRGpYMTVqdy1Scl91MkpNM2ZySms5WldQRWRsU0tjZW9aZzhWMDZuWENnMElfRy1rSk1nRThuS09FTExRNGw0VWpMSlVGdzlpbzJ2NS1INW02dm5JdkpkSGRIcUZB?oc=5"
+        },
+        {
           "domain": "mynorthwest.com",
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHRabUJDb0dLQ0lPZWRIWS0taUdpRUprM2lKRGVKa19XQ2tlUTZ1cG53VHZCXzdtZlVDMWtjQXZOMGswQWw5YktXYWF0NmRzSzd5SFh1RUxEcm43VmVBMGJVbkdCcjZvRnFuaTQyRWhhbWUwaG52TXU1TjMwTkFQWmdkMTU0ZUdrSExhLVBGdFFkdWxoRzAxMXNKSWhmNHlVRWNMWnZWTExzdUFEbXZaTTI0NVRKdw?oc=5"
         },
         {
+          "domain": "nbclosangeles.com",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONmJBQlQ5T28tYVRhRXRDNzFXRVY0NGNQNXdId0t5S1dWaW12Sm9sUURiTDFuRFlNSDFxTGNmdzJYbVZaY2lwUE1icTBjMk5NQlpIcVI5ZEd0aDJId01UbzZGUUJkT3VmNFNEVUtWZTF1TW9ic29oMngzazBNWFlZZjltTXR1aTBVRi11TnBsQ1ROaURzSjVjUm5QODZoekF0cURzN05KMDdBNl9JRUJVNdIBuAFBVV95cUxQd085Sk4xZ1QwVXYwYWZPZU11a2t1cG5IRklyN2tndFhLVXVxcnR4T2VJWFRJaV93eTVqVy1ycUV6ZXNvVmtmSXdlUUlqTEtTOTNQZlZiMDM5V2FLMGltMDZaUXNUeXJKeDlaS3dnODY3X2diUmthU2g4bXJxbWlyUFpPNU1nOVpoYW9IWXMydGJEbUl6dTh1QW9YLWhaOVlpU3hURW01SWotRUxCMDRfN3RyS3JhbkQ0?oc=5"
+        },
+        {
           "domain": "rollcall.com",
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX05USnZ0Q1lfTlhOX0JRUzNNLUd2RDRDdVJyczR5Qjg3bFZRVU1DUndZYVhLaURwYVEybElIVS1OQWpPclBlS1JlMFI5a1FDX3VNZzhDSGxOZkZfYWtYT0U0ZlZWUjViVVJrVTdsY0VMSjZTRHpJQjhFemRSZXZXMGFfLUtWVzByY25qNkFKSjZVTmZy?oc=5"
+        },
+        {
+          "domain": "washingtonsun.com",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzkyQnRwaFNjaUUzV1pIREZjWXVRbVg4N0d5bW1FRUQyZUZzRTBKYUM4X0l2TXBxeUhieVFybUU5OWExTV9GakRpV19DQ1JLUE5uT0JWVmxUd3Q5Q1dka1hmelJXVnowTTc2dG1hTUpKeHFSQV94dWtyb2VuVWFKQ08xZ2xOalJUWWxLN1RFT0tua0FYR3BIVTB2STF3TUhZc3ZNZg?oc=5"
+        },
+        {
+          "domain": "wtop.com",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzViUGxFNzhDeHdLV0hwLXYxN2tHV2dWVlY5NnFaemZnM2Q4T2RDQnRRV2VoRWRSWXdOLXFHWWhzRldHTVB3SUNNdEVNVHRxNktkTnl0NHduNElON0JCeGJSVDFwdGcycF9zelBSbkpVTGU4WElET0szWk1KMXNBYWp3amswS09VcGo0cUpBSkZlRXI0ODA1dnF6MHJsM3pGUWJlS2N3YXQ3dzFIRHFxT2NOTkx6LV9QOTZWTFQ5bmQwSGFjc2dyT0FjUXZTSHIzZzZmZnFaOA?oc=5"
         }
       ],
       "mostViewed": null
@@ -899,6 +963,19 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnhEb2hwOVJtVzRuOWNGTEtPSUlpYVFfLWE4MWx2NFBadDRWYUFMQzE3TmlzMTZJSUJ4cmMwQXhiOExONTk2QlNsTEdUTzExb0Vnb0NHRlo1RFV0M3lEdWU3MmNKc1V4UU54akhONWptZ2Zzc3JHbzM2Zy1tdzJiTlNYXzloMWNSX2FiS0hXOEhaVl9UdVdiNG1B?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-6825-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-7008-119": {
@@ -1735,6 +1812,19 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRQmJBRW8tMnluYnNMcEsyVmw2NlZnMWJXMUg5NnpxN3FESDV3c3hNbzE4NG1tOEIwSVQ2b1RJOUhyejhWOW5uNjJvNWhMMXBFN2xUQlhiWVN6QnZ0VnNUenphTFhWbWRxWlhTbmFqYw?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "sjres-197-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://thehill.com/homenews/house/6254270-lawmakers-call-repeal-medicaid-work-requirements/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "sjres-204-119": {
