@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-01T04:43:46.501Z"
+    "generated_at": "2026-12-02T12:10:02.981Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2428,6 +2428,38 @@
   "permitting-reviews-for-energy-and-building-projects": {
     "updates": [
       {
+        "id": "u_1657eca3",
+        "class": "vote",
+        "vehicle": "hr-2347-119",
+        "day": "2026-12-01",
+        "occurred_at": "2026-12-01",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-02T12:10:02.981Z",
+        "text": {
+          "en": "“On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332).”",
+          "es": "Registro oficial, en inglés: “On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332).”"
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+            "https://clerk.house.gov/evs/2026/roll332.xml"
+          ]
+        },
+        "record": {
+          "action_text": "On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332).",
+          "action_code": "H41610",
+          "action_type": "ResolvingDifferences",
+          "source_system": "House floor actions",
+          "roll_call": {
+            "chamber": "house",
+            "number": 332
+          },
+          "day_position": 6
+        },
+        "ai": false
+      },
+      {
         "id": "u_474fb177",
         "class": "scheduled",
         "vehicle": "hr-2347-119",
@@ -2873,10 +2905,60 @@
           "updates:+1"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_d4a73ab3",
+        "generated_at": "2026-12-02T12:10:11.820Z",
+        "as_of_day": "2026-12-02",
+        "text": {
+          "en": "The House agreed to the Senate amendment to H.R. 2347 on December 1, 2026, by a recorded vote of 249 to 176 (Roll no. 332). 202 Republicans and 46 Democrats voted yes. Earlier, on November 18, 2026, the Senate agreed to a motion to waive budgetary discipline, 70 to 26 (Roll no. 266). It then agreed to amendment S.Amdt. 6883, 69 to 27 (Roll no. 267), and invoked cloture, 65 to 31 (Roll no. 268). On November 19, 2026, the Senate passed the bill with an amendment, 62 to 33 (Roll no. 270). 47 Republicans and 14 Democrats voted yes. The Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, was listed on November 25, 2026.",
+          "es": "La Cámara aprobó la enmienda del Senado a H.R. 2347 el 1 de diciembre de 2026, por votación nominal de 249 a 176 (votación núm. 332). 202 republicanos y 46 demócratas votaron a favor. Antes, el 18 de noviembre de 2026, el Senado aprobó una moción para dispensar la disciplina presupuestaria, por 70 a 26 (votación núm. 266). Luego aprobó la enmienda S.Amdt. 6883, por 69 a 27 (votación núm. 267), e invocó el cierre del debate, por 65 a 31 (votación núm. 268). El 19 de noviembre de 2026, el Senado aprobó el proyecto con una enmienda, por 62 a 33 (votación núm. 270). 47 republicanos y 14 demócratas votaron a favor. La enmienda del Senado a H.R. 2347, la Ley Bipartidista de Asequibilidad y Empleos de Estados Unidos de 2026, quedó incluida en el programa el 25 de noviembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-2347-119": "committee"
+          },
+          "vehicle_status_keys": {
+            "hr-2347-119": "committee"
+          },
+          "update_ids": [
+            "u_1657eca3",
+            "u_474fb177",
+            "u_01b1e52c",
+            "u_b5e3c06c",
+            "u_b6e3c1ff",
+            "u_bbe3c9de"
+          ],
+          "roll_calls": [
+            "h-119-2-332",
+            "s-119-2-270",
+            "s-119-2-268",
+            "s-119-2-267",
+            "s-119-2-266"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-332",
+            "s-119-2-257",
+            "s-119-2-258",
+            "s-119-2-264",
+            "s-119-2-266",
+            "s-119-2-267",
+            "s-119-2-268",
+            "s-119-2-270"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+          ]
+        },
+        "changed_because": [
+          "status:hr-2347-119 passed_chamber→committee",
+          "updates:+1"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-11-30",
+      "day": "2026-12-02",
       "count": 1
     }
   },
