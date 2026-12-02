@@ -116,7 +116,11 @@ test.describe('the nomination page', () => {
     // case-insensitive substring matching, and it hits the "nan" inside
     // ordinary words like "governance" on any page that happens to contain one.
     await expect(page.getByText(/\bNaN\b/)).toHaveCount(0);
-    await expect(page.getByText(/\bDESK\b/)).toHaveCount(0);
+    // "DESK" may print only where the page quotes the Senate's own last action
+    // word for word (rule 6) — e.g. "Placed on Senate Executive Calendar.
+    // Calendar No. DESK." — never anywhere else (a chip, a label, a summary).
+    const deskInRecord = /\bDESK\b/.test(unnumbered!.last_action_text ?? '') ? 1 : 0;
+    await expect(page.getByText(/\bDESK\b/)).toHaveCount(deskInRecord);
     // …and no numbered chip at all. The STATUS LABEL ("On the Executive
     // Calendar") is still correct on this page and still prints — that is the
     // record. What must not print is the mark that claims a number, so the
