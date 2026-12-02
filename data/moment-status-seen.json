@@ -115,8 +115,8 @@
       "review_by": "2026-12-24",
       "vehicles": {
         "hr-2347-119": {
-          "fingerprint": "passedBack|house||2026-11-24",
-          "text": "Message on Senate action sent to the House."
+          "fingerprint": "recordStep|||2026-12-01",
+          "text": "Motion to reconsider laid on the table Agreed to without objection."
         }
       }
     },
@@ -124,8 +124,8 @@
       "review_by": "2026-12-24",
       "vehicles": {
         "hr-5267-119": {
-          "fingerprint": "recordStep|||2026-11-17",
-          "text": "Rules Committee Resolution H. Res. 1665 Reported to House. Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill."
+          "fingerprint": "onFloor|house||2026-12-01",
+          "text": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill."
         }
       }
     }
