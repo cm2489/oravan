@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-02T12:09:39.335Z",
+    "fetched_at": "2026-12-02T12:48:23.105Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-02T12:09:39.335Z"
+        "checked_at": "2026-12-02T12:48:23.105Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-02T12:09:39.335Z"
+        "checked_at": "2026-12-02T12:48:23.105Z"
       },
       "leans": {
         "center": {
@@ -367,6 +367,47 @@
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRmEzamhRMW1kSjVRczdoaTJkbEtPZThkZGk4V01SUHROYnRodjR6VVV1QlRqLWlpYnVBTWo1dE9uTWdkd3ZNSTBiZ0JMWmpjc0RLZ0Q2S05ZTVFqTUJLbDV2WFNSUXhncE0tcVlIUjJPNnJOaTYxc1VCY3lvdXhBSUFoT1RUMm11TW9tZXNfdm9vZ1FQN21JRHhXUkZ6MlVpZlg3VHV5NU44VlJyMlk4ZmVOVVp3Vkdaemxjd3NUeE1adU9GLThvS1JQRkZOZw?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-185-119": {
+      "outlets7d": [
+        {
+          "domain": "axios.com",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0Uxd2NURlRuT0ZHd0hfRnF3dmYzTFBDZ2ZQSUE0aEFIVlFCMW4tVkNKV3FTTDY4clRVck9pZ19fMDhISzM4RzdjWWJnSWZFR0V1ZEF4OWpxTEZNcXpWSUtOcklwS2NPMGZaSzROdFVJdmIzQXg4dHg5MHlEdS1wYW9sUQ?oc=5"
+        },
+        {
+          "domain": "nbcnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0RSaGtscmNKLU5ZRURJTFVXTk5iZjhTb2JmdGU3Mkx6QnhKTEh0RmFfWFBrLVg3WGw3WUZfTXEzWE5vZXY5dUhuNnBFelZJQmxxQzdXczgyb2R4SVlTMVk3LTAxLUphQlJvODB4MlhBWmtDTi1OUEI5MW1TT0FveGxqaEkyejY0N3dGaWJ2c2w1OV85OHF6VXlPbjNVYVd2bkpIdjRBd1BaUXpHdFJ1OEIwYjBJeVVyRGc4aWMyTQ?oc=5"
+        },
+        {
+          "domain": "nytimes.com",
+          "lean": "left",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTRDQ19jTWtveUdVVGY0eGY1dGZid0VPRU92Mk5JemJnSkljVDM5eFNKaEV0ZWdWdDZFNU1lT010NTZmencwazZzVExScmlGR3RNRS1pclBMVUJXcEZ0VjE3dTJGR3VDbEwzNjFxQUFkTDJHdVZYWFlqS1AwVUZYSDNB?oc=5"
+        },
+        {
+          "domain": "pbs.org",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlV6YndhRGxDUnk1dWRjMFEwa0MwUTRzeEdVazF5M2J4UkhEc1JhLWF2U0VhblQ2N2N6bVB1QXNIUFI4RlFLNG9aaHV2aGd3U1Q5ZU5mSWxxb2lncWY0Nkl3TXduU0hEc0RDUW43aC1mVC1za2tQZ1pnbnZ0VjV0bkk0RXVyNEJ0N01YWDNsbEVQcXBIMnRGNHVlTFppMjdNZDRsZ3lqam5vb08zbGlnbVVGem5ZN0HSAbwBQVVfeXFMUDVXZUg0OEVva0s1N1NEWXZCcTZOcVpodmJsSmhuNEltWTJNX3dpWk5ya1IxcjBFc0hINDFxWXZnbXlKcTVqRW1ZbGFXSEhyY0M3bFJEMi01amVnazdpVGlpa2VrMF9kdExPTU9SckprVms2cU50U2hQaDJ1Z1pNTjhwWTBVUG1hbEVmWWZSeWEtTkJ2VWZYc0VyX2JiTkNJbThESFdkMEd5cTBrdHVkcXU5aTJzOHhRSmhRcGw?oc=5"
+        },
+        {
+          "domain": "usatoday.com",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQazVMbFY3UXgyNGFFdXNsUDZOUEtySGRUYkhvb3RkX2ZRR2FqYThkWkNNYTFodlRwSHA3cGpaZEpQNENoSGRjeDNwaEJxejBxbmZJMnFVSUlLU1NEVU5oX2pYSHVxNldwQUNzTEp0b0VPZEpxM0tpcGNCb0M1NWxZei1lQ3Jua0FUaXFPQjU2cFIwM0dVMTEzY0FEdmx0emtJMXBjUS11X1JHRWN3YzdvcmZZSlk4NjZ4NUhHUW01SVVObUxyVE1GWk9fSU0?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-1913-119": {
