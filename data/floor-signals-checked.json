@@ -1,19 +1,13 @@
 {
   "schema": "floor-signals-checked/v1",
-  "checked_at": "2026-12-02T12:09:31.174Z",
+  "checked_at": "2026-12-03T16:19:33.670Z",
   "in_session": {
-    "senate": "out_of_session",
-    "house": "in_session",
+    "senate": "unknown",
+    "house": "unknown",
     "basis": "Daily Digest \"Program for\" blocks"
   },
   "next_meeting": {
-    "senate": {
-      "date": "2026-11-30",
-      "label": "3 p.m., Monday, November 30"
-    },
-    "house": {
-      "date": "2026-11-30",
-      "label": "12 noon, Monday, November 30"
-    }
+    "senate": null,
+    "house": null
   }
 }

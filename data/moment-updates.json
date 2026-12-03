@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-02T12:34:26.614Z"
+    "generated_at": "2026-12-03T16:20:43.393Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2999,6 +2999,65 @@
   "franchisor-joint-employer-standard": {
     "updates": [
       {
+        "id": "u_05acd0f7",
+        "class": "vote",
+        "vehicle": "hr-5267-119",
+        "day": "2026-12-02",
+        "occurred_at": "2026-12-02",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-03T16:20:43.393Z",
+        "text": {
+          "en": "H.R. 5267 passed the House on December 2, 2026, by a vote of 231 to 187 (Roll no. 337).",
+          "es": "H.R. 5267 fue aprobada por la Cámara el 2 de diciembre de 2026 con una votación de 231 a 187 (Votación n.° 337)."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5267",
+            "https://clerk.house.gov/evs/2026/roll337.xml"
+          ]
+        },
+        "record": {
+          "action_text": "On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).",
+          "action_code": "H37100",
+          "action_type": "Floor",
+          "source_system": "House floor actions",
+          "roll_call": {
+            "chamber": "house",
+            "number": 337
+          },
+          "day_position": 8
+        },
+        "ai": true
+      },
+      {
+        "id": "u_421fadb1",
+        "class": "floor_action",
+        "vehicle": "hr-5267-119",
+        "day": "2026-12-02",
+        "occurred_at": "2026-12-02",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-03T16:20:43.393Z",
+        "text": {
+          "en": "H. Res. 1679 passed the House on December 2, 2026.",
+          "es": "H. Res. 1679 fue aprobada por la Cámara el 2 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+          ]
+        },
+        "record": {
+          "action_text": "Rule H. Res. 1679 passed House.",
+          "action_code": "H1L220",
+          "action_type": "Floor",
+          "source_system": "House floor actions",
+          "day_position": 0
+        },
+        "ai": true
+      },
+      {
         "id": "u_be67dc11",
         "class": "scheduled",
         "vehicle": "hr-5267-119",
@@ -3025,15 +3084,41 @@
         "ai": true
       }
     ],
-    "summary_revisions": [],
+    "summary_revisions": [
+      {
+        "id": "s_f3f785c9",
+        "generated_at": "2026-12-03T16:20:57.250Z",
+        "as_of_day": "2026-12-03",
+        "text": {
+          "en": "On December 2, 2026, the House passed H.R. 5267, the American Franchise Act, by a recorded vote of 231 to 187 (Roll no. 337). Earlier that day, the House passed Rule H. Res. 1679 for the bill. H.R. 5267 is now described as \"Passed one chamber.\"",
+          "es": "El 2 de diciembre de 2026, la Cámara aprobó el H.R. 5267, la Ley American Franchise Act, por votación nominal de 231 a 187 (votación núm. 337). Ese mismo día, la Cámara aprobó la regla H. Res. 1679 para el proyecto. El H.R. 5267 figura ahora como \"Aprobado por una cámara\"."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-5267-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "hr-5267-119": "passed_chamber"
+          },
+          "update_ids": [
+            "u_05acd0f7",
+            "u_421fadb1",
+            "u_be67dc11"
+          ],
+          "roll_calls": [],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+          ]
+        },
+        "changed_because": [
+          "first-summary"
+        ],
+        "model": "claude-sonnet-5-5"
+      }
+    ],
     "summary_attempts": {
-      "day": "2026-12-02",
+      "day": "2026-12-03",
       "count": 1
-    },
-    "summary_refusals": {
-      "count": 2,
-      "day": "2026-12-02",
-      "reason": "en: absence claim \"No roll call vote\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; en: absence claim \"No roll call vote on the bill was recorded\" over a record that is not empty — the grounding holds a vote or action in this …"
     }
   }
 }
