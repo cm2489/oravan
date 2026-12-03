@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-03T18:04:30.847Z",
+    "fetched_at": "2026-12-03T21:52:34.891Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-03T18:04:30.847Z"
+        "checked_at": "2026-12-03T21:52:34.891Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-03T18:04:30.847Z"
+        "checked_at": "2026-12-03T21:52:34.891Z"
       },
       "leans": {
         "center": {
@@ -556,6 +556,12 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTGhaVWxrSmhnbVNzdWZkTjNqVEk0WEQ2S0EwdTBoSmc2UVNuV3hqWEVEMU9HQVZOMk1fZlNXd095emZoc3N2TFk3WU9EdFFfbXhYOERiY1FwajY4bkp4c2tUblRNUjU4alpIUzI0X3RRY2pOSzk3QTI3Zzk5X3R4ZmljYlFVcG1mQVpqS3Bnd2ltQzZDbmF3OXBZTWpORU5kdHRSNnBBUXVGVk9fVXFJMDZUWDNTekZscnhqSm9QWkpjQmPSAcMBQVVfeXFMT0xoWlVsa0poZ21Tc3VmZE4zalRJNFhENktBMHUwaEpnNlFTbld4alhFRDFPR0FWTjJNX2ZTV3dPeXpmaHNzdkxZN1lPRHRRX214WDhEYmNRcGo2OG5KeHNrVG5UTVI1OGpaSFMyNF90UWNqTks5N0EyN2c5OV90eGZpY2JRVXBtZkFaaktwZ3dpbUM2Q25hdzlwWU1qTkVOZHR0UjZwQVF1RlZPX1VxSTA2VFgzU3pGbHJ4akpvUFpKY0Jj?oc=5"
         },
         {
+          "domain": "wabe.org",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3ZZcGlvRzBuQ0JHZ09Gc21RZlJSbjI1NmJqa0dkRzlXVUhFdmhMeFpGVWIzLUtubFBOSUtmaURvSnl3NzJtQVNfeGxGa2hESVptTFFac3hPVWliR0hGbGs3aU5FTU84SmxFNFVCVlBfSTdJNnV1T1VvbE9rMWRKV0Z5aVVaUHVXUEZUdEh3?oc=5"
+        },
+        {
           "domain": "www3.nhk.or.jp",
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-03",
@@ -764,6 +770,12 @@
     "hr-3495-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "housingwire.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ydi1VUnB0Yk9raDZvN25UeTV5dGFqelZEUlRSemxoMEoyWk9UQ1JITlFfMkNfUWhZTUVlYjM4V1JvUGl3alpJOVY0OGw3WlZrNnpsUGJKY0EtTWd0OUd3d1l3b0w3eDhtN0dVQTRvN3c1MFlG?oc=5"
+        },
         {
           "domain": "quiverquant.com",
           "firstSeen": "2026-12-03",
@@ -1142,6 +1154,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-03",
+          "url": "https://rollcall.com/2026/12/03/republicans-search-consensus-last-minute-stock-trading-bill"
+        },
+        {
           "domain": "finance.yahoo.com",
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-02",
@@ -1152,12 +1170,6 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZeU5CSmNZLTJVQ01XUm8zSU5YUzg0ejI5Qk1pRlEybVhBN0txYnpJSWJEQmZTVjE2cVg0dVpDcFRWd0VsUGhpeVhrMVE0b01vcVdyWEJCaXdFcU1JMGFobTNia1VqdmxtemZoWEFVX1pvcmhrb3FZ?oc=5"
-        },
-        {
-          "domain": "rollcall.com",
-          "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-01",
-          "url": "https://rollcall.com/2026/11/30/republicans-seek-lame-duck-do-over-on-stock-trading-bill"
         },
         {
           "domain": "ntd.com",
@@ -1504,7 +1516,15 @@
       "mostViewed": null
     },
     "s-1020-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/"
+        }
+      ],
       "unratedOutlets7d": [
         {
           "domain": "timesunion.com",
@@ -1535,6 +1555,18 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa0RmTkRDWDBTX2VFdjZrUE82UlNQU2hEVERHYnU1Y01vYjhYVnNLMWJRTGZ2NG96R2UycURqcTJ6eWJJMHlya09nbGFralhJOE1PbFlla1BoNE44Q2dsZG5qS2JRdlBZd0pjdVREaWJJSW4xQURFVVh4N2p6VXFQLTlIYlc1SzJVMnhNcHZiWVkwQkFpQU84eWhSM1VURHlwRkkxaHBuaHpwZ0ozZk9SSjlB?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-1257-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "instituteforenergyresearch.org",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1ZZM2JUTm82OENQVFNicTdZZktZSEpGaGhZR0JhUFQ5b2ZnaVRRcUsyR0lQNU5rWHpuTXVreXJRbDNoY1lzRUVvckpCNkV0SFc2R1lFNUJuVExVQU1ReFUxUkVRaHJuTUVKMnp1Q2U1eEh5Z05NWmxTMnR1QkJTaEFsX3JLRTN2ZHBVdVlES1BqVWhlZG4tSDlfYnRRS2QtRWdoOW5CbW1jelZDcnRVYlM1SFRqalNTbGk4Q2UyNUktR1Zu?oc=5"
         }
       ],
       "mostViewed": null
@@ -1896,6 +1928,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "cfr.org",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVpoS05oUGIxNEtMMmExN2xzTlRoR2x0WFVRX3ZIZjlmYWR1ZG40clA5bnNFRUNoTzIySHBHX1ZLdDdZR3RDV1FJVXpTdWFOMk5Ba3pTQVVybkR1RFFlRTFKczRad0o1R3ZXVmhJLWU0ODloeHJsX0JDRVBsRDlHZUR2ZGR6WF9BLU1uRGl4Y05qa2JHSHpTVkYtUmM?oc=5"
+        },
+        {
           "domain": "realclearworld.com",
           "firstSeen": "2026-11-28",
           "lastSeen": "2026-11-28",
@@ -1930,6 +1968,19 @@
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-02",
           "url": "https://thehill.com/homenews/house/6254270-lawmakers-call-repeal-medicaid-work-requirements/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "sjres-209-119": {
+      "outlets7d": [
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://www.foxnews.com/politics/gop-senators-clash-public-hearing-youre-not-going-keep-your-word"
         }
       ],
       "unratedOutlets7d": [],
