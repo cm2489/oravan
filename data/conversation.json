@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-03T16:20:20.076Z",
+    "fetched_at": "2026-12-03T16:56:18.566Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-03T16:20:20.076Z"
+        "checked_at": "2026-12-03T16:56:18.566Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-03T16:20:20.076Z"
+        "checked_at": "2026-12-03T16:56:18.566Z"
       },
       "leans": {
         "center": {
@@ -330,6 +330,24 @@
       ],
       "mostViewed": null
     },
+    "hr-1628-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "aldailynews.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHJEU0FsZDc3UTRVTWktS1NoUzVSVGdMNDF5ZmJUVmNDVEtyREM4NHBIQ1JMeG5SaDVvNF9zd0hIeU1ERnlwU0R1aHBkSWoyMUpRUkppUnpKeEh1MVp4VHNVOXhUOFJlNnZodXFqdEQxQ2ZPSGlrZU51aEVVNWRzemVIUElqajZaYzV6bmZJUnRINHoxVTQ1eVk0R1o5M01Xc1VteUhyY1BvUURRTkhKVUQ3ZF8xSl9XN2h2X1c1S2c?oc=5"
+        },
+        {
+          "domain": "alreporter.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWRwM2RKRUxOa0NQdTFYMmVmUHJCdnduQXQ1RUpXZE9CVjk2N0YwTUx5S0YyWU9EVnlmaGVoenRwQThqTWRCRzNrLUI1ejREMFZ0bmJIMGJXVzRNQk1ORngyRzA3dG9ZUktYNXRibFQzdmxsQ1lGejVQYnUzaDBvOWZFUzZBWDR1NmF6WHBUcWxyY0NXMTEtTlhHak1WeXY2alJuZ2x3?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-1834-119": {
       "outlets7d": [
         {
@@ -373,11 +391,39 @@
           "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
         },
         {
+          "domain": "nytimes.com",
+          "lean": "left",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHdleElUZEFOU2pTaENCNDZFN0l1U3htckpnbkVPYVZIUnkwbDA4NDRPaTdtVkdCYWlQWm10cXRSdF9Va1NjY055MlRHSl91Y0VrTFFMZUV0T0lMSmlqZHlPOVFxWmtlNmlPS2QxSXlhUTBDQlFHdG16bDAxWFMyanVaOA?oc=5"
+        },
+        {
+          "domain": "pbs.org",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHBEMVdVZlZXMHdGUFF4T2hCbl9sY2xtNjJqUjFEc1d5SFMyb1U4UHFhVnF6MWpQV3NqNEJKdUZ4cVpRNkpONWpXN1E0ZE9ER0NRUVNPd0V3eWx3d1VlZXBHTzhaaUFPdER5ZG9NbzhBVndwWE51bDIzOXlPSEVTcmhfYlRNd3A5d0l4cWpJVDVGQjZRNThVZ3V5RUpGYTVlR19OcWJfeXd3Z0E?oc=5"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-03",
           "url": "https://thehill.com/homenews/senate/6255178-congress-epstein-transparency-act-2-explained/"
+        },
+        {
+          "domain": "time.com",
+          "lean": "left",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEFrcEVtckJtc3ZMVDBkZkh0QkNCbHQ1aDUyMEMxOEx0aHBBSDZ1cWJlR0FpWm11emd0Si1mNm5kUVBvcm9kaE5FVENiOV9JbXBkLVVFZEcwZ0J6T3BPN0tjckJtQ1NabXRBUXZVRXYwQmQ5Q3dmQ3VnYUk2TGpNYzBvMUxzRkRYSkpXeUl0N0Iyb0tR?oc=5"
+        },
+        {
+          "domain": "truthout.org",
+          "lean": "left",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0I2UUpONkVBdElqUDUyZ1VjUmFPSWtVRW5HWTNOdDJ3TzNCMXk3TldQZkNCV3BvcXFxUVpHRUlYUUZjcWtJN1VPSlVpZmJwNlNUdU1Id1RweGhyejg3OW5HNDVsZmtoU1plaWRtb01tdzVDTUlXU0tmdjR1Q2ZQTEVyS20xYkIzNnZHRVpLYk9kdG1XVnRhZkxkZHNSLWRIZGM3VGNSeE9rOFQwOTBB?oc=5"
         },
         {
           "domain": "axios.com",
@@ -415,20 +461,6 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0RSaGtscmNKLU5ZRURJTFVXTk5iZjhTb2JmdGU3Mkx6QnhKTEh0RmFfWFBrLVg3WGw3WUZfTXEzWE5vZXY5dUhuNnBFelZJQmxxQzdXczgyb2R4SVlTMVk3LTAxLUphQlJvODB4MlhBWmtDTi1OUEI5MW1TT0FveGxqaEkyejY0N3dGaWJ2c2w1OV85OHF6VXlPbjNVYVd2bkpIdjRBd1BaUXpHdFJ1OEIwYjBJeVVyRGc4aWMyTQ?oc=5"
         },
         {
-          "domain": "nytimes.com",
-          "lean": "left",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTRDQ19jTWtveUdVVGY0eGY1dGZid0VPRU92Mk5JemJnSkljVDM5eFNKaEV0ZWdWdDZFNU1lT010NTZmencwazZzVExScmlGR3RNRS1pclBMVUJXcEZ0VjE3dTJGR3VDbEwzNjFxQUFkTDJHdVZYWFlqS1AwVUZYSDNB?oc=5"
-        },
-        {
-          "domain": "pbs.org",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlV6YndhRGxDUnk1dWRjMFEwa0MwUTRzeEdVazF5M2J4UkhEc1JhLWF2U0VhblQ2N2N6bVB1QXNIUFI4RlFLNG9aaHV2aGd3U1Q5ZU5mSWxxb2lncWY0Nkl3TXduU0hEc0RDUW43aC1mVC1za2tQZ1pnbnZ0VjV0bkk0RXVyNEJ0N01YWDNsbEVQcXBIMnRGNHVlTFppMjdNZDRsZ3lqam5vb08zbGlnbVVGem5ZN0HSAbwBQVVfeXFMUDVXZUg0OEVva0s1N1NEWXZCcTZOcVpodmJsSmhuNEltWTJNX3dpWk5ya1IxcjBFc0hINDFxWXZnbXlKcTVqRW1ZbGFXSEhyY0M3bFJEMi01amVnazdpVGlpa2VrMF9kdExPTU9SckprVms2cU50U2hQaDJ1Z1pNTjhwWTBVUG1hbEVmWWZSeWEtTkJ2VWZYc0VyX2JiTkNJbThESFdkMEd5cTBrdHVkcXU5aTJzOHhRSmhRcGw?oc=5"
-        },
-        {
           "domain": "politico.com",
           "lean": "left",
           "firstSeen": "2026-12-02",
@@ -451,6 +483,18 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "aljazeera.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazJ3Y2NJOVR1YW5hMVYtSXlGbGtGa3MtdW5pNFcwQ1pYdUJJT2J2Tmk5NXd5YVk3WmlwekVWM2M5NW9nVzhBWXVhUjNYMUJNa3JZS2I1d3hmNUJnRUZBQVZMZjlibGlnNS1odzBsX3U0UVpFcTNWV2stSGFuQmxWSXpsc3VjU1czU3o3V18tNTVrdkJUMkNmcVVxN0cxSncwRm1z0gGoAUFVX3lxTE9nZlhCQUpXQTFqYkhVOFpKbkNfU3o2UWtyUXF4TnpFTUJjaWd3NjdHT0JnYVZlMklmam9EVmdfR3hVRS0wVWJqcE9QMGRzYmlRXzJSR215aDMya0xyNHRaWjhJeFVsTWtqNzNFRTFmb1RHNGJvXzg2SVZtUEhFUktwcWxHdDVjNWJVUFhMcEEwOEtuSHZoaDljQ3NoaFNocVFsZlotTkhRSQ?oc=5"
+        },
+        {
+          "domain": "euronews.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHEzTDdoQXlwWVEzUEp0OXpHZHRXYmx5Qm9JNU1hZ2Q1UHJGR3JOcnNOcDFmZXJkNERHOG9qemJmTlVXQWVtbzFTY3liclptN1BvTFlmYklsWW9JeGVSUGdKdE5WRW9SY25wbUhSVTJZaFU5TW1DQzRCbGt2WXZPck5xX1FYdzV3UDFtWlFLcWtqRE9VbUIwSHNSZE9fWXFEVHdyeXJnaWpIM3JZYnd0RFllQWNSamxXbTVBbFQ4OEM0ands?oc=5"
+        },
         {
           "domain": "france24.com",
           "firstSeen": "2026-12-02",
@@ -647,6 +691,18 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVWdDNERjbVI1YldVbFF4eENBX3E5OTlZdVFSanBkcU1YUXkwZ0FqbXlmb3FDNHBOQTlDbVMwejZRRmUyZzg1dWVVdXpOZTEwZWpzQjduRTYzOTBSaXpRVm9sZ29UckdSLVB5NWZaUWxzNXpUWjFTbmowWlpiVTVQSnVCS1FyVnpKUkVzY1hBMklPNGVIdmtEUGdIdG9IU2wwTmZzVzA0Q2ZQY0hDS2pOQ3ZzbkVFb2RnMHVoLUNTZVg2VHdjTTExc1NfZTdMTUY5ZERsZUxlN2dJWmNMQlBCUURCZnQ2SG9TNnQ1d0hrSG8xVVE?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-3514-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "fiercehealthcare.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdDbkRrZUd1QUctTHdkMTNUcF9HY3JCMzdWcC1QYjhfQzhRaG5HSmFFdDY4LUpYSGpzTnM1Z1AyYWRsaWIzLTJaTTBUV1VfQzNWbkppazl1VGxySE04UGtxQjAwNms2dTFIZUpnMlU2UFhPQjhRQ3ZzWDdnMzdKREVMTjdkZzFKYm9kTG5sSUpXNnBoc2R4SkFTdHRkaVRsc3Q3ZFZDcHpjSlU?oc=5"
         }
       ],
       "mostViewed": null
@@ -891,6 +947,19 @@
       ],
       "mostViewed": null
     },
+    "hr-6687-119": {
+      "outlets7d": [
+        {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-6825-119": {
       "outlets7d": [
         {
@@ -906,6 +975,20 @@
     },
     "hr-7008-119": {
       "outlets7d": [
+        {
+          "domain": "nbcnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTUyMjBvb3hoZ2xKVXQ4SFY5bzVuX3ZFSXphSWM4aDh0MGJNS3Y5RHJqNnZ6cDMwbTd2YW9pYVJPaTVuV3d3LXUtZkFKNUdoSDJ2WGFGbTZUdWRCb05JMEpoendsUmxwU2o2WGl1bFREcTZlX21Od2JCblpBSGVCUzVvUm42WjhyRXVPd2JHaWVsMjA2ckZaYl9DR0xDTURXbXdBMnlXZXJlYUJTTFNPaUk3aWJMeVFBcWc?oc=5"
+        },
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://www.politico.com/live-updates/2026/12/02/congress/gop-leaders-mull-tougher-stock-trading-bill-01188923"
+        },
         {
           "domain": "cnn.com",
           "lean": "left",
@@ -1277,6 +1360,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "oncodaily.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iY2J3ZVNaU3JqeGN2dEtwSW92TFhaVzlvWEJHWkV2Q2FnYWpSTkxRWjl0YlZmZXd0SUkwTXBiMGpJWHlyVWprYXk5ckY4UDkyVUNZMVdDRDl6OE5iVFB6LVVxSXJFb0VKNkM1MUlHQ3U0RXJz?oc=5"
+        },
+        {
           "domain": "quiverquant.com",
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
@@ -1595,6 +1684,18 @@
           "firstSeen": "2026-11-27",
           "lastSeen": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcVBxV2hzdjBuc0VuSlIyZ2hGXzhpeEp5UVBGMHNxcVd3elZUX3paY2RMRVZ0d3JyMHBJLXVJY3gzWWtJcnlDSm8xc28xdGJ5dEZtdHRnel9SVFJZOVA0X0FDcEZxNVh1VWMxdmtETUlsZWlSZHpQZ3VtY252Qk5GS3lCMTU3M20tVUd0M1lEd0VtNkF3WEZWbGxXekM5eHI0VzdtaWZTOHJtOUcwTW9Ka1h2UEZoa1Y3WWRacE1oZFPSAcABQVVfeXFMTXFQcVdoc3YwbnNFbkpSMmdoRl84aXhKeVFQRjBzcXFXd3pWVF96WmNkTEVWdHdycjBwSS11SWN4M1lrSXJ5Q0pvMXNvMXRieXRGbXR0Z3pfUlRSWTlQNF9BQ3BGcTVYdVVjMXZrRE1JbGVpUmR6UGd1bWNudkJORkt5QjE1NzNtLVVHdDNZRHdFbTZBd1hGVmxsV3pDOXhyNFc3bWlmUzhybTlHME1vSmtYdlBGaGtWN1lkWnBNaGRT?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-645-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "nebraskaexaminer.com",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUhNWGxWeGlTY1Nla1dDMnhtaXhRTVI2VVh3VHFIZGZXTDd2azNnbHItaTVubmx4NVotYlpjbXBOTGlyTE9XUEhGRk9PNURSQXdFU3RFZzFFdFViU1ZSSlVZY3lHWHI4WnJBbXd1Rjc5YUpCRXlFVVV3MFRzY3ZQMzNfeDZDQlRiYl96TTFtWEcweXUxVmdfLXhVVmNnZHZJSkZwenVnSm1hLXRlYW0yX2VfYVJJODNuTUhYbGs2M0ZNbm1waWhQaHRDUmUyR0NPbHc?oc=5"
         }
       ],
       "mostViewed": null
