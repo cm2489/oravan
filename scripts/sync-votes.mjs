@@ -110,6 +110,7 @@ import {
   resolveFloor,
   cursorIsAhead,
   rollCallId,
+  rosterChambers,
   sessionForYear,
   verifyVotes,
 } from '../lib/votes-core.mjs';
@@ -309,11 +310,12 @@ function store(parsed, chamber) {
   rollCalls.set(roll.id, roll);
   for (const m of members) {
     const cur = currentById.get(m.id);
+    const prev = roster.get(m.id);
     roster.set(m.id, {
       id: m.id,
-      name: cur?.name ?? roster.get(m.id)?.name ?? m.name,
+      name: cur?.name ?? prev?.name ?? m.name,
       state: m.state ?? cur?.state,
-      chamber,
+      ...rosterChambers(prev, chamber, cur),
     });
   }
   stats[chamber].stored++;

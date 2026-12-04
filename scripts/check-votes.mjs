@@ -100,6 +100,7 @@ if (process.argv.includes('--self-test')) {
     ['a party key that is a name, not the record\'s letter', mutate((d) => { d.rollCalls[0].totalsByParty.Republican = d.rollCalls[0].totalsByParty.R; delete d.rollCalls[0].totalsByParty.R; })],
     ['a party that counts no member', mutate((d) => { d.rollCalls[1].totalsByParty.D = { yea: 0, nay: 0, present: 0, notVoting: 0 }; })],
     ['a negative party count', mutate((d) => { d.rollCalls[0].totalsByParty.D.nay = -1; d.rollCalls[0].totalsByParty.R.nay = 2; })],
+    ['a malformed two-chamber mark', mutate((d) => { d.members[0].chambers = ['senate', 'senate']; })],
   ];
   let ok = true;
   for (const [name, data] of cases) {
@@ -107,6 +108,13 @@ if (process.argv.includes('--self-test')) {
       console.error(`::error::check-votes --self-test: "${name}" was ACCEPTED by the gate`);
       ok = false;
     }
+  }
+  // A representative who moved to the Senate (H001082, 2026-12-02): with the
+  // two-chamber mark, a House vote by a senate roster entry is accepted.
+  const moved = run(mutate((d) => { d.rollCalls[1].votes.yea = ['A000001']; d.members[0].chambers = ['house', 'senate']; d.members = d.members.filter((m) => m.id !== 'C000003'); }));
+  if (moved.failures.length > 0) {
+    console.error(`::error::check-votes --self-test: a member who voted in both chambers was REJECTED: ${moved.failures.join('; ')}`);
+    ok = false;
   }
   const verdict = run(good());
   if (verdict.failures.length > 0) {

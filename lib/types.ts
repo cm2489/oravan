@@ -437,6 +437,10 @@ export interface VotingMember {
   name: string;
   state: string;
   chamber: 'house' | 'senate';
+  /** Only for a member who has voted in both chambers inside the file's
+   *  window (a representative who moved to the Senate mid-Congress); then
+   *  `chamber` is the seat they hold now. See lib/votes-core.mjs rosterChambers. */
+  chambers?: ['house', 'senate'];
 }
 
 export interface VotesFile {
