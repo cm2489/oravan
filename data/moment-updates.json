@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-04T09:39:38.046Z"
+    "generated_at": "2026-12-04T19:03:52.931Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2462,6 +2462,34 @@
   "permitting-reviews-for-energy-and-building-projects": {
     "updates": [
       {
+        "id": "u_ff4d4faa",
+        "class": "status_change",
+        "vehicle": "hr-2347-119",
+        "day": "2026-12-03",
+        "occurred_at": "2026-12-03",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-04T19:03:52.931Z",
+        "text": {
+          "en": "The president signed H.R. 2347 on December 3, 2026.",
+          "es": "El presidente firmó H.R. 2347 el 3 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+          ]
+        },
+        "record": {
+          "action_text": "Signed by President.",
+          "action_code": null,
+          "action_type": "latestAction",
+          "source_system": "Congress.gov bill detail",
+          "status_from": "passed_chamber",
+          "status_to": "signed"
+        },
+        "ai": true
+      },
+      {
         "id": "u_2ea32f88",
         "class": "floor_action",
         "vehicle": "hr-2347-119",
@@ -3025,6 +3053,33 @@
   },
   "franchisor-joint-employer-standard": {
     "updates": [
+      {
+        "id": "u_d45b67a3",
+        "class": "floor_action",
+        "vehicle": "hr-5267-119",
+        "day": "2026-12-03",
+        "occurred_at": "2026-12-03",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-04T19:03:52.931Z",
+        "text": {
+          "en": "H.R. 5267 was received in the Senate on December 3, 2026, read twice, and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "es": "H.R. 5267 fue recibida en el Senado el 3 de diciembre de 2026, leída dos veces y remitida a la Comisión de Salud, Educación, Trabajo y Pensiones."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+          ]
+        },
+        "record": {
+          "action_text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "action_code": null,
+          "action_type": "IntroReferral",
+          "source_system": "Senate",
+          "day_position": 0
+        },
+        "ai": true
+      },
       {
         "id": "u_05acd0f7",
         "class": "vote",
