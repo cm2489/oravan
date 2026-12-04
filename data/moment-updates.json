@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-04T19:03:52.931Z"
+    "generated_at": "2026-12-04T22:10:34.917Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -3044,10 +3044,54 @@
           "updates:+1"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_ca548bed",
+        "generated_at": "2026-12-04T22:10:41.648Z",
+        "as_of_day": "2026-12-04",
+        "text": {
+          "en": "On December 1, 2026, the House agreed to the Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, by a recorded vote of 249 to 176 (Roll no. 332). In that vote, 202 Republicans and 46 Democrats voted yes. Republicans: 202 yea, 11 nay. The Senate amendment to the bill had been scheduled on November 25, 2026. On December 3, 2026, the bill was presented to the president, and the same day it was signed. H.R. 2347 is now \"Signed into law.\"",
+          "es": "El 1 de diciembre de 2026, la Cámara aprobó la enmienda del Senado a la H.R. 2347, la Ley Bipartidista de Asequibilidad y Empleos de Estados Unidos de 2026, por votación nominal de 249 a 176 (votación núm. 332). En esa votación, 202 republicanos y 46 demócratas votaron a favor. Republicanos: 202 a favor, 11 en contra. La enmienda del Senado al proyecto se había programado el 25 de noviembre de 2026. El 3 de diciembre de 2026, el proyecto se presentó al presidente y ese mismo día fue firmado. La H.R. 2347 ahora está \"Promulgado como ley\"."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-2347-119": "signed"
+          },
+          "vehicle_status_keys": {
+            "hr-2347-119": "signed"
+          },
+          "update_ids": [
+            "u_ff4d4faa",
+            "u_2ea32f88",
+            "u_1657eca3",
+            "u_474fb177"
+          ],
+          "roll_calls": [
+            "h-119-2-332"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-332",
+            "s-119-2-257",
+            "s-119-2-258",
+            "s-119-2-264",
+            "s-119-2-266",
+            "s-119-2-267",
+            "s-119-2-268",
+            "s-119-2-270"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+          ]
+        },
+        "changed_because": [
+          "status:hr-2347-119 committee→signed",
+          "updates:+2"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-02",
+      "day": "2026-12-04",
       "count": 1
     }
   },
@@ -3196,10 +3240,46 @@
           "first-summary"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_9117dbaa",
+        "generated_at": "2026-12-04T22:10:45.021Z",
+        "as_of_day": "2026-12-04",
+        "text": {
+          "en": "On December 2, 2026, the House passed H.R. 5267, the American Franchise Act, by a recorded vote of 231 to 187 (Roll no. 337). That day, the House also passed the rule H. Res. 1679 for the bill. On the passage vote, 210 Republicans and 20 Democrats voted yes, and 187 Democrats voted no. On December 3, 2026, the bill was received in the Senate, read twice and referred to the Committee on Health, Education, Labor, and Pensions. The bill was first listed on November 25, 2026. It has passed one chamber.",
+          "es": "El 2 de diciembre de 2026, la Cámara de Representantes aprobó el H.R. 5267, la Ley de Franquicia Estadounidense (American Franchise Act), por votación nominal de 231 a 187 (votación núm. 337). Ese mismo día, la Cámara también aprobó la regla H. Res. 1679 para el proyecto. En la votación de aprobación, 210 republicanos y 20 demócratas votaron a favor, y 187 demócratas votaron en contra. El 3 de diciembre de 2026, el proyecto fue recibido en el Senado, leído dos veces y remitido al Comité de Salud, Educación, Trabajo y Pensiones. El proyecto apareció por primera vez en la lista el 25 de noviembre de 2026. Ha sido aprobado por una cámara."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-5267-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "hr-5267-119": "passed_chamber"
+          },
+          "update_ids": [
+            "u_d45b67a3",
+            "u_05acd0f7",
+            "u_421fadb1",
+            "u_be67dc11"
+          ],
+          "roll_calls": [
+            "h-119-2-337"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-337"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+          ]
+        },
+        "changed_because": [
+          "updates:+1"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "count": 1
     }
   }
