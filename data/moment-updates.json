@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-03T16:20:43.393Z"
+    "generated_at": "2026-12-04T09:39:38.046Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2461,6 +2461,33 @@
   },
   "permitting-reviews-for-energy-and-building-projects": {
     "updates": [
+      {
+        "id": "u_2ea32f88",
+        "class": "floor_action",
+        "vehicle": "hr-2347-119",
+        "day": "2026-12-03",
+        "occurred_at": "2026-12-03",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-04T09:39:38.046Z",
+        "text": {
+          "en": "H.R. 2347 was presented to the president on December 3, 2026.",
+          "es": "H.R. 2347 fue presentado al presidente el 3 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+          ]
+        },
+        "record": {
+          "action_text": "Presented to President.",
+          "action_code": "E20000",
+          "action_type": "Floor",
+          "source_system": "House floor actions",
+          "day_position": 1
+        },
+        "ai": true
+      },
       {
         "id": "u_1657eca3",
         "class": "vote",
