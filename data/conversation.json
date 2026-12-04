@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-04T19:00:01.384Z",
+    "fetched_at": "2026-12-04T21:53:08.501Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-04T19:00:01.384Z"
+        "checked_at": "2026-12-04T21:53:08.501Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-04T19:00:01.384Z"
+        "checked_at": "2026-12-04T21:53:08.501Z"
       },
       "leans": {
         "center": {
@@ -554,6 +554,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "aa.com.tr",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQklGeWRueTZESjJpOXJuSExVcmRxcGo4SVFNLXFWRndwLXlacjBBa2U3Q2NLTGRHeURaWGNLTmxOWGZsUGZfU2IyNWlKSW5GOUtsRTRCbkhNUEhncjJsWko2RnNjMzRvS01TM3U1RklVSGc3anQ2TGlpWmtLNmltSzJ2dG51WGNPdFlidWFuc1RXSmVweEhJOTljTmQ4QlZt?oc=5"
+        },
+        {
           "domain": "abccolumbia.com",
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
@@ -582,6 +588,24 @@
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjd5Z254UmU1UVlQQVY3UjR3WnlibDhtdjNCOXJVMXZ1XzJNVEV0WWtEZzRBMGpvazVDRmtyMUhmNTBNekEwZmxYNjFiZ21KVGJLYTFJNWVUTlQ0WHZUR3BSbjlnUzF6RWlldDRhb3ZDb3JpdklYN3V3R1VrLU1ORUhWR3VnWHdYaWpoa3BYb3A1YVJKd0FQczNMZkNpM29N?oc=5"
+        },
+        {
+          "domain": "tmj4.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYU9HcTRYdGJFMzNVUHpEUzQ4ME1NNUJ2TkxVRG83TzFUSFQwcHptRkxwWVAtNjdhTk8yUnBoaktYVXE4ZzNENFBTcXpCT2pHbVR0NEotN1BJTWtjVk9CN0ZNcTgzYndWaDRaWktVNnk1RlRXbHRxM1BYYW5yX0dMWDhOSm5BcS04VUFvUUUwRWdRdWtTeFR1czYzZ1NtUTh0UldSZjVxQjk4RGhBT1pN?oc=5"
+        },
+        {
+          "domain": "tovima.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUjBhUl9Ybmd6NFRHTzB2WlZJbTNyeXE1NXNuaGM1UHpRSzhWbUhGWlpxTUdpd0puTDFiN215dFJKN3J5S1IwMGRHTUVtVXZaSGJMMjZRQlNERnhOWU15T0JWNDlFSnJqTHNhS2llM05TZFZOMUJoeVB0VWo3QU9qZHJGMUR1Y19vZFdaNGNMbGM?oc=5"
+        },
+        {
+          "domain": "vernonreporter.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUlPNTBlSUVEQWxUVC16WXFhTllBQ1drNHBwNjJ0dk00WElNcWJmOEQ0WEUyUFo1WE5EZ19abW1sREdkbjJvRTVDQ2dMNDMzaGxxWVpIZXpDZ1BsMXE0MTRNZHAyVG84U19EUVB3RVg2a1JGWU8zNXhmZ1dQWGxYcHRKZFdET2RodzBDc3RsMXU5QWxGZmJFX3h6TjR1VUJP?oc=5"
         },
         {
           "domain": "wfxrtv.com",
@@ -678,24 +702,6 @@
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONmJBQlQ5T28tYVRhRXRDNzFXRVY0NGNQNXdId0t5S1dWaW12Sm9sUURiTDFuRFlNSDFxTGNmdzJYbVZaY2lwUE1icTBjMk5NQlpIcVI5ZEd0aDJId01UbzZGUUJkT3VmNFNEVUtWZTF1TW9ic29oMngzazBNWFlZZjltTXR1aTBVRi11TnBsQ1ROaURzSjVjUm5QODZoekF0cURzN05KMDdBNl9JRUJVNdIBuAFBVV95cUxQd085Sk4xZ1QwVXYwYWZPZU11a2t1cG5IRklyN2tndFhLVXVxcnR4T2VJWFRJaV93eTVqVy1ycUV6ZXNvVmtmSXdlUUlqTEtTOTNQZlZiMDM5V2FLMGltMDZaUXNUeXJKeDlaS3dnODY3X2diUmthU2g4bXJxbWlyUFpPNU1nOVpoYW9IWXMydGJEbUl6dTh1QW9YLWhaOVlpU3hURW01SWotRUxCMDRfN3RyS3JhbkQ0?oc=5"
-        },
-        {
-          "domain": "rollcall.com",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX05USnZ0Q1lfTlhOX0JRUzNNLUd2RDRDdVJyczR5Qjg3bFZRVU1DUndZYVhLaURwYVEybElIVS1OQWpPclBlS1JlMFI5a1FDX3VNZzhDSGxOZkZfYWtYT0U0ZlZWUjViVVJrVTdsY0VMSjZTRHpJQjhFemRSZXZXMGFfLUtWVzByY25qNkFKSjZVTmZy?oc=5"
-        },
-        {
-          "domain": "washingtonsun.com",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzkyQnRwaFNjaUUzV1pIREZjWXVRbVg4N0d5bW1FRUQyZUZzRTBKYUM4X0l2TXBxeUhieVFybUU5OWExTV9GakRpV19DQ1JLUE5uT0JWVmxUd3Q5Q1dka1hmelJXVnowTTc2dG1hTUpKeHFSQV94dWtyb2VuVWFKQ08xZ2xOalJUWWxLN1RFT0tua0FYR3BIVTB2STF3TUhZc3ZNZg?oc=5"
-        },
-        {
-          "domain": "wtop.com",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzViUGxFNzhDeHdLV0hwLXYxN2tHV2dWVlY5NnFaemZnM2Q4T2RDQnRRV2VoRWRSWXdOLXFHWWhzRldHTVB3SUNNdEVNVHRxNktkTnl0NHduNElON0JCeGJSVDFwdGcycF9zelBSbkpVTGU4WElET0szWk1KMXNBYWp3amswS09VcGo0cUpBSkZlRXI0ODA1dnF6MHJsM3pGUWJlS2N3YXQ3dzFIRHFxT2NOTkx6LV9QOTZWTFQ5bmQwSGFjc2dyT0FjUXZTSHIzZzZmZnFaOA?oc=5"
         }
       ],
       "mostViewed": null
@@ -1193,18 +1199,18 @@
     "hr-7008-119": {
       "outlets7d": [
         {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-04",
+          "url": "https://www.politico.com/live-updates/2026/12/04/congress/house-gop-stock-trading-confusion-01194197"
+        },
+        {
           "domain": "nbcnews.com",
           "lean": "left",
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTUyMjBvb3hoZ2xKVXQ4SFY5bzVuX3ZFSXphSWM4aDh0MGJNS3Y5RHJqNnZ6cDMwbTd2YW9pYVJPaTVuV3d3LXUtZkFKNUdoSDJ2WGFGbTZUdWRCb05JMEpoendsUmxwU2o2WGl1bFREcTZlX21Od2JCblpBSGVCUzVvUm42WjhyRXVPd2JHaWVsMjA2ckZaYl9DR0xDTURXbXdBMnlXZXJlYUJTTFNPaUk3aWJMeVFBcWc?oc=5"
-        },
-        {
-          "domain": "politico.com",
-          "lean": "left",
-          "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-03",
-          "url": "https://www.politico.com/live-updates/2026/12/02/congress/gop-leaders-mull-tougher-stock-trading-bill-01188923"
         },
         {
           "domain": "cnn.com",
@@ -1484,7 +1490,14 @@
           "url": "https://www.politico.com/live-updates/2026/12/04/congress/revised-house-gop-stocks-bill-01193449"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "abcnews.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajZWTG8tQ0h3MDUxb09SaEpvdWw4cTRJcTB6YnVZWnZBSnBHRks0T0xGcUVmMzh4Slp3SFplaVhYTGJ2YkFCQ3FlRnZKSFl0T0htazFDblJZSEVlUGtNMUhXVUFNbHFsa0lMa2pYNkZHeUhfX2ZCYXZYcmpEM2pYZHdLSHFoRTd5VVN6cVZGZW9rYnNfdmRsLXp5WDcwekNMem4zOGRWZnFORGtVeG9FMGZfMm9QTjBnVGfSAb8BQVVfeXFMUDdqdGZRZUZjbnVEZ010MGZ4bU45YjZPem02Rm1sWmNTSVRFMEZVNU0tVHZsT2ZYbGl1LU9IVi1FQS15MDkxWUZFeFplRHZrczNMdGFDNE1LUzJoYjZRanFOTTY4RVI1UkdVWG9yWHVwaElnQUpjalRES2tyNTBja19rMDczLXd6QVIzTzgxeENTWnhEdWRjZEhqczJYRG55VjZPZ1I1SEl0c3dwQXdpZy1BTkZNM0wxYVpYYnliekE?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-9022-119": {
@@ -1554,6 +1567,12 @@
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41dTBWa3hNU3FQTDlOaDcwQzdZYkZHWk12RUZzUG5aQ1dNcmdrWWpmYm9hR0dOX29MRUtCY1QxamsyVG5lZy1DSFRSbTJfa2hrNDhNZk9hRk9ieTZKeDY4WHlnQzUyeDlZYnRSRjBxM3N4LUpJR0E?oc=5"
+        },
+        {
+          "domain": "nasdaq.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWtQV1Z6ZHE2OXhaTEt0S1FLYnJTY2FnR0Nlc1pHRWhkOVFHN3k1SFhtd3N0bEJqODV3aDRHT2RpUXF0TUhIVjBmMFEwWEd4MV9Yc1Z2ZTVaRVk1V1dMTnQzV3NIVGNzTmpQYXM5c0xpeUwwTkpWeTVXRFdVemlUYlV4U1I2Yk1PNUZSMklIbkNRblBlMklWQ2hpeHZaWVJhcnN3clc4VERieUY5NnFRQVMwTjZtOEhk?oc=5"
         }
       ],
       "mostViewed": null
@@ -1790,6 +1809,18 @@
       ],
       "mostViewed": null
     },
+    "s-3542-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "legis1.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83NVlmcFJ6dEc2MmhRbjNrWm4wQTQzQ3l4dkNFOV8xdlJQMWZhRnZDUVU0RTlST3E3Z1hMclNScTlOS2ItR0ZpcG5wcDBjVGx1aWpScFhiX3A5dGc1OTBwZzRDQ1o1TXlUdUZiemsxRE0yRno2VVRr?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-3647-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1894,21 +1925,40 @@
       ],
       "mostViewed": null
     },
+    "s-4601-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://rollcall.com/2026/12/04/chinese-car-prohibition-bill-picks-up-more-key-endorsements"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-4668-119": {
       "outlets7d": [
+        {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXRuNG1Cb3JJc1pucmh6U1A5UThfVWRGY2JyXzUzbTZBUGFMd0V3c3pGajVFYnV5aGJwWHNESTRDc0lwT0c5Wk1pMnQ3RFY2My1sWklNM3FHM0NFeGpOamxxbGIzekM5NF9pUkdZZlhYUk1SLTRfM3E0d1VhT05MTGdVQTRHemJMNmNKUzhIcW1DRldSdkJNUXQxNy0zYnl3N0IwTkNRM2hzNmFLVWllMWVXQkE1a0RJN3d3eQ?oc=5"
+        },
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-04",
+          "url": "https://thehill.com/policy/sports-gaming/6260056-house-to-vote-pcsa-legislation/"
+        },
         {
           "domain": "politico.com",
           "lean": "left",
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "url": "https://www.politico.com/news/2026/11/30/bipartisan-college-sports-bill-meeting-01185557"
-        },
-        {
-          "domain": "thehill.com",
-          "lean": "center",
-          "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-01",
-          "url": "https://thehill.com/newsletters/keeping-score/6248060-gop-college-sports-bill-push-lame-duck-countdown/"
         },
         {
           "domain": "washingtonexaminer.com",
