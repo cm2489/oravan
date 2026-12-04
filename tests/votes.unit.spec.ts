@@ -16,6 +16,7 @@ import {
   parseSenateXml,
   positionOf,
   resolveBillId,
+  rosterChambers,
   senateDate,
   sessionForYear,
   verifyVotes,
@@ -320,6 +321,31 @@ test.describe('check-votes gate', () => {
     expect(v.resolution.vacancy).toBe(1);
   });
 
+  test('a representative who moved to the Senate keeps both records (H001082, 2026-12-02)', () => {
+    const d = docFromSenate234();
+    const senator = d.rollCalls[0].votes.yea[0];
+    d.rollCalls.push({
+      id: 'h-119-2-200', chamber: 'house', congress: 119, session: 2, roll: 200, date: '2026-06-10',
+      question: 'On Passage', result: 'Passed', bill: 'hr-3633-119', totals: { yea: 1, nay: 0, present: 0, notVoting: 0 },
+      totalsByParty: { R: { yea: 1, nay: 0, present: 0, notVoting: 0 } },
+      source: 'https://clerk.house.gov/evs/2026/roll200.xml', votes: { yea: [senator], nay: [], present: [], notVoting: [] },
+    } as never);
+    // Without the two-chamber mark the gate still refuses the House vote …
+    expect(judge(d).failures.some((f: string) => /is a senate roster entry voting in the house/.test(f))).toBe(true);
+    // … and with it, both records stand.
+    const m = d.members.find((x) => x.id === senator)!;
+    Object.assign(m, { chambers: ['house', 'senate'] });
+    expect(judge(d).failures).toEqual([]);
+  });
+
+  test('rosterChambers: one chamber keeps the plain shape; a second adds both, seat from legislators', () => {
+    expect(rosterChambers(undefined, 'house', undefined)).toEqual({ chamber: 'house' });
+    expect(rosterChambers({ chamber: 'house' }, 'house', { type: 'rep' })).toEqual({ chamber: 'house' });
+    expect(rosterChambers({ chamber: 'house' }, 'senate', { type: 'rep' })).toEqual({ chamber: 'house', chambers: ['house', 'senate'] });
+    expect(rosterChambers({ chamber: 'house' }, 'senate', { type: 'sen' })).toEqual({ chamber: 'senate', chambers: ['house', 'senate'] });
+    expect(rosterChambers({ chamber: 'senate', chambers: ['house', 'senate'] }, 'house', undefined)).toEqual({ chamber: 'senate', chambers: ['house', 'senate'] });
+  });
+
   test('failure modes', () => {
     const cases: Array<[string, (d: ReturnType<typeof docFromSenate234>) => void, RegExp]> = [
       ['totals disagree', (d) => { d.rollCalls[0].totals.yea = 5; }, /totals\.yea is 5/],
@@ -334,6 +360,7 @@ test.describe('check-votes gate', () => {
       ['count by party off the tally', (d) => { d.rollCalls[0].totalsByParty!.D.nay = 2; }, /totalsByParty adds up to 2 nay, but totals\.nay is 1/],
       ['a party name where the letter goes', (d) => { const t = d.rollCalls[0].totalsByParty!; d.rollCalls[0].totalsByParty = { Democratic: t.D, R: t.R }; }, /not a party letter/],
       ['a party counting no member', (d) => { d.rollCalls[0].totalsByParty!.I = { yea: 0, nay: 0, present: 0, notVoting: 0 }; }, /counts no member/],
+      ['a malformed two-chamber mark', (d) => { (d.members[0] as { chambers?: unknown }).chambers = ['senate']; }, /chambers \["senate"\]/],
     ];
     for (const [name, mutate, re] of cases) {
       const d = docFromSenate234();
