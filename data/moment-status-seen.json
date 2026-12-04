@@ -62,7 +62,7 @@
           "text": "Received in the Senate."
         },
         "hr-8469-119": {
-          "fingerprint": "onFloor|senate||2026-11-20",
+          "fingerprint": "recordStep|||2026-11-20",
           "text": "Motion to proceed to consideration of measure made in Senate. (consideration: CR S5847)"
         }
       }
@@ -115,8 +115,8 @@
       "review_by": "2026-12-24",
       "vehicles": {
         "hr-2347-119": {
-          "fingerprint": "recordStep|||2026-12-01",
-          "text": "Motion to reconsider laid on the table Agreed to without objection."
+          "fingerprint": "signed||119-155|2026-12-03",
+          "text": "Became Public Law No: 119-155."
         }
       }
     },
@@ -124,8 +124,8 @@
       "review_by": "2026-12-24",
       "vehicles": {
         "hr-5267-119": {
-          "fingerprint": "passedWaiting|senate||2026-12-02",
-          "text": "Motion to reconsider laid on the table Agreed to without objection."
+          "fingerprint": "passedWaiting|senate||2026-12-03",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
         }
       }
     }
