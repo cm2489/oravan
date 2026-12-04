@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-04T09:39:26.390Z",
+    "fetched_at": "2026-12-04T11:28:49.470Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-04T09:39:26.390Z"
+        "checked_at": "2026-12-04T11:28:49.470Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-04T09:39:26.390Z"
+        "checked_at": "2026-12-04T11:28:49.470Z"
       },
       "leans": {
         "center": {
@@ -209,6 +209,18 @@
         "lastSeen": "2026-12-04",
         "lastWeek": "2026-11-29"
       }
+    },
+    "hr-10152-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "gatesnotes.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRteHpTS0d3QnRXeVBEQTA2Tm0ybjY4cmYtcWZJN3hmeDQxbkhxQkp5eGtFdHIxWWRheGJiaXJJR2FFemV3TnVneGFFS0xfczc2UkxoWk1YVEN2RXJuTGdyMTNHM1NjclJUMU9vWGtMMWFvVFpOdGRXOFdPODhodHBCSjN0ZUNDdlBOTnV1Yk1DT0kybjNobE4tTk80US1jZ0J2ZXpuRHJlRkJIV1NVZlE5c1Vtb0NLZnpJQ2JmaWQ3R1hrT084eXlBWE8tM1VtOXBNbVVB?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-10170-119": {
       "outlets7d": [],
@@ -402,6 +414,20 @@
     "hr-185-119": {
       "outlets7d": [
         {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUXkxTGQtbUVRMFZYYnA0UXlxWGJiUndFVEl0eHRGWUNaU0dHcGdFRjRNTkRKc0lyMXFBMEt3R2lRX0p1eUMyNUFEcXdzM0xFamNxMTdmLWNFY2hZb3ItSnNKMlJuNTh2T2xGRy1qWmR2MkxBME9sT0xYOVFaNEF3eW5tZUJ3dTEwRXhjeXVxZTA0SGtDWkVMX3NlY3dZNHI5UTE4SDY2aDEwTVNmdmlRclFhbGRZX0o3QmxaY2NB?oc=5"
+        },
+        {
+          "domain": "usnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUzJ5MGttdXZtVENmU05mMFI3ZF80TnhGYXA4Z256ZW5DUy1CU1l3WG12TkpMSkJCTHhuR0o4TlBodU1jcW5xRDRHMnZqR3FTVFZZOGE3SXBFQWhkTHkyUWpTbm1oYy1qWlFuTlc1R2VDaURtaE51Y291X1YwY0Q4Sm5hWmh4TDF1UDhSaW1DVDNuVVg3REh0MUNZQVJRZFhiUzJsUW9ZUXVOeTNaUVZWdHJJX01KWXFENS00SnpvU1h6azI0dHlLTG1HbjBoWXZDX0xF?oc=5"
+        },
+        {
           "domain": "nbcnews.com",
           "lean": "left",
           "firstSeen": "2026-12-02",
@@ -428,13 +454,6 @@
           "firstSeen": "2026-12-02",
           "lastSeen": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHBEMVdVZlZXMHdGUFF4T2hCbl9sY2xtNjJqUjFEc1d5SFMyb1U4UHFhVnF6MWpQV3NqNEJKdUZ4cVpRNkpONWpXN1E0ZE9ER0NRUVNPd0V3eWx3d1VlZXBHTzhaaUFPdER5ZG9NbzhBVndwWE51bDIzOXlPSEVTcmhfYlRNd3A5d0l4cWpJVDVGQjZRNThVZ3V5RUpGYTVlR19OcWJfeXd3Z0E?oc=5"
-        },
-        {
-          "domain": "thehill.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-03",
-          "url": "https://thehill.com/homenews/senate/6255178-congress-epstein-transparency-act-2-explained/"
         },
         {
           "domain": "time.com",
@@ -502,10 +521,28 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "abccolumbia.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU19yZ1Z2X0U4UU9iOEtLNHBCOVA4NlpwZWxUWnJrLUQ2eDhNVG1sWk5fQU9NYlFrRU9mejJMQVE0SG9jN0ctVHk5WWFRQ3k2VFhnZ0tNUXBaX2FobTd6Nk4xOWlVY2RCRWZKMy1id1JSM1FRRE1vdFJNelhkQnhIUGJybW5LLUNzeG9DZGJvSlUzSksxZmpIUE1XeFpVT19wRFJKYndVZGZhb3VWLUVFSUZTZ2tTYkoyRENSQURyNDRjQzZNYlFz?oc=5"
+        },
+        {
           "domain": "english.aawsat.com",
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXdlWjd2Rk0yVE9VRlV4V1hKVDBRRVZSaEdDaEpVOVVmOEJnOGlEZjQtSVJ4LVlCVHByaUhZellIV0FrbTNuN3A3QTVaM2FMRnUzRkNROUxIVWZFOVVLc3p5LTd6VDBqc1V0S3Awa3I5NldzLTJwTDRNbXFYZF83dWp5UF9lem1Dd2RsbjR1dERsSllaVUlOR2FIX0l0Zw?oc=5"
+        },
+        {
+          "domain": "jsonline.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbjQwMVI1SXdkYy1tam1tTl9kMkJxOWdJTnNKaVg4b1B0TnhQX21IbF9ub0pCWnV2S3VYTHQ5LU9KX3RfdTRvYUlMWUFucGNGVGJqdmg0dUJEX0o3QUs2QVo1X0lCQXBVZFZTUVBsVWdZMnFsNEtQS0tmUUZ6cHFEUlJEYTNRakVya3hBaEJoanhzdzZLNEpfQ3pTeFc3UFBGOEVpQ1c1QnVSQkFhUm8wTHEzdExCQ2dzMGs1VlR4R2F6OUxSOXFEZjdEMjdrSms?oc=5"
+        },
+        {
+          "domain": "wfxrtv.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wOGkxWVRpRGlzQ3lqTUNQcmJWN1lUclJJR3JJZ1RLNFJKMTB1c0k0Z3ZKeVlpeHRXZnltNFJKRGl5czVpcHluWjB6dmtsOHE1Ql9QT3NpVmhXM01pRWhUOEVaZzBzMFZtQ0pYaXJhZURDSHZzQTc5cTNUbkc2d9IBgwFBVV95cUxQSXkzT0VaV0xlZ0d3Q3JNY1ZBNmtfTUlqYW95VHFrMjRXdU83WnNyUXhjRWtrSVZ4M2lPaWV3SkhMSXZaMFZkZVFyZGxVdDJvRURDbTExZ25WS29OQ1BscmFrejA4cndVUjJVRVh6SFpRZ3pTV1FpUFhRRnJZUmJfMndjWQ?oc=5"
         },
         {
           "domain": "aljazeera.com",
@@ -1144,8 +1181,8 @@
         {
           "domain": "rollcall.com",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-03",
-          "url": "https://rollcall.com/2026/12/03/republicans-search-consensus-last-minute-stock-trading-bill"
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFViQV9MdmFYT1pXTDdnRDBIZ3ZQTmcxa054LTF1SndhbGRLOVpDaHNNcWlHancxYm14d2ZnY3VuT0phcTY1d0UwZVdXM1BOYjBkc3BjVUxDOHFGWURDZURUYVlNcFRveDVGajJtZWtsSnhkM09HY0lmOU9CcWpwaUtWQWlaaUlEbWE2NTEzelVVNVZ6eFcyT3ZB?oc=5"
         },
         {
           "domain": "finance.yahoo.com",
@@ -1337,6 +1374,18 @@
       "unratedOutlets7d": [],
       "mostViewed": null
     },
+    "hr-8954-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "nmpoliticalreport.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3duQ0g2LV9XZkE2RDFTQUJCTlV1dlRhbGhpQU9UZVQ1VlNfQnlHSXR2aWMxcExSazlUT09FVEdfVHAxR0tLMlNzQ0hPRFltV3J5RDNiRnBzV2FDVkpQVnVKRDc5WU1WMmdxbVcwRFhzcHVkWjdFcEk0SEdoTGFvazdWNTQwQXJtQ2dQV0w5WkQ3WHlmT3BOR09aMXV4dndKRFhsZmttMjNaWEF6XzJLZmpyeGRaWHhHRng1M0NMejNOMkk2TzhTdTU5WUN6eG9tNmZ1QUxPblQybnVwR3Rv?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-8957-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1396,6 +1445,18 @@
         "lastWeek": "2026-11-29"
       }
     },
+    "hr-9363-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "finance.biggo.com",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41dTBWa3hNU3FQTDlOaDcwQzdZYkZHWk12RUZzUG5aQ1dNcmdrWWpmYm9hR0dOX29MRUtCY1QxamsyVG5lZy1DSFRSbTJfa2hrNDhNZk9hRk9ieTZKeDY4WHlnQzUyeDlZYnRSRjBxM3N4LUpJR0E?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-9367-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1448,6 +1509,18 @@
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmpvWU5BeGpBck5rWUVfYkxhX3EwcDVNWE5IMEQ4VDlWdWVLSFREZGNibmtUYlFyaFpndGdIX0MyWkVEZk90Njd4UjBqVmc4cEozLTRjUmxhNDRJdUxkNFZBWEl4ZEIzZ1dPSkpqcXpTZjEzUlNZQ2diSmR4RnpocEwyMDZOeXMzemIyc0Nra0dPdXFleFhiSlAwS3c2YmFoMFE?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-1071-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "sana.sy",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uVlFZZl96NFcwZk92OEM4cGJRUVVhNHM2VjUwa1FPWXdwTVRvWGlNaGlIQzF2U196elRGUEpWU0tmd0RIX1dBdmRkZXhLNUhOb0tR?oc=5"
         }
       ],
       "mostViewed": null
@@ -1656,6 +1729,19 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ2NtYXVQUG1XU1hWSDZZR2NfY095WmdxZllPdnZIajdRWHc3NGRhTTBKMnZ2aTFHQTZuSGZpQzBTVlhIelBHemhIcGFRLVNVMmlYTFpUcElqZzlwMlNKeGRnWm9NTWRSMEdWU2RXOGdZazhDVTV0SE1yTWkxZlA3X1EwYnQ1SHZkSTBKLW1ieVl3SVJPLTFvdWQwc0FIUW1kdDg4QzdoVEE5UFl1Ym9KZzFYMA?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "s-4492-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "url": "https://thehill.com/the-120/6258411-gen-z-economy-hurdles-congress/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "s-4513-119": {
