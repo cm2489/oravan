@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-05T21:46:51.703Z",
+    "fetched_at": "2026-12-05T22:57:05.461Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-05T21:46:51.703Z"
+        "checked_at": "2026-12-05T22:57:05.461Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-05T21:46:51.703Z"
+        "checked_at": "2026-12-05T22:57:05.461Z"
       },
       "leans": {
         "center": {
@@ -420,6 +420,13 @@
     },
     "hr-185-119": {
       "outlets7d": [
+        {
+          "domain": "theblaze.com",
+          "lean": "right",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNaFhfVW1WZlJLZWJNSjlhQzFwLV9CRmNpWFhCUVVSUE9FTkpIYVBtT0R1RHR0bGh0TW0ybjJSS0JGcmRwYk9TaXo3d0ZtWnNFOWFsMmFGRC1DVGF4WWp6QXlEcnIzT0FVbFllWFZR?oc=5"
+        },
         {
           "domain": "usatoday.com",
           "lean": "center",
@@ -1891,6 +1898,12 @@
           "firstSeen": "2026-12-05",
           "lastSeen": "2026-12-05",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkZsX3dodTRmYmE3aG9Icml4a1BQRnJwN0U0cDN3Y3h3cy05X3Z0VEZQZTk5OWtNcEJNM05QUGw4blpUb09oRWo2LUJ0VlVOTWtObW55RGY3a05GMHJNYkswWHZvX1NveXFYX01aWV9MNzRHcktaYWpINUotREdUakhPR2xlZFFEU2sxYjFXaklKbzlpaS1FbVk3V2w4MFNNSU9VclpIdlppSjJsVFdaVmcxVUxYRld6S2FiWi01WQ?oc=5"
+        },
+        {
+          "domain": "tribuneindia.com",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWs4V09OMjd5Tkxobmhac1hoQmN3MkV2M0JkbW5uVmNMTnBjTWJwQl9OWkJ6Z1ZFNzE4WkkzZ0RCQk5RNmpjbTJBdC1GT09kRWloNXItbWZfYnBSTFE5b2FUS3J5U052T1U3cVhBRXZjeEduNGh4RGM4djdtaWFmTENpTmQ2RWlVVjB1bUk3b0ZiVEJOZjItdTliS19OQkdvVDFuM0I3a3hwRm1jcG9JN0psczg4SFRJXzA0YTBRS3dOX2twNFo3MWFhaXYxV25kQ1dZMVJsSjFrbUxo0gHcAUFVX3lxTE01azhXT04yN3lOTGhuaFpzWGhCY3cyRXYzQmRtbm5WY0xOcGNNYnBCX05aQnpnVkU3MThaSTNnREJCTlE2amNtMkF0LUZPT2RFaWg1ci1tZl9icFJMUTlvYVRLcnlTTnZPVTdxWEFFdmN4R240aHhEYzh2N21pYWZMQ2lOZDZFaVVWMHVtSTdvRmJUQk5mMi11OWJLX05CR29UMW4zQjdreHBGbWNwb0k3SmxzODhIVElfMDRhMFFLd05fa3A0WjcxYWFpdjFXbmRDV1kxUmxKMWttTGg?oc=5"
         }
       ],
       "mostViewed": null
