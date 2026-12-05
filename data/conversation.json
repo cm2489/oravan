@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-05T19:14:25.138Z",
+    "fetched_at": "2026-12-05T21:46:51.703Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-05T19:14:25.138Z"
+        "checked_at": "2026-12-05T21:46:51.703Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-05T19:14:25.138Z"
+        "checked_at": "2026-12-05T21:46:51.703Z"
       },
       "leans": {
         "center": {
@@ -201,6 +201,12 @@
     "hr-10152-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "lsbr.uk",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdVBYZkVQZkJSM0U0V0xHYXJrNnFaWExqc1RwZGJPbTJ5OHNDdXRCejg1eVF3aFFpbnM1RlBnU2JaME5GbUszT2tsVm5BUFdTb2hmZGlqbVZMUlh3TVJ3SVlacHNBUU05ZUZtRVp6dllYcnlzNWxUSEd2SQ?oc=5"
+        },
         {
           "domain": "gatesnotes.com",
           "firstSeen": "2026-12-04",
@@ -998,6 +1004,18 @@
       ],
       "mostViewed": null
     },
+    "hr-5775-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "aninews.in",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPaDN3M3ktUmlNSkZBSkhiN3pCdUxCbWdLbU9wWFlFa2pfZTdXelhYa1JaSlNJRWJmMFdzTzlheDRWaDBKc1FqaEtlWWFNaGpBX2pnRlVvNXd6ZHhLR2tSS3BaZGp5cTFjVEhfZHhPUkVqbVA5eXpvLWI3OEdwSUdqMVBHUHRzcktfTEx1X3pBYVdCWGtYWFJIeC1fbnRMc0QyQmNfM1VhVkoweVA5RUxBVk14Um9ObDh0Q3lwRE56MXBYNlVCWXNyd0t4MllILVJyLUlydkZYMGpuVHN4Z2g3TFJ0bi1KSFFDV1p1cmNFMmZMal9pR0xfNzFLMXhCQWRQQWtDSA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-6322-119": {
       "outlets7d": [
         {
@@ -1506,6 +1524,12 @@
     "hr-8992-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "newsday.com",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjlfbXhtU19jRzI5Ti1HOTY4MXJWeVJTRTdNbnpRWmlOcHE1RG82UmdRU19NeHlkemFIMnMtS1hnYlJaVjVZZXBVbmNQdWdBQnk5MjZSQnRKdGp6aWJuVXF2TEh3eUdsek9UTmtHeXJjSmNnQ0pOSkhDVFVlNnZmaFliY2MtMW41VUxlb1dXbjF3bjE1RnNldGFnSm4?oc=5"
+        },
         {
           "domain": "orlandosentinel.com",
           "firstSeen": "2026-12-05",
