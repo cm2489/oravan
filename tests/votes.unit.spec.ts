@@ -395,7 +395,12 @@ test.describe('data/votes.json', () => {
       expect(parties).toEqual([...parties].sort());
       for (const p of parties) expect(Object.keys(byParty[p])).toEqual(['yea', 'nay', 'present', 'notVoting']);
     }
-    for (const m of data.members) expect(Object.keys(m)).toEqual(['id', 'name', 'state', 'chamber']);
+    // `chambers` appears only on a member who has voted in both chambers
+    // inside the file's window (#589, 2026-12-04); the gate pins its value.
+    for (const m of data.members) {
+      const keys = Object.keys(m);
+      expect(keys).toEqual(keys.includes('chambers') ? ['id', 'name', 'state', 'chamber', 'chambers'] : ['id', 'name', 'state', 'chamber']);
+    }
     // Nonpartisan by construction: no MEMBER carries a party in this file.
     // The one party data here is each roll call's count by party, keyed by
     // the record's own letter.
