@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-05T01:45:49.770Z",
+    "fetched_at": "2026-12-05T04:04:28.905Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-05T01:45:49.770Z"
+        "checked_at": "2026-12-05T04:04:28.905Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-05T01:45:49.770Z"
+        "checked_at": "2026-12-05T04:04:28.905Z"
       },
       "leans": {
         "center": {
@@ -1233,6 +1233,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "whas11.com",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdmxra0Q1VWxONVlkN3d6TUs0UHhpQkl6b25KSHZKeXJhazVKQUF4bDU2Ujkzbng5M2J6aDM5QTBGaHZwTGdkNk1RUHVfaXlqa19hR2hTY2otd2pkcXh1eVJJck9vTXZNdmRDc1I5ZnlVT2xFMjBkRHYwc0hsOU0xUjZBZXBrTDRnMTVGUkxwcTdJQno1V05PYUxtYVhfUEotbDd1elpvZWVia1N6Mk1LN182b0xqZmo0UjI0d241cU0ycFhKbjRUV1JNbmxpeWJoM2ZkXzdqbWptUk9XRzV5aw?oc=5"
+        },
+        {
           "domain": "marijuanamoment.net",
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
@@ -1304,6 +1310,18 @@
         }
       ],
       "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hr-8313-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "thecollegeinvestor.com",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jbzVKeWF6aGxSR2RUUGhJZHhCdzJRTFlLTGJjR2k0d0s3eXQtenRVNEZVNGl3dmlTb1YtalpPSW5PMDVCcWlyZ2R1WXM0bTR0RFNTOFRrUzZXelpOQlpwYkRiaXprWU85dVBYRHVaOGRYMXFSQ1E?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-8552-119": {
@@ -1420,6 +1438,18 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "bnnbloomberg.ca",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYVlNX0VpdjJyaUw4VzRpdW9pTDd6Y2ZHa2ZhOWYyLWQ2MkZzQzdlWUxidFR6bXp0QXRkRlVRVzBXTnh4Ujd5SDVNQVZJNlN3TVBPQ2luY2U2RnVDckpUdTlvMTdDSU9NMFhRUGhaTHlxSUVwT1BVTnJQdFJmeTd2elpkcXRTaEtRR1cxWHo3cFEzZDIzR2ZUUmo0TnAzcVpMRm90eUJLQ051MHRJQWwzY1VQaXVpTlZXZ01DUUEzdVBsb1V4QkJsdjRPSjlIT0w4WmxYNWZnUE02QkUzTHhiQkJIZDBfZjdLQ2l3?oc=5"
+        },
+        {
+          "domain": "citizensvoice.com",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEdWN0EtclJrb3pEekVYOVZndHhsMDFYRUNSOTdvR0pUcTRuZ3liZVdCUnJXSVRVWnN4WXlPdVFVeXF6bVVnbnJhYWJFZVNtalhweDd4aUYtbDhSSTk4MnUxdTFkeE05R1J1dGFwSkdCU2k0a1FMaXpHeHNFWi1yVk15Zw?oc=5"
+        },
         {
           "domain": "abcnews.com",
           "firstSeen": "2026-12-04",
@@ -1767,6 +1797,18 @@
       "unratedOutlets7d": [],
       "mostViewed": null
     },
+    "s-4315-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "cannabisbusinesstimes.com",
+          "firstSeen": "2026-12-05",
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanEwa1R6RGJoeldaTVg5UlNreHlnTUtuM1MzWnJNT0pkVDJpWTBHQ3FTU05fVXUxM21mcEtQRTM3UnFUTzcya3dxWFItZS1nSFgzaE9EY2s1cENjaXNJdDFSYmpEcFZmWkcyd2xVM0RRTmxFbXV1ZnM4dEZ6TDAzMkZ1MVBreGlSbG1IdzMtRExQZWdDM0drVXdpcUJfaGNtUk0zM1JxZlJnREppOEN3VEhFWUQ5cUpoMVljWUJMT0UtbldzVk4ySw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-4335-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1835,8 +1877,8 @@
         {
           "domain": "rollcall.com",
           "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-04",
-          "url": "https://rollcall.com/2026/12/04/chinese-car-prohibition-bill-picks-up-more-key-endorsements"
+          "lastSeen": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczFHdjhUUkRMcXZmeXpka3lyTWJaVWFmYWRseEJQa0ZuaVgzVTZiN2t0MGtmNU9rS3QyZlFPZm1nSVNuRERNcG5SckhsNC1wUE10MFdweFJHWWlzUVJIVzdYaVNPekVFM2RiUW1zQkZUN0NmTzBnaTdCOE9SeXd5cWU5LV9yV3hIWlFEdlVSZ1FLYzluMEc4al9n?oc=5"
         }
       ],
       "mostViewed": null
