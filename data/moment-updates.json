@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-04T22:10:34.917Z"
+    "generated_at": "2026-12-05T10:36:42.809Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1362,60 +1362,7 @@
     }
   },
   "paying-college-athletes": {
-    "updates": [
-      {
-        "id": "u_9f7caf03",
-        "class": "floor_action",
-        "vehicle": "s-4668-119",
-        "day": "2026-10-05",
-        "occurred_at": "2026-10-05",
-        "occurred_precision": "day",
-        "recorded_at": "2026-10-06T15:05:58.309Z",
-        "text": {
-          "en": "S. 4668 was held at the desk on October 5, 2026.",
-          "es": "S. 4668 fue retenido en el escritorio el 5 de octubre de 2026."
-        },
-        "source": {
-          "kind": "congress_actions",
-          "refs": [
-            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
-          ]
-        },
-        "record": {
-          "action_text": "Held at the desk.",
-          "action_code": "H15000",
-          "action_type": "Floor",
-          "source_system": "House floor actions"
-        },
-        "ai": true
-      },
-      {
-        "id": "u_c46f6482",
-        "class": "floor_action",
-        "vehicle": "s-4668-119",
-        "day": "2026-10-05",
-        "occurred_at": "2026-10-05",
-        "occurred_precision": "day",
-        "recorded_at": "2026-10-06T15:05:58.309Z",
-        "text": {
-          "en": "S. 4668 was received in the House on October 5, 2026.",
-          "es": "S. 4668 fue recibido en la Cámara el 5 de octubre de 2026."
-        },
-        "source": {
-          "kind": "congress_actions",
-          "refs": [
-            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
-          ]
-        },
-        "record": {
-          "action_text": "Received in the House.",
-          "action_code": "H14000",
-          "action_type": "Floor",
-          "source_system": "House floor actions"
-        },
-        "ai": true
-      }
-    ],
+    "updates": [],
     "summary_revisions": [
       {
         "id": "s_5d3739fb",
@@ -1893,10 +1840,7 @@
           "vehicle_status_keys": {
             "s-4668-119": "passed_chamber"
           },
-          "update_ids": [
-            "u_9f7caf03",
-            "u_c46f6482"
-          ],
+          "update_ids": [],
           "roll_calls": [
             "s-119-2-250",
             "s-119-2-249",
@@ -1945,10 +1889,7 @@
           "vehicle_status_keys": {
             "s-4668-119": "passed_chamber"
           },
-          "update_ids": [
-            "u_9f7caf03",
-            "u_c46f6482"
-          ],
+          "update_ids": [],
           "roll_calls": [],
           "roll_calls_on_record": [
             "s-119-2-235",
