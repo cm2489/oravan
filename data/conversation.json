@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-06T19:17:23.803Z",
+    "fetched_at": "2026-12-06T21:36:41.982Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-06T19:17:23.803Z"
+        "checked_at": "2026-12-06T21:36:41.982Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-11-29",
         "week_label": "Most-Viewed Bills - Week of November 29, 2026",
         "entries": 8,
-        "checked_at": "2026-12-06T19:17:23.803Z"
+        "checked_at": "2026-12-06T21:36:41.982Z"
       },
       "leans": {
         "center": {
@@ -511,6 +511,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "wisevoter.com",
+          "firstSeen": "2026-12-06",
+          "lastSeen": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHJPLXVtMXB5MXVmWHJ0RnlYb0trZWxtb0J3a1BRV3VYdHBlbzdyRy1jVFhOUzZ0cU5IY1k1WWdSN3l2Wm9NSDhFd1QwdmgxTmp1RHhNdk5BNVUtbHAxMkNvQnVCUFVuNUQyZEtIUDJNdUszU2NkTnNMeG8yZFMxRFNWalMxT25vZU5aS0FvRUlLOW80Y0E?oc=5"
+        },
+        {
           "domain": "edition.mv",
           "firstSeen": "2026-12-05",
           "lastSeen": "2026-12-05",
@@ -653,12 +659,6 @@
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3ZZcGlvRzBuQ0JHZ09Gc21RZlJSbjI1NmJqa0dkRzlXVUhFdmhMeFpGVWIzLUtubFBOSUtmaURvSnl3NzJtQVNfeGxGa2hESVptTFFac3hPVWliR0hGbGs3aU5FTU84SmxFNFVCVlBfSTdJNnV1T1VvbE9rMWRKV0Z5aVVaUHVXUEZUdEh3?oc=5"
-        },
-        {
-          "domain": "www3.nhk.or.jp",
-          "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Na0ZJcU5FYi1hUk5zaUYzV2RIVERWdHFhaWdUVC1UWXJYWnZkclZIODhwNHZmZTBUb2tES2N1eS1BeFZQVmNlWURQTkdFWFlQX19wclptaUNMQWFGeDZmVzRqRQ?oc=5"
         }
       ],
       "mostViewed": null
@@ -671,6 +671,12 @@
           "firstSeen": "2026-12-06",
           "lastSeen": "2026-12-06",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNUt1QVdMWndqRk1BdHc3dkpDWFRQWmRLXzIzN0d6cG44SHM0UEUyUGZ4emEwYTk5bnA0Nml2MzBBR0dDTkdlNGJfMThua1VJZWlWZzBhaXhXYmFjM1RxWWsxcnhQeDR6WU5CZlptejJfZmlxMGlXdml2V3VVUi1TZWk5TEZhZ0NFNE9FWVZHOHlpbUZETFgybGtUVWxuaDZudjVpS3hEb1Q4QkVoMEpSNGhRR2FjS1YtaUc0Vm9yaFZNU1NULXhMUHVQVGhHSkIyTURrYnNCVHY5QdIB2gFBVV95cUxPNUt1QVdMWndqRk1BdHc3dkpDWFRQWmRLXzIzN0d6cG44SHM0UEUyUGZ4emEwYTk5bnA0Nml2MzBBR0dDTkdlNGJfMThua1VJZWlWZzBhaXhXYmFjM1RxWWsxcnhQeDR6WU5CZlptejJfZmlxMGlXdml2V3VVUi1TZWk5TEZhZ0NFNE9FWVZHOHlpbUZETFgybGtUVWxuaDZudjVpS3hEb1Q4QkVoMEpSNGhRR2FjS1YtaUc0Vm9yaFZNU1NULXhMUHVQVGhHSkIyTURrYnNCVHY5QQ?oc=5"
+        },
+        {
+          "domain": "dynamitenews.com",
+          "firstSeen": "2026-12-06",
+          "lastSeen": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFGc1hfb3F0T0phRUxNVnJ1MndUVzZDcWluQnhnUjhYR2FWelg4U2VfZVZvSzByRmNtOTNZOERYd2dseGRQWEx5VHpkWkhPcUNINi1aVkFaWkdZVzRBUFp4UjZqczBtOUFvOTJlOVNzR3ZmMzR2ejdOXzg1dWNkM2ZWTFlWM0o1OHhadjRsbFkyZ1BQRE5iT2VsMi1pb2fSAaQBQVVfeXFMTnNyaEtwRFM2VE5lZE1oWlVQZ3g1WEFwZllUTC1fcl9tYTBBV1kydXM1d1U5NUlZZllXNkRDMS1YMUFVR0NXUkx6RzlYcmpEUXlOckFwaTcyTEN0WG4wc1l5Q1M0MngwTFlTRWNYVjIwWE5SNVRwa1hWTlFvWXV6Z1hqaUctS2I4bXdzdEVXcVZQM2gxb3B1SmtMMjdIdkZQQVZLblc?oc=5"
         },
         {
           "domain": "english.varthabharati.in",
@@ -695,6 +701,12 @@
           "firstSeen": "2026-11-29",
           "lastSeen": "2026-12-06",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ3hLWEFjelAyb241WEhpMEVsZnJzaHRUaHJGU2x2OHVUb3FlTG5aVW15MzNLZ0Z3MTFDQlp6Z2VnUjJ5ZzZCVWRBQ0lFSXEwNkpsMTZ4aVFjMGczQ0pqMC11SHg3TGRyMUtOX2dBeC1TSjZHdTR3cW5ZNDdaM1F1d2NRZFR6M1pxYmNCeko3MzE1X3VFVS1jTTVndjdnWk9CcXpyOE5IV2VJMmxfNk03UzNPRFJINTNGRUpNWFl0M0xnNVhwMEZRYllvZWJCWDFaNjVqZE55SDhXMnpGdjdiRmw2T094M09JRG9LNDF0RdIB_AFBVV95cUxOQTQxSWFTb2ZYNGxSVFYzV2hLYlF4VEhaelNoX2VaTTRDd1VDWDNOWmFEY05RLWpsSjFSekF6eDg2Vm1CX21jSTJpbFdRT0VsUm4tc0xYb0xGMDc2TklGdHkzUzhDYjZuU3NrZkQyeko0VjVBSm1kSkgtSDlpMlhHN3RkMnpacXFobjRZYnRBa3dvTm1fcmxKVWpTZzZKWmJ2M2VsVnBTd00wLUZjRmM2cUNuZXQ2ODVJYUJ1OTlkQjhsWFVBdk5XdGFGRktoaFVZN09Rd1R2MDQyWXRJQlNfRWFoTVJLUEJvd1BNa0lIeWU1dGQ4RkhKVklwQnk?oc=5"
+        },
+        {
+          "domain": "pragativadi.com",
+          "firstSeen": "2026-12-06",
+          "lastSeen": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGJCb3pvRHp1Vzl4RTdHZUFjQU1UU1ZTLUk1V3BQUnJXT1YxV1NMNWptNzRaQlhTQTFlUVpoa05RM1ZTazdnZjVJNGNlbHdydlBiRnpnWVhTZjh3WGNIZndhTkV5QnE0d0swbW5fdDlBUzZRVFBjRkR6RHhfTjM1U3VHZko1aDBUdHR3QUJTNU83dFgwbFYydVFyWHhqLXJkWDlEeA?oc=5"
         },
         {
           "domain": "timesofindia.indiatimes.com",
@@ -1010,6 +1022,18 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "outlookindia.com",
+          "firstSeen": "2026-12-06",
+          "lastSeen": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONmc4enBBUko3N2dpOWh1eURvR0JjUEFkMDlmY0lDcWVXZktvWWNfbDlUaDVGSGQ3UnJqVGxpYzVnNzExSDM1OTZWRjlPWE0ySjVjM0ljTVVydThTSXlJZmRWbl9zTzhiS2c4S0s5V2o3M2hJSXJWbEdSUWRkWHNjLUk0ZUIzRjFCbjF2eXdaalZOeXJTTlJTRlM3RWpnUUcxMktRNmpzVHNPRl9ZYkRTU0ZaVW9QdC1lR1Y2d1R0M3LSAc4BQVVfeXFMT0YtSHI2cWtWZG9pNGFmSE1jYzJoOGFQUkJNQ2NEWEdHcmNWMERRa244UXpRc3pYYWRwVVg5c19faEJRNlk1ZnlFdWItZG04d3F5Z2ZBU2hlcjJDWkNpaFE1X3NWU080c2pfeFBBMGZkeXZPbTIyZlE4aC1ack9NQlNKZ1VGVjF0ZmtoSlJabXFnT0JlMklTSGtVZjZBOG5YMlVTd0llN3ZCZkFEZ1l6N3BISEdxM0JGVVBHSjQ0clA5NHgzZFRDMEpIMGMxNHc?oc=5"
+        },
+        {
+          "domain": "thesamaja.com",
+          "firstSeen": "2026-12-06",
+          "lastSeen": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY1FNRVNHTWRxaDVISlJOUTg4Z3QzRG50YU5oVDE4cnFSOFpoYzVVLUgtOVZMLTlEM0pOeVQ1QmpoSVgtRkR3LVhTZFg1R2lOeXBvUjhIeEZWQy01djV1Rm1wVVc2XzVDQU9nN0tDdzZucHVQRmZtNXFwLUZVcEtmTlkzWHpzVkFyeWpRRnVuTk1yZ1htSWd0T3ptaTdodHVxX0xkdEJEdmZrbGc?oc=5"
+        },
+        {
           "domain": "aninews.in",
           "firstSeen": "2026-12-05",
           "lastSeen": "2026-12-05",
@@ -1133,6 +1157,18 @@
         }
       ],
       "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hr-6461-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "thenextweb.com",
+          "firstSeen": "2026-12-06",
+          "lastSeen": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LR2FLdmhYV0hBYjFuMUhzZkxaaGFaY2VUMi1HUTl0LU1CcFhhQTRkRF8tYk9WTkhhR0wzQ0NLZy1LaU1BRGtyUERSZ21STGhtcUFYNkd4bXpWU1pqclBGOEh1cmV0QkdvbjNOMjY0Zzk3c1RqNHpqYmJPbw?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-6509-119": {
@@ -2103,6 +2139,18 @@
         }
       ],
       "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "s-4830-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "hawaiifreepress.com",
+          "firstSeen": "2026-12-06",
+          "lastSeen": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObWI2Q2lQcGh2c3JLQkJzNXdIWm9icmJ0d3BmY1JEUFJLVXhkMmNaSXBLbnBpdFBObjZSd252Y1FVVmV1MXFlOVlZclZEdWVZSTZWLWpMZ3pQQVBXVFY2QTlmM1RDdzQ4UHdqMlMxamVqeEoyYTJGRVNKbTUyZU84U3VzVlppMkVSNnduZlZkb2IzS2FyWDRoVVN0VnI3ZVNldVgtUGlFQWREYTN1enJFNnZUYTREWVlf?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "s-4870-119": {
