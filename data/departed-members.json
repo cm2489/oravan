@@ -1,5 +1,18 @@
 [
   {
+    "bioguide": "A000383",
+    "name": "Alan Armstrong",
+    "first": "Alan",
+    "last": "Armstrong",
+    "type": "sen",
+    "state": "OK",
+    "district": null,
+    "party": "Republican",
+    "served_until": "2026-11-30",
+    "served_until_source": null,
+    "left_file": "2026-12-07"
+  },
+  {
     "bioguide": "C001078",
     "name": "Gerald E. Connolly",
     "first": "Gerald",
