@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schema": "floor-signals/v1",
-    "fetched_at": "2026-12-07T01:51:50.344Z",
+    "fetched_at": "2026-12-07T11:27:06.168Z",
     "sources": {
       "daily-digest": {
         "status": "ok",
         "detail": "1 announced measure(s)/nomination(s)",
-        "checked_at": "2026-12-07T01:51:50.344Z",
+        "checked_at": "2026-12-07T11:27:06.168Z",
         "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-04/html/CREC-2026-12-04-pt1-PgD1095-6.htm",
         "published": "2026-12-04",
         "covers": "2026-12-07",
@@ -15,11 +15,11 @@
       },
       "billsthisweek": {
         "status": "ok",
-        "detail": "24 scheduled measure(s)",
-        "checked_at": "2026-12-07T01:51:50.344Z",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-30",
-        "covers": "2026-11-30",
+        "detail": "57 scheduled measure(s)",
+        "checked_at": "2026-12-07T11:27:06.168Z",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-07",
+        "covers": "2026-12-07",
         "covers_label": null,
         "via": "docs.house.gov"
       }
@@ -49,137 +49,137 @@
     ]
   },
   "signals": {
-    "hr-11142-119": {
+    "hr-10443-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Stop Insider Trading Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-25",
-        "covers": "2026-11-30",
-        "covers_label": null,
-        "track": "rule",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
-      "stale": false
-    },
-    "hr-1520-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+        "quote": "American Procurement Improvement Act of 2026",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-1628-119": {
+    "hr-11236-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "761st Tank Battalion Congressional Gold Medal Act, as amended",
+        "quote": "Banning Congressional, Presidential and Judicial Stock Trading Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-04",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-1669-119": {
+    "hr-1493-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program, as amended",
+        "quote": "To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment of traumatic brain injuries, and for other purposes.",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-185-119": {
+    "hr-1964-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Epstein Files Transparency Act II, as amended",
+        "quote": "Las Cruces Bataan Memorial Clinic Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-30",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-12-01T01:51:13.433Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-2332-119": {
+    "hr-2001-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "SHARE Act of 2026, as amended",
+        "quote": "Action for Dental Health Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-2347-119": {
+    "hr-2488-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Bipartisan American Affordability and Jobs Act of 2026",
+        "quote": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
         "quote_lang": "en",
         "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-25",
-        "covers": "2026-11-30",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
-        "track": "rule",
+        "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-2785-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
     "hr-2913-119": {
@@ -196,331 +196,958 @@
         "track": "unspecified",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
       "first_seen": "2026-12-05T10:36:27.993Z",
       "stale": false
     },
-    "hr-3100-119": {
+    "hr-3286-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "CHILD Act of 2026, as amended",
+        "quote": "Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-3495-119": {
+    "hr-3334-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Direct Seller and Real Estate Agent Harmonization Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-25",
-        "covers": "2026-11-30",
-        "covers_label": null,
-        "track": "rule",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
-      "stale": false
-    },
-    "hr-3514-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Improving Seniors’ Timely Access to Care Act of 2025, as amended",
+        "quote": "USCP Empowerment Act of 2025, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-4382-119": {
+    "hr-4283-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+        "quote": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-4449-119": {
+    "hr-5645-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Advocating for Small Business Act, as amended",
+        "quote": "Pray Safe Act of 2025, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-4624-119": {
+    "hr-6099-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Muhammad Ali American Boxing Revival Act of 2026",
+        "quote": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "hr-5267-119": {
+    "hr-6685-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "American Franchise Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-25",
-        "covers": "2026-11-30",
-        "covers_label": null,
-        "track": "rule",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
-      "stale": false
-    },
-    "hr-9503-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026, as amended",
+        "quote": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment., as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-1157-119": {
+    "hr-6869-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Women and Lung Cancer Research and Preventive Services Act of 2025",
+        "quote": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-162-119": {
+    "hr-7031-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Recruiting Families Using Data Act of 2025",
+        "quote": "Making National Parks Safer Act, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-3296-119": {
+    "hr-7254-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025",
+        "quote": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes., as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-4394-119": {
+    "hr-7495-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Promoting Police Leadership Act",
+        "quote": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-4631-119": {
+    "hr-7882-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Expanding Whistleblower Protections for Contractors Act of 2026, as amended",
+        "quote": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-4850-119": {
+    "hr-8225-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Diversity Jurisdiction Inflation Adjustment Act",
+        "quote": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-494-119": {
+    "hr-8276-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "National Plan for Epilepsy Act",
+        "quote": "Quindaro Townsite National Historic Landmark Act, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-645-119": {
+    "hr-8326-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "North Platte Canteen Congressional Gold Medal Act",
+        "quote": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     },
-    "s-921-119": {
+    "hr-8359-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Tyler’s Law, as amended",
+        "quote": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-        "published": "2026-11-24",
-        "covers": "2026-11-30",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-07T01:51:50.344Z",
-      "first_seen": "2026-11-30T11:29:13.579Z",
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8409-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Post-Disaster Protection Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8419-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8463-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-04",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8546-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8597-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Air Traffic Situational Awareness Enhancement Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8674-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Geese House Site Conveyance Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8730-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Connected Vehicle Security Act of 2026, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8735-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "American Sovereignty and Monterey Historic Military Site Study Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8945-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-8999-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-9026-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-9148-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Scipio Jones House Assessment Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-9416-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Ocmulgee Mounds National Park Redesignation Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "hr-9489-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "GRACE for Military Survivors Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-1051-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Historic Greenwood District—Black Wall Street National Monument Establishment Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-1112-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Big Bend National Park Boundary Adjustment Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-1377-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Theodore Roosevelt National Park Wild Horses Protection Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-2245-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-2339-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "EARLY Act Reauthorization of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-2563-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Global Investment in American Jobs Act of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-257-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Promoting Resilient Supply Chains Act of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-2682-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-2754-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Crystal Reservoir Conveyance Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-2887-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Route 66 National Historic Trail Designation Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-289-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Youth Poisoning Protection Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-2934-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Protecting Americans from Russian Litigation Act of 2025",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-04",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-3257-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "John A. Hauser Mental Health in Aviation Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-3258-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Aviation Medication Transparency Act of 2026",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-388-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Promoting Resilient Buildings Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-04",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-432-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-4395-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-04",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-4460-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Rural Community Hospital Demonstration Program Reauthorization",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-546-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-675-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Theodore Roosevelt Presidential Library Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-02",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
+      "stale": false
+    },
+    "s-861-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Disaster Assistance Simplification Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+        "published": "2026-12-03",
+        "covers": "2026-12-07",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-07T11:27:06.168Z",
+      "first_seen": "2026-12-07T11:27:06.168Z",
       "stale": false
     }
   },
