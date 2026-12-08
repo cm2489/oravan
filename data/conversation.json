@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-08T08:04:40.632Z",
+    "fetched_at": "2026-12-08T13:07:40.978Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-08T08:04:40.632Z"
+        "checked_at": "2026-12-08T13:07:40.978Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-08T08:04:40.632Z"
+        "checked_at": "2026-12-08T13:07:40.978Z"
       },
       "leans": {
         "center": {
@@ -1352,13 +1352,27 @@
       "mostViewed": null
     },
     "hr-7567-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html"
+        }
+      ],
       "unratedOutlets7d": [
         {
           "domain": "agrolatam.com",
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWlPcFE3ZjhtUENCM2hpUk5MZl9DWjZGc01kdEZTQzZ0bjFFazRWVGJoTWVzMzZlNm9pY3BnT2QwUVZNaEw0eHNrZk5JLVNpMTFTd3EwQ0ZacVBmZkhZWldaYUlBOGtuLW5mRkdMYUk4cEpUby0yUzdkdE9DM09SZ3c0b21sRmJELWxpYVhReU5DRmhOZWc?oc=5"
+        },
+        {
+          "domain": "en.edairynews.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamFQNFcyZ21oNTVrR2piWXNUZnQ1b3NrVW9sS0pZV28yVTlEdTFIWkZBemlQZ0RvMUlXMTBXVW12RW1IWVVTRDQ5WDJGSWxCdzhpYkZvRTNwTnhvMWp4bHI0MGpFUXZUZUF5Nm40c1REbXZ1Zmx4c0FQZndySU5SdFVIajRjS2dKNGRjejgyYVFIOFU2alBGUGZwZFFhQQ?oc=5"
         },
         {
           "domain": "islandpacket.com",
@@ -1450,6 +1464,19 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jbzVKeWF6aGxSR2RUUGhJZHhCdzJRTFlLTGJjR2k0d0s3eXQtenRVNEZVNGl3dmlTb1YtalpPSW5PMDVCcWlyZ2R1WXM0bTR0RFNTOFRrUzZXelpOQlpwYkRiaXprWU85dVBYRHVaOGRYMXFSQ1E?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-8419-119": {
+      "outlets7d": [
+        {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-8552-119": {
@@ -1935,6 +1962,18 @@
       ],
       "mostViewed": null
     },
+    "s-3958-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "sanjuandailystar.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTTBEbUYtM0dOdDdPRUVNcmF5MFJXUk95amhCb3g0NU1RV0JjdG9WMGZ1cy0wNm1vZ0JuRlI0T0c1SU1icnBaTHJwWHI2cFB1MTlVT1k3SkQtOHVSMnZBXzZlV3ZScmRqcG11OW9CN1J4RUN1YWdxVVhBNl9XZndxQkM1MGRocnFLTi1sUTJjdnBSVl9FZlU2TUlFMklhZTdwYTB1ZGtNWGg?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-4140-119": {
       "outlets7d": [
         {
@@ -1980,6 +2019,18 @@
           "firstSeen": "2026-12-05",
           "lastSeen": "2026-12-05",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWs4V09OMjd5Tkxobmhac1hoQmN3MkV2M0JkbW5uVmNMTnBjTWJwQl9OWkJ6Z1ZFNzE4WkkzZ0RCQk5RNmpjbTJBdC1GT09kRWloNXItbWZfYnBSTFE5b2FUS3J5U052T1U3cVhBRXZjeEduNGh4RGM4djdtaWFmTENpTmQ2RWlVVjB1bUk3b0ZiVEJOZjItdTliS19OQkdvVDFuM0I3a3hwRm1jcG9JN0psczg4SFRJXzA0YTBRS3dOX2twNFo3MWFhaXYxV25kQ1dZMVJsSjFrbUxo0gHcAUFVX3lxTE01azhXT04yN3lOTGhuaFpzWGhCY3cyRXYzQmRtbm5WY0xOcGNNYnBCX05aQnpnVkU3MThaSTNnREJCTlE2amNtMkF0LUZPT2RFaWg1ci1tZl9icFJMUTlvYVRLcnlTTnZPVTdxWEFFdmN4R240aHhEYzh2N21pYWZMQ2lOZDZFaVVWMHVtSTdvRmJUQk5mMi11OWJLX05CR29UMW4zQjdreHBGbWNwb0k3SmxzODhIVElfMDRhMFFLd05fa3A0WjcxYWFpdjFXbmRDV1kxUmxKMWttTGg?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-4189-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "subscriber.politicopro.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGUzcjBJNHZiYjRjUGNfMlJvVE5hcDYyM1RRRzRoaXRWLVVyckJxWWhzSTlGdlJEZ1lETm9STEdUcE8yZktBc1lxLTh6SFRoYmNaSEJ6VEhWOVJpRDVnRU16LVJUV0hicm5BSDJEYUxubFRxU2RuWEF6U2pvSFY5elhJVHlfYllTUjJOcWdwZGVkV0hNdzZ4SzEySW5aTDhjTkM5ejNFQ2tuM3J5SWd5TURHNU93Zw?oc=5"
         }
       ],
       "mostViewed": null
@@ -2280,6 +2331,19 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRQmJBRW8tMnluYnNMcEsyVmw2NlZnMWJXMUg5NnpxN3FESDV3c3hNbzE4NG1tOEIwSVQ2b1RJOUhyejhWOW5uNjJvNWhMMXBFN2xUQlhiWVN6QnZ0VnNUenphTFhWbWRxWlhTbmFqYw?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "sjres-189-119": {
+      "outlets7d": [
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://www.foxnews.com/politics/rnc-presses-supreme-court-uphold-proof-citizenship-push-protect-vote-2028"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "sjres-197-119": {
