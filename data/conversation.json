@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-08T04:05:14.274Z",
+    "fetched_at": "2026-12-08T08:04:40.632Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-08T04:05:14.274Z"
+        "checked_at": "2026-12-08T08:04:40.632Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-08T04:05:14.274Z"
+        "checked_at": "2026-12-08T08:04:40.632Z"
       },
       "leans": {
         "center": {
@@ -829,6 +829,18 @@
         "lastWeek": "2026-12-06"
       }
     },
+    "hr-2916-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "mysuncoast.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUVlTnBHUy1raFF3Rnh4aE9MMmR3dC1pcmtuMUdVUUlIck1oVnF2S2dpUkVwSEZwU1lWOFExRVNjbHB1X04xWktjNW43Sm8xSU5tRWw4V2xWTkcwM0szZzVZUHJOLUtUbkVmMTlzQWtNZHk0anVUV3k2VDFyNmdWMEU0LVhkTkwxZXl30gGfAUFVX3lxTE56WTU0UkQ4NFlpS0xrV3NEVE4zVEwxZDE4WDNUWVU4T0otZGVFZl9rejB3MnhYRzZlaDZicGJjTlV6WEV5UlpBMkZLcWVHZzBBTk1oNXB0aWNCNXFXaFV2ZzhudEdzcmYycFNrZDkxLUF1S0hjRVZxZVFQM3k0REFXd0FSaWlSOUplMzYwMy0tQmpRV1pDMUkzY2lIem5TNA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-3100-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1371,6 +1383,12 @@
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNURmaDRzaXZJNzFsdlo4TmtoMkM5RDBXc3hGWmFkWHRWNl9iLUpGWkVlZlhQQVg1cnEwQW5ySTFuSkNVblFDb0JmWUppNlpEYmVqY09CVEFaLTg1aWYyOURsQ3ZIVEMyWVp5cm52c0hwc0p4eWNjX2prbWEwUmhhaVFuc3BPYWNXZlJsRExPR1gyZTB1a1RIRjBtNmZiMUNtTFFVZldFMzduU3M?oc=5"
+        },
+        {
+          "domain": "theolympian.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3l3aWpaNTFDbVNxbmJwenBsQ0NxdlNqZXZGNWlEcFliSzlaa0RKaE1OcUZLY2hzakZSYjlvbGZOdGJYZ1pFdU5xOTFRdEpfOUdzNERad0ctUGJPYW9CNUk0WEtIbzgxWFpEZE5xcDl5d2c5eEdZZEFPQlowZGZyaGdB?oc=5"
         }
       ],
       "mostViewed": null
@@ -1822,6 +1840,18 @@
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3NNZkZvMnNGM2gtdTRnRnFhbW9wSFczMW1FWlhYMWpKSTYybnBJZUw2M1c2dGZDc3NrSGIwaG5DWHNFNFZwWFU4VkpEWTlzM2M4Uzl5N0NVSUJkQWJpbzFFRl9jM1FVLXJ5c040UUc4Rnh6RGphR1NqUGpOWkpIZw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-252-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "enterpriseam.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWxHazJXek5uNTZmNkJmbFFHeE1pV0lSd2RNSlRjMUo4SmFtWl9nNTBjZkMxZlQ3d0Z3ZE02eGYwU0QxYm1mTnVDWDMxbkVsbjE3WEU3TFduU2xoNEptSC13aFJhZmNVM09kekRmb1JydnAyXzBaUFpid2pnU2hfTWxLT2VGZWt5aENCeFRxeXFjcGtTR1dRRDVEMlFWTXplbjhoTnlZWk5ENEU3UnFkVERn?oc=5"
         }
       ],
       "mostViewed": null
