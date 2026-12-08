@@ -62,5 +62,9 @@
   "W000832": {
     "firstMissing": "2026-09-29",
     "lastChecked": "2026-11-28"
+  },
+  "T000493": {
+    "firstMissing": "2026-12-08",
+    "lastChecked": "2026-12-08"
   }
 }

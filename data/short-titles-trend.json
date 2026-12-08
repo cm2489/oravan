@@ -1,11 +1,6 @@
 {
  "nights": [
   {
-   "day": "2026-11-20",
-   "titled": 1002,
-   "bills": 3380
-  },
-  {
    "day": "2026-11-21",
    "titled": 1268,
    "bills": 3381
@@ -75,6 +70,12 @@
    "day": "2026-12-05",
    "titled": 3000,
    "bills": 3421,
+   "filled": true
+  },
+  {
+   "day": "2026-12-08",
+   "titled": 3011,
+   "bills": 3436,
    "filled": true
   }
  ]

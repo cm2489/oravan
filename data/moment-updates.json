@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-08T01:55:34.527Z"
+    "generated_at": "2026-12-08T03:46:19.523Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1942,8 +1942,13 @@
       }
     ],
     "summary_attempts": {
-      "day": "2026-10-06",
+      "day": "2026-12-07",
       "count": 1
+    },
+    "summary_refusals": {
+      "count": 1,
+      "day": "2026-12-07",
+      "reason": "en: absence claim \"No roll call vote\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; en: absence claim \"No roll call vote on it is recorded\" over a record that is not empty — the grounding holds a vote or action in this window,…"
     }
   },
   "annual-defense-policy": {
@@ -2420,6 +2425,33 @@
           "first-summary"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_ce1866e1",
+        "generated_at": "2026-12-08T03:46:32.439Z",
+        "as_of_day": "2026-12-07",
+        "text": {
+          "en": "The latest action in the official record on this measure is dated November 20, 2026.",
+          "es": "La última acción del registro oficial sobre esta medida es del 20 de noviembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4035-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "s-4035-119": "passed_chamber"
+          },
+          "update_ids": [],
+          "roll_calls": [],
+          "roll_calls_on_record": [],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
+          ]
+        },
+        "changed_because": [
+          "reanchor:8d"
+        ],
+        "model": "record-only"
       }
     ],
     "summary_attempts": {
