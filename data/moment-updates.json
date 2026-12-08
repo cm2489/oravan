@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-05T10:36:42.809Z"
+    "generated_at": "2026-12-08T01:55:34.527Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1362,7 +1362,34 @@
     }
   },
   "paying-college-athletes": {
-    "updates": [],
+    "updates": [
+      {
+        "id": "u_8b3f567e",
+        "class": "scheduled",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-07",
+        "occurred_at": "2026-12-07",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-08T01:55:34.527Z",
+        "text": {
+          "en": "The Protect College Sports Act of 2026 (S. 4668) was scheduled for consideration.",
+          "es": "La Ley de Protección de Deportes Universitarios de 2026 (S. 4668) fue programada para consideración."
+        },
+        "source": {
+          "kind": "tier0_feed",
+          "refs": [
+            "https://docs.house.gov/billsthisweek/20261207/20261207.xml"
+          ]
+        },
+        "record": {
+          "action_text": "S. 4668 — Protect College Sports Act of 2026",
+          "action_code": null,
+          "action_type": "Items that may be considered pursuant to a rule",
+          "source_system": "docs.house.gov floor schedule, week of 2026-12-07"
+        },
+        "ai": true
+      }
+    ],
     "summary_revisions": [
       {
         "id": "s_5d3739fb",
