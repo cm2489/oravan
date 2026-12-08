@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-08T03:24:28.905Z",
+    "fetched_at": "2026-12-08T04:05:14.274Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-08T03:24:28.905Z"
+        "checked_at": "2026-12-08T04:05:14.274Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-08T03:24:28.905Z"
+        "checked_at": "2026-12-08T04:05:14.274Z"
       },
       "leans": {
         "center": {
@@ -171,6 +171,18 @@
       "unratedOutlets7d": [],
       "mostViewed": null
     },
+    "hjres-213-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "aspenpublicradio.org",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTGVlWkhkdUlOa0trNFVPZzZlMzFrZldmNVIxaF9acEJZRUt0bFhaa2NwQlFzMWdLOGxhSS1uNnJ1VW5Bd1BGNFhxRmFScnhiZWkyM3hqcE5vdmVaeDJ3UGFQb0Y5cndlUFNYc3JFeUdVaTVIVjE5MjlEYnptQWZHdk51aEFvc05XN3NPSmVpNXlfR3hZbWhickItenRBSDNIMElaRnVpRXFUYlNzT3VwTExGeW1ZZGxQd3BGWm9uVk5lSGE1S0JpNUhUdElLV0xrZlAxTzF4N3RqZmd1?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hjres-88-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -233,6 +245,18 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTm9aRnJ3UWxYTHhFakFMaE5XSzktTko0RmpqWC1rRzhQQkZ0STlhS0hOM0RPV3JtN3FqemJaMGdQaWNHbTExRGxWamNIU1FqSG1XOTVTTEMwbmlBbjd0VjFHeEl3ak5PQnh2TDdUTUlNOU9sUzRyejhVa2lvdGlIM25tTUFBMEd2V3l6ejRlMTRRc2xrSnpSeDRXeVpleTZPZkZBQVVXRnZyUQ?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-11236-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "nbcrightnow.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVNCYkxpNmVyRTJ0QkduT1NFd0VnRTFETml2dFVFTkd2WnZ2bkVMNjZVTHVuYW82T01JeVlIWm9BUWlFTTdIUGlfZ2ZLR2FXUlg4TndYQ2o2SHYycVZwRjJ6U280b3AtSmNiSFIxTzFCbFFZVkhmSFlqR3pyQlFEOE5HU2NRZjFGcERGOVVYNmhiU0FQUmpXMG5EZU5Pb3VWdGVkbVR2d29JcDZ0aGpla3pIT2wwRUUzUFlacGZRZlZ2XzVoeHVXYmJhaS10UFpFaktmSw?oc=5"
         }
       ],
       "mostViewed": null
@@ -918,6 +942,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "deadline.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmVIWWJRX1JCX096OUJsVzY3SUtCY3JfVDhCQXhIU1VzTHFMT1RiLW85Tk04cUVSQ2NPSXFVMk9FZ2Y3MWxiN0tQVW85RngwSlJXSXppYkpsZlN4UV9Ucmtvbi05NFdJamxLRU83ZVZqWGdsZ2JsNmdnczExa3Y1bDAtZXhqNmc?oc=5"
+        },
+        {
           "domain": "hollywoodreporter.com",
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
@@ -1312,6 +1342,18 @@
     "hr-7567-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "agrolatam.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWlPcFE3ZjhtUENCM2hpUk5MZl9DWjZGc01kdEZTQzZ0bjFFazRWVGJoTWVzMzZlNm9pY3BnT2QwUVZNaEw0eHNrZk5JLVNpMTFTd3EwQ0ZacVBmZkhZWldaYUlBOGtuLW5mRkdMYUk4cEpUby0yUzdkdE9DM09SZ3c0b21sRmJELWxpYVhReU5DRmhOZWc?oc=5"
+        },
+        {
+          "domain": "islandpacket.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1JXSERoejl4ZmZ3VnFlZlFXbXJjLWN0UjJ5bVRyVVlOTFpLaDRPN3A4VS1KMFdWYkx3eHpSUHUya2NobFJ1QW5JX3BWUHQzMDhoM0tVWDBwX1FlS2xiWjhjeV9sVVlpUngwcHhLRnhvYU5wUUNPelhZdmVUWWxaMGZzUQ?oc=5"
+        },
         {
           "domain": "keyc.com",
           "firstSeen": "2026-12-08",
