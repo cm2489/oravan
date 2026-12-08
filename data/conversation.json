@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-08T01:53:28.513Z",
+    "fetched_at": "2026-12-08T03:24:28.905Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-08T01:53:28.513Z"
+        "checked_at": "2026-12-08T03:24:28.905Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-08T01:53:28.513Z"
+        "checked_at": "2026-12-08T03:24:28.905Z"
       },
       "leans": {
         "center": {
@@ -1279,6 +1279,18 @@
       "unratedOutlets7d": [],
       "mostViewed": null
     },
+    "hr-7206-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "kstp.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLVp3eFJjaHNuVDJUUDAxMVh1SjBZb1ZrZGgwUlduNU40SDNLZFl4QWM0Vk15YVFTQmRGZzNrSE9UOVplbG11SU5kUGllQXhZaG42ZXRZSTNuS1FSdmY1TzNIS1dKSzV2OTB6UWJxMmNVYnhWUUJCelNGT2lBWWNQOVh3Wk04VnQwTmFEYkFJc1hETHBiVTBBTXJrRzZLbjB5dDVzWTdJX3pYS1I4Nlo5c2tRU0xXbURF?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-7212-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1293,6 +1305,30 @@
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVpxT0dOSTJWdlRSaVItalJPT1g1Y0VjbUk1VWMwMDBXcVU3bnRCQ1dfcHpjOURqbTdhenRsRks2Z3pXS1lNMmZNYk5oZmZ4cnRkblNXc1FrdDBHYURZSi1ucjZ5dXBybFBfUHNHTFpHOXpESTV0ZFE1X0dBd1dCeFl1YUdzYmliby1xQVhZUThNZ3pjLVNuUGpOOXNiRUxjMTFvZEd6ZU0zcHJtOTlLWXpCcGMyYjZGUVluNA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-7567-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "keyc.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42M1dITGNqb3FwcTVFbGg1Tkc4b3ZCRlpIT3RIU1cyMkhqR01pVjEzcFJ2NjBnVC0yVkpPcWhSaGFuTVNOeWF0SkYwSF9wdlpqajBNandwMWNZUFY5QXR4STNoc1EtSWh1T3VJV0VpSFduMVQ40gGIAUFVX3lxTE82ZmhpYkQ1UHlyQjU1M0dneDBHeUpxekdZVHh0SE1jcHB5NmlJNEFfWjBzTzlQZ3RYYjhuNHZqRkJORDBYNURYQ1BIOGh6TzNoemY2dlJGQWRjLUtmV0UwS1JkRTFnMkVvamF5VmRfR0NucTV5UWNqVm5neF96RU04Um5VMnN0OUM?oc=5"
+        },
+        {
+          "domain": "mprnews.org",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1hoSmthcW5jaDVJTThvRFVuM05qVC1FY3N1LVpDcVBHaXI5a1NMUkFVeG9GMnIwQllPSjVXRGp6QmgzNFVYLXdtZTFPcEtlU3U0bmRnVHg3Nzlkb1ZrUGh5ZWJVN0NOSmJ2QmFMQzlIcW9VSWo3RTBZU19UTlJWMGo3S0R4NVJLXzJJQ1pxcUtJYlRUTmZNbW50V0Z2d2laUUtXNA?oc=5"
+        },
+        {
+          "domain": "rfdtv.com",
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNURmaDRzaXZJNzFsdlo4TmtoMkM5RDBXc3hGWmFkWHRWNl9iLUpGWkVlZlhQQVg1cnEwQW5ySTFuSkNVblFDb0JmWUppNlpEYmVqY09CVEFaLTg1aWYyOURsQ3ZIVEMyWVp5cm52c0hwc0p4eWNjX2prbWEwUmhhaVFuc3BPYWNXZlJsRExPR1gyZTB1a1RIRjBtNmZiMUNtTFFVZldFMzduU3M?oc=5"
         }
       ],
       "mostViewed": null
