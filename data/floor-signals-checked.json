@@ -1,6 +1,6 @@
 {
   "schema": "floor-signals-checked/v1",
-  "checked_at": "2026-12-08T08:04:23.969Z",
+  "checked_at": "2026-12-09T00:05:57.041Z",
   "in_session": {
     "senate": "in_session",
     "house": "in_session",
@@ -8,8 +8,8 @@
   },
   "next_meeting": {
     "senate": {
-      "date": "2026-12-07",
-      "label": "3 p.m., Monday, December 7"
+      "date": "2026-12-08",
+      "label": "10 a.m., Tuesday, December 8"
     },
     "house": {
       "date": "2026-12-08",
