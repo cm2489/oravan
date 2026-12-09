@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-09T01:07:14.978Z",
+    "fetched_at": "2026-12-09T07:14:19.328Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-09T01:07:14.978Z"
+        "checked_at": "2026-12-09T07:14:19.328Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-09T01:07:14.978Z"
+        "checked_at": "2026-12-09T07:14:19.328Z"
       },
       "leans": {
         "center": {
@@ -1356,7 +1356,14 @@
           "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://rollcall.com/2026/12/08/nancy-pelosi-bids-farewell-to-the-house-ending-historic-tenure"
+        }
+      ],
       "mostViewed": null
     },
     "hr-8552-119": {
@@ -1801,6 +1808,18 @@
       ],
       "mostViewed": null
     },
+    "s-3741-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "hoosieragtoday.com",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFFrMmtxcEx6WjZRU0c0czZmUlVPSVZMYkRDTExzUTBudUpucG80VHI5V3pWWVI2YTAxZlF5MjR1T1FYRjhRV09nalpQcXl1Qm9VTkxNbWpoZGRIcldGRERZUDNJcE1RcllqdWI4MmV0QkNQeGZYSTFiMlNUcjNXOXoxYndscGI4bDdhRThYNFR6LVdLNkcxUE5oNUR1WDd6OTBTdUJEbEM?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-3897-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -2003,18 +2022,18 @@
     "s-4784-119": {
       "outlets7d": [
         {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-09",
+          "url": "https://www.politico.com/live-updates/2026/12/08/congress/trans-sports-ban-in-ndaa-01200535"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-04",
           "url": "https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/"
-        },
-        {
-          "domain": "politico.com",
-          "lean": "left",
-          "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-03",
-          "url": "https://www.politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224"
         }
       ],
       "unratedOutlets7d": [],
