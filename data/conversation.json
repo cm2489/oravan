@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-09T07:14:19.328Z",
+    "fetched_at": "2026-12-09T11:12:40.510Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-09T07:14:19.328Z"
+        "checked_at": "2026-12-09T11:12:40.510Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-09T07:14:19.328Z"
+        "checked_at": "2026-12-09T11:12:40.510Z"
       },
       "leans": {
         "center": {
@@ -1042,6 +1042,19 @@
       ],
       "mostViewed": null
     },
+    "hr-6500-119": {
+      "outlets7d": [
+        {
+          "domain": "csmonitor.com",
+          "lean": "center",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcGVVc3lIbHRuVEdYWUlIVGlvdzdaNFV2dmVCcDJuTmpmSm1SYXlkNXluLS1vU3JiQV9tOWlYbXFfQ2tBNGNLN09HazVOY0FDRmJRQXZWQzlWZHBiOHBJcWxxRXZhSUJMLVRpX0V1VUh1WEVTMlFsVDZiODAxeE5wQ2pGRHNYZmpSLUprVE93?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-6509-119": {
       "outlets7d": [],
       "unratedOutlets7d": [],
@@ -1259,6 +1272,12 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamFQNFcyZ21oNTVrR2piWXNUZnQ1b3NrVW9sS0pZV28yVTlEdTFIWkZBemlQZ0RvMUlXMTBXVW12RW1IWVVTRDQ5WDJGSWxCdzhpYkZvRTNwTnhvMWp4bHI0MGpFUXZUZUF5Nm40c1REbXZ1Zmx4c0FQZndySU5SdFVIajRjS2dKNGRjejgyYVFIOFU2alBGUGZwZFFhQQ?oc=5"
         },
         {
+          "domain": "food-safety.com",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVlVSi1meEZwMmlaVHVQTFBRcmdlQVJxcU02Y2RLWkt4TF9uWHQ5aE9sTGYtLTdSRkhqb08yLVFza0ZlUUZzY3BOUWR0ZS1LQ2pNU0ZuNFZFd05UR193czdmS3hYZ01pU19sVkhTblFzeFd3NzkzNUlyWEpkMV9ndnJzRW1zSlBmMVZBSGNyNkEzS1AtM3FaenNwelNMZjBwVVhNbkJaMVRmY3dsUGVsZXh2ZXhzeUFDLUdDZFl5bzBXV1ppUlg4?oc=5"
+        },
+        {
           "domain": "wjhl.com",
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
@@ -1299,6 +1318,18 @@
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3l3aWpaNTFDbVNxbmJwenBsQ0NxdlNqZXZGNWlEcFliSzlaa0RKaE1OcUZLY2hzakZSYjlvbGZOdGJYZ1pFdU5xOTFRdEpfOUdzNERad0ctUGJPYW9CNUk0WEtIbzgxWFpEZE5xcDl5d2c5eEdZZEFPQlowZGZyaGdB?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-7613-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "nbcboston.com",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmhtcEQ2Vmlwb3pOM0x0NDZfMEtJSFJnd3I4RXFJN1J5WW56SlJZazNSNG9aWDZLQ0tFNEtTdldhMk1RMVJyYXNoWll2aHVXeWpWSkFzNXpEOFVYRl9DQWl3eEFjejN6YWxQV3pIdGI1STloVWRWMzAtNWxCS1lCTjd4bWZpM2ZNRUJXajNHVlNUVzFSRTQyUmYzdjdKNGs0Nkt1Vk1WSHNnT21aeDM1eE9XZEY5YjlYVkJXTl8tWFl1Wng3c0s0dUZmZTJXQzhadHpZ0gHbAUFVX3lxTE8tTUFNLUQ5ZnVqQm1CSTJqQVVodmxwaHVfOXFEWUVxdXAwUkR1bVVJZkhrLW1qZnRhZ0NJYWdXYzBkVUktbHp3NEpyR2k2UlJzaGNiTkJTRXB1Nkt3TFA1bC1mT25teF8xa3d4LWFXTzZqMDdEM2lvU0VsQTZjY3F4Nm91VUNkeFQ4QWY2eDQ2UHduRE1mNnpxMDFNWU1qZGNJQ2RDeGE5VXdHODdvR0d0UHRUMWRzYTN2eEpGanhRdnY2TjZJU1lZc3EzMzY0R3RsN3E3TFNhSE5qWQ?oc=5"
         }
       ],
       "mostViewed": null
@@ -1580,6 +1611,18 @@
       ],
       "mostViewed": null
     },
+    "hr-979-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "insideradio.com",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQjhlNlRqR2hVVGFWQVg4RmVZVGplbE5uZm5MTTA1MDdVTG04c0lDdHNUaE82TW5NV1NyUFJnS3luZmxwdy0xcnhxVGx6anlSSkdIVlAyalF4U1VPMTFNYXVDcF92bkItYkVUbW5EMTNIazI1TzRuTVVlMllRZjJWVnJpaU9tak92TTZmbGh3bmZXYVpHOE5yTldaVEg4X0JmbVJhTVVUcmc4ajVOc01HNzB6UDNXSmllQVFvWnQ4SXBGTGJyWEE1SmlB?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-1020-119": {
       "outlets7d": [
         {
@@ -1715,7 +1758,14 @@
           "url": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "envantermedya.com",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUg3QTdzX1MtY0JIaEpOY1J4SFdwZ3IwcEtEdjhLLTRZMmQ2V2NjSVdPZWp1YzBDanluZEtlS21rYlBfQTNXV0VsSGRCZ2ptV1paNlpWRnlYSV9nSDNFa1ctTVUtbkQzX2lybkhvOW5zMXI3NGJFendCbnhhRnRyMg?oc=5"
+        }
+      ],
       "mostViewed": {
         "weeksOnList": 3,
         "lastRank": 6,
@@ -1842,6 +1892,19 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTTBEbUYtM0dOdDdPRUVNcmF5MFJXUk95amhCb3g0NU1RV0JjdG9WMGZ1cy0wNm1vZ0JuRlI0T0c1SU1icnBaTHJwWHI2cFB1MTlVT1k3SkQtOHVSMnZBXzZlV3ZScmRqcG11OW9CN1J4RUN1YWdxVVhBNl9XZndxQkM1MGRocnFLTi1sUTJjdnBSVl9FZlU2TUlFMklhZTdwYTB1ZGtNWGg?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "s-4035-119": {
+      "outlets7d": [
+        {
+          "domain": "newsweek.com",
+          "lean": "left",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGRidzRmWWtsc0M5RlN5Y3FINjFvUllXdUpXdEhiZ2tCZ2RkdE9BYmxlNzk5TlRWaXRoS1c5amF1UXU0Rml5T0lUdjQ0MUl2OXdSZEhRbkpkWEdJWXRFMWhZYldNNloxdXZ6NjFOWjI4VEpLdlYybWpJeUlsM0pTUWhob2FwVWhQejhXYVNaSTdkWmVVNmd0VA?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "s-4140-119": {
@@ -2130,6 +2193,13 @@
     },
     "sjres-185-119": {
       "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "url": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/"
+        },
         {
           "domain": "military.com",
           "lean": "left",
