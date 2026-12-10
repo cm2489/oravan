@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-09T11:12:40.510Z",
+    "fetched_at": "2026-12-10T02:56:07.077Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,29 +10,29 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-09T11:12:40.510Z"
+        "checked_at": "2026-12-10T02:56:07.077Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-09T11:12:40.510Z"
+        "checked_at": "2026-12-10T02:56:07.077Z"
       },
       "leans": {
         "center": {
           "status": "ok",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "dark_days": 0
         },
         "left": {
           "status": "ok",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "dark_days": 0
         },
         "right": {
           "status": "ok",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "dark_days": 0
         }
       },
@@ -42,7 +42,7 @@
           "url": "https://www.cbsnews.com/latest/rss/politics",
           "domain": "cbsnews.com",
           "lean": "left",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -52,7 +52,7 @@
           "url": "https://www.cnbc.com/id/10000113/device/rss/rss.html",
           "domain": "cnbc.com",
           "lean": "center",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -62,7 +62,7 @@
           "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
           "domain": "foxnews.com",
           "lean": "right",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -72,7 +72,7 @@
           "url": "https://news.google.com/rss/search?q=congress%20bill%20when:1d&hl=en-US&gl=US&ceid=US:en",
           "domain": null,
           "lean": null,
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -82,7 +82,7 @@
           "url": "https://feeds.npr.org/1014/rss.xml",
           "domain": "npr.org",
           "lean": "center",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -92,7 +92,7 @@
           "url": "https://rss.politico.com/congress.xml",
           "domain": "politico.com",
           "lean": "left",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -102,7 +102,7 @@
           "url": "https://reason.com/latest/feed/",
           "domain": "reason.com",
           "lean": "right",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -112,7 +112,7 @@
           "url": "https://rollcall.com/feed/",
           "domain": "rollcall.com",
           "lean": null,
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -122,7 +122,7 @@
           "url": "https://thehill.com/homenews/feed/",
           "domain": "thehill.com",
           "lean": "center",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -132,7 +132,7 @@
           "url": "https://thehill.com/homenews/house/feed/",
           "domain": "thehill.com",
           "lean": "center",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -142,7 +142,7 @@
           "url": "https://thehill.com/homenews/senate/feed/",
           "domain": "thehill.com",
           "lean": "center",
-          "last_live": "2026-12-09",
+          "last_live": "2026-12-10",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -224,20 +224,42 @@
       "mostViewed": null
     },
     "hr-11142-119": {
-      "outlets7d": [],
-      "unratedOutlets7d": [
+      "outlets7d": [
         {
-          "domain": "legis1.com",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41S0VrQTJudUtNRzUzRjhGTHotSGdReU5IaUhPTFVHWi1hT0xOVlpvTzkyU2NnVHo5UWhzQ3ZGNmlnUk5MQThZb3NITjdORXlrWWhOM3Z5VUpTclRXR0F1eExtNmoxbVg5dl9MNWpSWHBpRWhzQmZ3YkNxMjg?oc=5"
+          "domain": "npr.org",
+          "lean": "center",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
         }
       ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-11236-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
+        },
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/"
+        }
+      ],
       "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://rollcall.com/2026/12/09/one-stock-trading-bill-passes-another-sinks"
+        },
         {
           "domain": "pogo.org",
           "firstSeen": "2026-12-09",
@@ -422,48 +444,6 @@
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0I2UUpONkVBdElqUDUyZ1VjUmFPSWtVRW5HWTNOdDJ3TzNCMXk3TldQZkNCV3BvcXFxUVpHRUlYUUZjcWtJN1VPSlVpZmJwNlNUdU1Id1RweGhyejg3OW5HNDVsZmtoU1plaWRtb01tdzVDTUlXU0tmdjR1Q2ZQTEVyS20xYkIzNnZHRVpLYk9kdG1XVnRhZkxkZHNSLWRIZGM3VGNSeE9rOFQwOTBB?oc=5"
-        },
-        {
-          "domain": "axios.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0Uxd2NURlRuT0ZHd0hfRnF3dmYzTFBDZ2ZQSUE0aEFIVlFCMW4tVkNKV3FTTDY4clRVck9pZ19fMDhISzM4RzdjWWJnSWZFR0V1ZEF4OWpxTEZNcXpWSUtOcklwS2NPMGZaSzROdFVJdmIzQXg4dHg5MHlEdS1wYW9sUQ?oc=5"
-        },
-        {
-          "domain": "cbsnews.com",
-          "lean": "left",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/"
-        },
-        {
-          "domain": "cnbc.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
-        },
-        {
-          "domain": "foxnews.com",
-          "lean": "right",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
-        },
-        {
-          "domain": "politico.com",
-          "lean": "left",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.politico.com/news/2026/12/02/senate-epstein-files-release-01188508"
-        },
-        {
-          "domain": "reuters.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREhtR3BDTm14ejFWdXRob3dnMnZaaWZjNUtRQmJuUXExSjVUR2FaQ1hQazNKQzJjRVd5Qlh6WUZodnlVMDB5eFp0NHcyRHBmN0JZcXJZbTQ3LTJjaVEyX0l6Q1VNMEthMmxmVWFPM3ZVbFVUOTcyLWdobzFZMEdXTzdLclRSRUF6UUM0cmltXzBFSXdMX1M3UkdSczZUamVkTVhTZGJ3?oc=5"
         }
       ],
       "unratedOutlets7d": [
@@ -621,7 +601,7 @@
       "mostViewed": {
         "weeksOnList": 1,
         "lastRank": 7,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -728,13 +708,6 @@
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
           "url": "https://thehill.com/newsletters/energy-environment/6264577-bipartisan-farm-bill-allows-e15-sales-delays-epa-reviews/"
-        },
-        {
-          "domain": "foxnews.com",
-          "lean": "right",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill"
         }
       ],
       "unratedOutlets7d": [
@@ -748,7 +721,7 @@
       "mostViewed": {
         "weeksOnList": 4,
         "lastRank": 2,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -824,25 +797,20 @@
       "mostViewed": {
         "weeksOnList": 2,
         "lastRank": 4,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
-    "hr-4624-119": {
+    "hr-4840-119": {
       "outlets7d": [
         {
           "domain": "thehill.com",
           "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://thehill.com/policy/sports-gaming/6253053-jake-paul-opposes-boxing-bill/"
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://thehill.com/blogs/in-the-know/6269598-digital-creators-push-hollywood-tax-credit/"
         }
       ],
-      "unratedOutlets7d": [],
-      "mostViewed": null
-    },
-    "hr-4840-119": {
-      "outlets7d": [],
       "unratedOutlets7d": [
         {
           "domain": "deadline.com",
@@ -859,7 +827,7 @@
       "mostViewed": {
         "weeksOnList": 2,
         "lastRank": 8,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -937,84 +905,17 @@
       ],
       "mostViewed": null
     },
-    "hr-6322-119": {
-      "outlets7d": [
-        {
-          "domain": "cnbc.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-        }
-      ],
-      "unratedOutlets7d": [],
-      "mostViewed": null
-    },
     "hr-6373-119": {
       "outlets7d": [
         {
-          "domain": "cbsnews.com",
-          "lean": "left",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.cbsnews.com/news/house-permitting-reform-bill/"
-        },
-        {
-          "domain": "cnbc.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
-        },
-        {
-          "domain": "npr.org",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
-        },
-        {
-          "domain": "pbs.org",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0E4eGdYSmZnUWJxRzhGVk9lV1N2Z0NybnlKWDczaXg0aENTR3dFZXAwVEhtUlNjLWpxRkRfeURyNUVHbTB6Y0JyWTRMaGstOGt1bFZOc2pVNWcwOVREQ3RRdFRIWUhaVTVkZkdGQ0VVempob2JjUzROVHJDWUd6Z2hTSk9GZ3ItcnF6S1JqdmlMMG1BSFBUNW1oSmRwMkZZQWRlaEgyb1JMYktJd2FyalZlb1NoaXJFVmVJSWJR0gHDAUFVX3lxTE9xTkx6YXI3T3YyTFlheERfNkYyYjZnMUVXUkI4cWpPY1NXS2FXN1BjbDU4M0FRdF9QamROQ1gwbEg3Ulo0alVYV3pIVnZYanNFWWVuNUNKRG5FSkxwaHI2OS15a2g3N29aSlJIWTd5b29TbmpqNjlkV1JNNVlrbDktOTljS19ob0pOQktKNXQ3d2VlV2x2czVSSEdEV0Rkc1IxdlZINEZaUmJDUG12cEVha2M0Vnl5LWttMkZHSFBBejZrYw?oc=5"
-        },
-        {
-          "domain": "politico.com",
-          "lean": "left",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.politico.com/live-updates/2026/12/01/congress/house-sends-landmark-permitting-reform-bill-to-trumps-desk-01187466"
-        },
-        {
           "domain": "thehill.com",
           "lean": "center",
-          "firstSeen": "2026-11-20",
-          "lastSeen": "2026-12-02",
-          "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/"
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/"
         }
       ],
-      "unratedOutlets7d": [
-        {
-          "domain": "ms.now",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdkxIUkRpeG9SNlBINXBkV1hJNHNjcUcyX2NJNDkzS0ZGdkxtMURicmFsNTVtUzdlY3RhUVpZbThwS1hxb2JlNTVRVno2SkJpbnNtNGNocklVMzYyT0hya2tuamFhTmlqQXlEX182anBkMEhQZWwwQUZNMkQwSzZCV09tN0RlanhmWktrV1pPQWsxbk5vckJV?oc=5"
-        },
-        {
-          "domain": "nativenewsonline.net",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNakNNakdtV1FCZWF5NkluR1MtVkpYN0Q3UDJCY0dMUjVrTXZETEJBRlE4LUtGNkJvbHhld0NBVFAwd3FYVmZDNktNcnZBV04walBSMG9MN1FqbWhQZ1cwUGZ1YWltOTNhbnlFam5YTU1COC03NHgyVTRFcUVRX2xZT3VPakdmV01NaDUwUi1MWXhlRzA4Ml9Rcnc5NWRGd09hRG03Rk1ZU1Z4MTFkMzVPYUV2RXh4dlpWanFSWmZVTlpvb2ZxOGduNGVDWQ?oc=5"
-        },
-        {
-          "domain": "rigzone.com",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXVzQkYxaFgwWWFyZXphRDdodlRBMDJxSzljSDRZNFdYSTRDWGd0eS1iZ2F3NWl3SUcxOU8tSG1QZkh3Tk5iVkJOTVR2VVRKQjR4OVZvNzVEVGE3ckRBcEVJVnBGX3J1bWhheEJCMDJsdlZINklPbmNOdUJyZ2J3NnVoa3lOTGptOWxZenNCcFhRNklYSWc?oc=5"
-        }
-      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-6403-119": {
@@ -1061,7 +962,7 @@
       "mostViewed": {
         "weeksOnList": 18,
         "lastRank": 1,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -1075,6 +976,19 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV29OMlFndFZQa1g1dmVXS3lFSGhsbEpYTlNTVG5hNkFWMWZzN3RhUnMtMHEyVHFpSzdwVXlaeURXaWM3SG55WnNfeWI5MXRlZ0ljU0k5MkRkLWEwMmZYMmF5RE5VdmpLbTRoV19kbnRTNUtiSU90QkZ2RVpYbDVONE15Mnd5R2hk?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-6685-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://thehill.com/homenews/house/6269325-multi-employer-auto-enrollment-exemptions/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-6687-119": {
@@ -1149,20 +1063,6 @@
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTUyMjBvb3hoZ2xKVXQ4SFY5bzVuX3ZFSXphSWM4aDh0MGJNS3Y5RHJqNnZ6cDMwbTd2YW9pYVJPaTVuV3d3LXUtZkFKNUdoSDJ2WGFGbTZUdWRCb05JMEpoendsUmxwU2o2WGl1bFREcTZlX21Od2JCblpBSGVCUzVvUm42WjhyRXVPd2JHaWVsMjA2ckZaYl9DR0xDTURXbXdBMnlXZXJlYUJTTFNPaUk3aWJMeVFBcWc?oc=5"
-        },
-        {
-          "domain": "cnn.com",
-          "lean": "left",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TTzhGRmQ2cnprSlFFbjBQb1Vzc1U1Q2xTUmw3U281UTFyZjREc3JJZVB4R2dod3ZSRk9hLUd4bWtwcWNYQmtVLWhFeTh6azdsaHhBRTYxRUdneG90S3BUbEJyVTdJQmxWNjNJcEtTVGxuYnhTVE4zQg?oc=5"
-        },
-        {
-          "domain": "thehill.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://thehill.com/homenews/house/6252206-house-gop-stock-ban-revolt/"
         }
       ],
       "unratedOutlets7d": [
@@ -1177,12 +1077,6 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFViQV9MdmFYT1pXTDdnRDBIZ3ZQTmcxa054LTF1SndhbGRLOVpDaHNNcWlHancxYm14d2ZnY3VuT0phcTY1d0UwZVdXM1BOYjBkc3BjVUxDOHFGWURDZURUYVlNcFRveDVGajJtZWtsSnhkM09HY0lmOU9CcWpwaUtWQWlaaUlEbWE2NTEzelVVNVZ6eFcyT3ZB?oc=5"
-        },
-        {
-          "domain": "finance.yahoo.com",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ3N2TGRsUkw3eWNfc1hxMU12NDJGM29MVUNhLXYxb01OUjhnbUwyU2lJSFd4eGh5cUQ3MVY3UE1SWG9wY3BWVk9XZk1hZTRodWJBWXJ5MTJWX3dCNjRUVFpjcGJXM04yZk5XYmpKM2lqbUdpcm5ZRkdTX1lHZ25UUS1JOF9ya1JTYTJkMGFCZElCcERxOG90ZlZ1bkxqMnVKbU9paWduVXFFS2l4NWp2SFVkbTdZUUVvUHNZSVluNVBXTlJ2UXpoZXl3dGtpUG5lbXVfSHB0bmJpMEVwNjNWb2FoejhUa3lWamtLTno3UFZsWTJWYzZVVXpvekJzbVJlM3JmX2U5eXRraGlZeXg2V2hSM3EyTUlW?oc=5"
         }
       ],
       "mostViewed": null
@@ -1358,8 +1252,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-08",
-          "lastSeen": "2026-12-08",
-          "url": "https://thehill.com/homenews/house/6263620-house-warn-fisa-reauthorization/"
+          "lastSeen": "2026-12-10",
+          "url": "https://thehill.com/national-security/6270119-congress-fisa-warrant-debate/"
         }
       ],
       "unratedOutlets7d": [],
@@ -1418,18 +1312,6 @@
         }
       ],
       "unratedOutlets7d": [],
-      "mostViewed": null
-    },
-    "hr-8823-119": {
-      "outlets7d": [],
-      "unratedOutlets7d": [
-        {
-          "domain": "fedweek.com",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTS1Xa0hCdFJZS2FpakJWNVFQRFdoSDhRN3NWVmhWSEZMaXl3LW9fdU1QSG5meVpTS3Buclc3UWlldnE1a05SWWhpZWZiTXo3ckowOHRNQmdBdDhVcEFudktiU3F5dXN6RFZpU2ptTGpFMmEwcnYxODdBVFRsOXllYWVfRnA2UEJxUWZTa2d6OWZyZjE3ZEdR?oc=5"
-        }
-      ],
       "mostViewed": null
     },
     "hr-8954-119": {
@@ -1543,7 +1425,7 @@
       "mostViewed": {
         "weeksOnList": 4,
         "lastRank": 10,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -1595,7 +1477,7 @@
       "mostViewed": {
         "weeksOnList": 1,
         "lastRank": 9,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -1769,7 +1651,7 @@
       "mostViewed": {
         "weeksOnList": 3,
         "lastRank": 6,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -2056,6 +1938,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-11-24",
+          "lastSeen": "2026-12-10",
+          "url": "https://rollcall.com/2026/12/09/college-sports-bill-failure-would-be-another-loss-for-trump"
+        },
+        {
           "domain": "limapagi.id",
           "firstSeen": "2026-12-06",
           "lastSeen": "2026-12-06",
@@ -2066,12 +1954,6 @@
           "firstSeen": "2026-12-06",
           "lastSeen": "2026-12-06",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWlFkZV8tcF9fUDNqNjBIdURQNG1KQUJ6cmhUaklrcFYtblFxS1F4OGpYSG5zQVJNem5LREk0ZWVMTkxwS2VXY09ic0lVZkR3MC14YnlDb2xKQ0J4UUxkTDRBSGgzMTlxQ0VXNzNoTHh6Uk50amtXTmJBdFoxeGZ2V0pCVmpTNDVONTlrVzNzalJzZjNpekZsR0RfbTBUSlJJaHc5anVnUFJnZjVEdWRkZkhwV1A0QlFNU0R1bTBDNFVUNjA?oc=5"
-        },
-        {
-          "domain": "rollcall.com",
-          "firstSeen": "2026-11-24",
-          "lastSeen": "2026-12-04",
-          "url": "https://rollcall.com/2026/12/04/college-sports-bill-enters-red-zone-with-house-vote-scheduled-next-week"
         },
         {
           "domain": "valdostatoday.com",
@@ -2157,7 +2039,7 @@
       "mostViewed": {
         "weeksOnList": 8,
         "lastRank": 3,
-        "lastSeen": "2026-12-09",
+        "lastSeen": "2026-12-10",
         "lastWeek": "2026-12-06"
       }
     },
@@ -2199,20 +2081,6 @@
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
           "url": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/"
-        },
-        {
-          "domain": "military.com",
-          "lean": "left",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSXlRQUJrRDZITld2YjhHaVVBUWotbG1wUUVpaDhGS3JMQmJLQWxXMXc2ZGpVUG5NcVQ2QkdWNmxhYzdHOFktX0Y1YVdhX2dTSUVvWFN5VjE0NTVQZTdvaW5XZnEtNEFjQlF6T1F3YVg4MTRxNmNpS29ZNkI2QVlGUEpWR0szNDc4S0FzSXJpUWVyODJ1aG4xMFNWUVd6X05HUTN5Ykk1TXdCTDNZaVZWMHBJbTlTbm51QXRJ?oc=5"
-        },
-        {
-          "domain": "politico.com",
-          "lean": "left",
-          "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-02",
-          "url": "https://www.politico.com/live-updates/2026/12/02/congress/senators-get-serious-iran-war-curbs-01188259"
         }
       ],
       "unratedOutlets7d": [
@@ -2239,19 +2107,6 @@
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
           "url": "https://www.foxnews.com/politics/rnc-presses-supreme-court-uphold-proof-citizenship-push-protect-vote-2028"
-        }
-      ],
-      "unratedOutlets7d": [],
-      "mostViewed": null
-    },
-    "sjres-197-119": {
-      "outlets7d": [
-        {
-          "domain": "thehill.com",
-          "lean": "center",
-          "firstSeen": "2026-12-02",
-          "lastSeen": "2026-12-02",
-          "url": "https://thehill.com/homenews/house/6254270-lawmakers-call-repeal-medicaid-work-requirements/"
         }
       ],
       "unratedOutlets7d": [],
