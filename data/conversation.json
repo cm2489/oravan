@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-10T11:01:35.488Z",
+    "fetched_at": "2026-12-10T17:59:53.411Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-10T11:01:35.488Z"
+        "checked_at": "2026-12-10T17:59:53.411Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-10T11:01:35.488Z"
+        "checked_at": "2026-12-10T17:59:53.411Z"
       },
       "leans": {
         "center": {
@@ -1819,6 +1819,18 @@
           "firstSeen": "2026-12-03",
           "lastSeen": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1ZZM2JUTm82OENQVFNicTdZZktZSEpGaGhZR0JhUFQ5b2ZnaVRRcUsyR0lQNU5rWHpuTXVreXJRbDNoY1lzRUVvckpCNkV0SFc2R1lFNUJuVExVQU1ReFUxUkVRaHJuTUVKMnp1Q2U1eEh5Z05NWmxTMnR1QkJTaEFsX3JLRTN2ZHBVdVlES1BqVWhlZG4tSDlfYnRRS2QtRWdoOW5CbW1jelZDcnRVYlM1SFRqalNTbGk4Q2UyNUktR1Zu?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-1377-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "kfyrtv.com",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTZaWTYydExJOUprT21mNjhwNENWZDVRcHhYbzNNOElSYXAzRFRJMGUyLWQtc1pQOUgxdTk0QjJjZERRb1VGTGJwV1kyU3BxZm1YcWF6NHJfS2FLQjBveXVUb2JzTGlWSl9JTkZpcXVjR3AyZjI3YXZPSktKUzJiRXY2ZUx1dWlzeUpJb21Vd0c5V0tRQjhnbG5pNHl5Z3U5SjFmeXQ2X2U2WXNS0gHAAUFVX3lxTFBOcDJ3YmJwaHV5SFNaY0VYMTdGQkw4OVdhbktXYXpYaE0wZFZ0TU1sbzd3Y3IxUGJrSE5jRm1YMlFEd2VxSElIX2dhWDQtREJKS01WdVNTRFpWWHpDRl9rTXNTQ2pjQVVLdmEwQy1rWE1vVXBUZWJkdHZURDgzbnlnTmRJdXREN2tCUGhtRUFpX3NNdHpzLUlmcktyNGU1a0tiakRVemY2WHhrd01pSDlBOU1fZThYZ3ByczZOajJwQQ?oc=5"
         }
       ],
       "mostViewed": null
