@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-10T02:56:07.077Z",
+    "fetched_at": "2026-12-10T04:48:34.887Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-10T02:56:07.077Z"
+        "checked_at": "2026-12-10T04:48:34.887Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-10T02:56:07.077Z"
+        "checked_at": "2026-12-10T04:48:34.887Z"
       },
       "leans": {
         "center": {
@@ -239,11 +239,39 @@
     "hr-11236-119": {
       "outlets7d": [
         {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/"
+        },
+        {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html"
+        },
+        {
           "domain": "foxnews.com",
           "lean": "right",
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
           "url": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
+        },
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.politico.com/live-updates/2026/12/09/congress/house-passes-stock-trading-restrictions-01203307"
+        },
+        {
+          "domain": "theguardian.com",
+          "lean": "left",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGJWOGozelNnZnU1Z3I0N0RWall2TThCWkhwZlBicmVDVHJvcXNZa19idEhHSWM2T0FocE11Vzhfd2FtdlJUMURFc1h6bG1NaG13VFZBaXktU0pKZVdreG9XWmpEVVlFZVFITlR6cTI3NlZqblYwSG5MMEZmb3V2Umh0eUUtaGQwcXNDaXB3eHQwbXdkWk91WTd2Mlo3LURVNzAw?oc=5"
         },
         {
           "domain": "thehill.com",
@@ -765,6 +793,19 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdDbkRrZUd1QUctTHdkMTNUcF9HY3JCMzdWcC1QYjhfQzhRaG5HSmFFdDY4LUpYSGpzTnM1Z1AyYWRsaWIzLTJaTTBUV1VfQzNWbkppazl1VGxySE04UGtxQjAwNms2dTFIZUpnMlU2UFhPQjhRQ3ZzWDdnMzdKREVMTjdkZzFKYm9kTG5sSUpXNnBoc2R4SkFTdHRkaVRsc3Q3ZFZDcHpjSlU?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-3542-119": {
+      "outlets7d": [
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.foxnews.com/politics/congressional-democrats-approve-term-limits-committee-leadership-status-quo-not-working"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-4099-119": {
@@ -1399,6 +1440,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "appropriations.house.gov",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHJKQzFKSmFwQ0s1aF9oSUc3Uk1LVWlKeElEdk5jUjdFay12VWVJemRGSTFNRzJYcFFMLVRVYjRiUkpuV3RpbVZ1Q2VPMGZwQ3o1QlBJckp6RWJ5UW1hUnA5NGwxNjZrcDBOVlBqSEhQVFYtdFVFTW1WUjY2eDNSeE1fSlRYcFlnd19nN0hsb3p1TmVQWG9VRWFJRHRWUjh6anAzbnp2dWZjOFltaGtJU25BSVdCczFic3Y4NkRhSQ?oc=5"
+        },
+        {
           "domain": "rollcall.com",
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
@@ -1457,6 +1504,19 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWtQV1Z6ZHE2OXhaTEt0S1FLYnJTY2FnR0Nlc1pHRWhkOVFHN3k1SFhtd3N0bEJqODV3aDRHT2RpUXF0TUhIVjBmMFEwWEd4MV9Yc1Z2ZTVaRVk1V1dMTnQzV3NIVGNzTmpQYXM5c0xpeUwwTkpWeTVXRFdVemlUYlV4U1I2Yk1PNUZSMklIbkNRblBlMklWQ2hpeHZaWVJhcnN3clc4VERieUY5NnFRQVMwTjZtOEhk?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-9367-119": {
+      "outlets7d": [
+        {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-9416-119": {
@@ -1541,6 +1601,18 @@
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uVlFZZl96NFcwZk92OEM4cGJRUVVhNHM2VjUwa1FPWXdwTVRvWGlNaGlIQzF2U196elRGUEpWU0tmd0RIX1dBdmRkZXhLNUhOb0tR?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-1112-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "texastribune.org",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXNBOUhTam5rWHkwX3FEY3FtNDJEU3lrd0V6b3puNTdRakNOTFlnSGxZcE45TnI3QUt0VTEydzhUbEl1ZFdsRkU0TGZxT0V4MHR2Nk5XX0R4cTRYS2NBeUJQSnVZX1dfdmxYMjUyVnVOSVhmbFVPZ0lTQjdZTnRfNnctNTZoMGYzeS1VMk16LTFqQl9pc0V1U3kwSnU3Q0U?oc=5"
         }
       ],
       "mostViewed": null
@@ -1905,14 +1977,27 @@
       ],
       "mostViewed": null
     },
+    "s-4622-119": {
+      "outlets7d": [
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "s-4668-119": {
       "outlets7d": [
         {
           "domain": "politico.com",
           "lean": "left",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-08",
-          "url": "https://www.politico.com/news/2026/12/07/house-college-sports-bill-01197289"
+          "lastSeen": "2026-12-10",
+          "url": "https://www.politico.com/live-updates/2026/12/09/congress/college-sports-bill-opposition-01201424"
         },
         {
           "domain": "thehill.com",
