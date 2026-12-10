@@ -3,6 +3,7 @@ import { createTranslator } from 'next-intl';
 import en from '../messages/en.json';
 import es from '../messages/es.json';
 import { getBill } from '../lib/core';
+import { MEMBER_VOTES_MAX_BILLS, memberVotesByBill, votesForBill } from '../lib/votes';
 
 /*
  * S.J.RES. 98: "WHERE DOES IT STAND?" SAYS WHAT THE RECORD SAYS (2026-09-29).
@@ -100,8 +101,24 @@ for (const { locale, prefix } of [
   test(`${locale}: a senator's member page that lists S.J.Res. 98 never prints a raw message key`, async ({ page }) => {
     const bill = getBill(SJRES_98);
     test.skip(bill?.last_action_text !== SJRES_98_TEXT, 'S.J.Res. 98 has a newer action than 2026-01-14');
-    // A000382 voted on S.J.Res. 98 and its page showed the raw key live on 2026-09-29.
-    await page.goto(`${prefix}/reps/A000382`);
+    // A000382 voted on S.J.Res. 98 and its page showed the raw key live on
+    // 2026-09-29. A member page lists only the newest MEMBER_VOTES_MAX_BILLS
+    // bills, so newer roll calls push S.J.Res. 98 off a senator's page (A000382's
+    // on 2026-12-10). Read the senator from data/votes.json: A000382 while the
+    // page still lists it, else the first senator whose page does.
+    const voters = [
+      ...new Set(
+        votesForBill(SJRES_98).flatMap((r) => [...r.votes.yea, ...r.votes.nay, ...r.votes.present, ...r.votes.notVoting])
+      ),
+    ];
+    const listed = (id: string) =>
+      memberVotesByBill(id)
+        .slice(0, MEMBER_VOTES_MAX_BILLS)
+        .some((g) => g.bill === SJRES_98);
+    // When no senator's page lists it any more, A000382's page is still read
+    // for the raw key below; only the S.J.Res. 98 line is then not expected.
+    const senator = ['A000382', ...voters].find(listed);
+    await page.goto(`${prefix}/reps/${senator ?? 'A000382'}`);
     const text = (await page.locator('main').textContent()) ?? '';
     expect(text, 'no member-page line may print a raw journey key').not.toContain('bill.journey.');
     // Since the Reps/member rebuild, a vote card prints "Right now:" only
@@ -109,6 +126,6 @@ for (const { locale, prefix } of [
     // carries no stage line at all; the bill page (the test above) carries
     // the sentence. If a later change shows it here again, it must be the
     // sentence, never the key, which the line above already enforces.
-    expect(text).toContain('S.J.Res. 98');
+    if (senator) expect(text).toContain('S.J.Res. 98');
   });
 }

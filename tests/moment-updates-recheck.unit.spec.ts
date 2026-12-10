@@ -1297,7 +1297,15 @@ test.describe('round 6: the last two truths, and the alarm calendar', () => {
   });
 
   test('item 2 · a boilerplate latest action is no evidence alone; a mislabelled list sharing "Held at the desk." on 10-05 is caught', () => {
-    const bills = readJson('data/bills.json');
+    // The three bills as data/bills.json held them on 2026-11-14, pinned here
+    // rather than read live: S. 4668 moved on 2026-12-09 (H. Res. 1692), and a
+    // live read turned this test red with the record, not with the code.
+    // 159 bills shared "Held at the desk." as their latest action that day.
+    const bills = [
+      { full_identifier: 's-4668-119', last_action_date: '2026-10-05', last_action_text: 'Held at the desk.' },
+      { full_identifier: 's-2280-119', last_action_date: '2026-05-04', last_action_text: 'Held at the desk.' },
+      { full_identifier: 'hconres-89-119', last_action_date: '2026-09-24', last_action_text: 'Failed of passage in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 244.' },
+    ];
     const latest = latestActionsBySlug(bills);
     expect(latest.get('s-4668-119')).toMatchObject({ date: '2026-10-05', text: 'Held at the desk.', shared: true });
     expect(latest.get('hconres-89-119')!.shared).toBe(false);
