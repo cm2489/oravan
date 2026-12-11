@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-11T06:58:51.438Z",
+    "fetched_at": "2026-12-11T07:31:03.192Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-11T06:58:51.438Z"
+        "checked_at": "2026-12-11T07:31:03.192Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-11T06:58:51.438Z"
+        "checked_at": "2026-12-11T07:31:03.192Z"
       },
       "leans": {
         "center": {
@@ -180,6 +180,13 @@
           "firstSeen": "2026-12-11",
           "lastSeen": "2026-12-11",
           "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781"
+        },
+        {
+          "domain": "reuters.com",
+          "lean": "center",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5"
         },
         {
           "domain": "thehill.com",
@@ -1185,6 +1192,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "spectrumlocalnews.com",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuYUZxY1E5N21Jd1JIc0ZPT0FpMVczaWd3MXE3NzlyamlkVGg2UExkTGdKd0ZETXQyR0VfOEs5bGZVSGlOT2xSTGVXZk9CV0RvdXozbXlZTnlwcFQzZFZwNGpEYUEtVC1TVmh4WHQ0d3JISkt4T2JIdF96YnZoQQ?oc=5"
+        },
+        {
           "domain": "cannabisbusinesstimes.com",
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
@@ -1345,6 +1358,19 @@
       "unratedOutlets7d": [],
       "mostViewed": null
     },
+    "hr-8800-119": {
+      "outlets7d": [
+        {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-8954-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1440,6 +1466,18 @@
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
           "url": "https://rollcall.com/2026/12/08/legislative-branch-spending-bill-would-change-control-of-copyright-office"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-9073-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "tickernews.co",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtQThWVV9JUXdtdnRobkFlamRhcUFoWmRQMU5tdXl4NTFXd3NzejNqQ3RHLVhmelNGTU5NZUY4TVVxTFFyS1BmTXk1Nkhxd05UM09wYTVyLVN1ay1DaU9SOG4ySmh2bVJZcUZndzdjZm9nWmxiVkZTWkdrQQ?oc=5"
         }
       ],
       "mostViewed": null
@@ -1567,6 +1605,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "kens5.com",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQjFtVkhsMzdGYU9JbUlNNWh1aFRCS0ozdXA0eU5DY0lGMU9QNDVrcnh4LWkyX2xGYnhsWVpDUzUxN0pwR0lVaHk3MERDTWZ6SThkUE81am1nOERYQVlFaTV5UWNEcVJoRXZyOVI4U2RvY3lYV1pnT3ZhaDRGUWE3bm5UUk5OSWpkNEttU1plbUZoR00zVDBLNi00R2NpM3Q4N2ZsVWdsTXNFT18xVU5LUEV6dWlkVXdYZVgwdlFlbXU0NUFydWc4MGFoUnJ0cXdQU3dxQmR0Ukc2Vk5ZWnZuT2JKeWU?oc=5"
+        },
+        {
           "domain": "texastribune.org",
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
@@ -1644,6 +1688,18 @@
           "firstSeen": "2026-12-06",
           "lastSeen": "2026-12-06",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTlKcVg2OVI4ZUN3MXJuZm9ZSzFpR19lbkJyOWY5RWczaUt6VFFZemZHeWZDZEdRbGRzRHFLTUp6c1p0Z0h6clpFb1k5c2JMVlNqR0hZSjVSbWNMSE52LXpwdm9PTW05T2ltTS1VMG1ZZENfdVlBWGVmdjBKTWFuZTVNNlFoVExJVWctV3pPS2ljNmVTWVl2aDAyemllV3ZrTG1JWEs2ZkFkS09yWU8zN19fSnd2SnBvX0xr?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-164-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "federalnewsnetwork.com",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHloT2FrS29zNTJmX0Eyb0pmQTVGWGRnN1V0eXNXV1JZZmY1cndwTmpXaHprSWp1el82YTlmSlhPMG41dVp6cU9acFJlM200WTZOd0hzOWZZcjJ4UThyOUUxM0lWMTJQOGcybnVtOWVrdVo3eTBTSC01ZEd1S0ZSb1FzR0YxamcxR1dOYUNoSGNydm9XQzFtb2p0ZF9malp4a2pKekV4ZjNhLWJFUVR0UTllNUtKbTh6R2s1WnhJdGxscTA?oc=5"
         }
       ],
       "mostViewed": null
@@ -1743,6 +1799,24 @@
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSTd6a0ZYMGNDUDFvdGpzN3lXbTUzSXk5dHJLZXFVUG1pR1IyQTkzUXBERk1fXy0tN0NNX2hsakkzeHI4Ry1NeDVoOXJMRzhsc1A2eFFPZDZUYkNMVHpoaEN5YTVzWFRsZFJuRFc5eWI4dDY1WlBaMVBsZWtSajVlNU5UNzFoOXl0WUszbU93eXpPRnpZb1VQYUN1N0xxdw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-3257-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "aopa.org",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU1hcXNBVWpCNDZlb2o4SjhJUnhfZU5CNUNBTW02OE1ZNW1ucGRwX2FIeXctRnZCSUE4Ynk0VTlzTWVZX3BQSGRRT194MXVRcUR5Z0ZoeVh6NllYcDY5NS1uenpxM3V1LWphNTcwRDZ6N3pObWZHYmt5eGNKX21oRU1RMlJucnpGaXE0WHhQTzJxa3hIbUUxaUwtazR6NWFmOElCVjlOX3I0eTAwb2tldmJDLW1QT2tM?oc=5"
+        },
+        {
+          "domain": "inforum.com",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFhBcVlSVTRMQjliUHdNd2c2T3BRenU4X0JXYUF4WmthS1pGXzNyNFYtaVpEeHZsMld2RXpINldzMGVCY09tX2doRUFvZjJxN1V6dk9BVWkwNWl5Z1VmTkd2ZWZVSnZtN3RMMEQwQ3l5RU0yWno2azVKRGY1eUxsR2dOX3NXMFdrdjlBTk80Z1l6R3ZWXzJ0eUk0d1ViOVV5dHlfVGxsMWdET3l0Mkl1X3Bn?oc=5"
         }
       ],
       "mostViewed": null
@@ -1971,11 +2045,32 @@
           "url": "https://www.cbsnews.com/news/protect-college-sports-act-house-trump-ncaa-nil/"
         },
         {
+          "domain": "nytimes.com",
+          "lean": "left",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFVPdWozdjJzMzFYMV9XbmgzRzQ1bk9ndHVqZUxkOUd6WEJaN0dFTzdTMWprLTF3cVh5YURFejZBSWJHNDJZSnd4aHhCdmYyc3RjNkxSMVBoRFp1cVJMc1RjbkxKekRqNW1ucGNqeXR4MWVZY0hJQzNjUzFiRUo0T2dMVTBRNms?oc=5"
+        },
+        {
+          "domain": "pbs.org",
+          "lean": "center",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVVwUmw3TThKaFh5SUU3bVdtZkdhb3QwR1ZVMTN6MnhZb1RWZ1lDSmhBTDFKQTNVcTd2OW5hRWJVcHVFZ1NaN0pqd1pPODZfTnBfenpaX25Wallzb3BrNExnXzJZc0tYNThzZGlpX1FtTlJablo4aXpoM1NMeC1KTVFhVlVGWmJpTXU5MWZLb2ppNEdjRmtLRlBRYU0tdnZGbnBWNHFaOXNPMmhXRnc?oc=5"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-11",
           "url": "https://thehill.com/policy/sports-gaming/6270216-house-blocks-protect-college-sports-act/"
+        },
+        {
+          "domain": "washingtonpost.com",
+          "lean": "left",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGpwVzB3cW5QX0Q0Zy1lNmNROWFUbnJ5YUg1M0labnJuVEFVcW1QZHU5MVVCNk41UERfSUlFcUxWTkNESThBemJaYWl2YlctTGdGREJ5X1d2a1EzS0pmMUxUcTU5eEEzTWx3MXg1QzgxTi1IWDZDY3d4YWVDb0Izd3BVdXNDYTEzUzNuV2I2SW5QelRQRFR6QXQ2NFFTOEUyMDl2RFBCaXJNOWtoQ05va08wcUQwYVhCVzBoM3V3?oc=5"
         },
         {
           "domain": "politico.com",
@@ -1994,16 +2089,28 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "espn.com",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEwzaDB6UTF5Q3R0ZDVHZk5XNVR6RFJfTW52MkJUSWQwS21MZ3lRcGhoM0FtU25TdUZjSVk5TjI2aDVFUWRhYXlpNnZySUliN3p0a2JfUTB4a3FMRXdtSlVBT3NER1VtRElnc3loY05zT2M5LThxVGR3UlFXemhfRkdNQlJhYXB3c2cyYURSZ1FSSDBf?oc=5"
+        },
+        {
+          "domain": "frontofficesports.com",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGswaUF6MlZDWTNlMENoaXhfUE9leWlIX2VkT2RURUJhOWJCSnFnak9ObzFBT2dBdjRnaUF3YmFVQzhqWlpCLTZLTlAtcDBtUzlZeFA5c2VFN1VBUGlLT2Y1TElXdG13d3JIcXBQOG8tLUp1VmZwMzhyRE5lU1dYOU5kdlhfREtXOWRVWG5qYUVzYXRYOE9KSEJueTJiVUFvRWc?oc=5"
+        },
+        {
           "domain": "rollcall.com",
           "firstSeen": "2026-11-24",
           "lastSeen": "2026-12-11",
           "url": "https://rollcall.com/2026/12/10/some-republicans-join-house-dems-stopping-college-sports-bill-at-goal-line"
         },
         {
-          "domain": "espn.com",
-          "firstSeen": "2026-12-10",
-          "lastSeen": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWptVktsWlZDdkY2WU9HV0hpRU1WcGNaYU1lWXMwWHpoVklBU0Z0QlFLaHh6NllhR0UyWU81R0g2cTRrOVBGdWVmZ2dqLVpkSVg3ZThPMW9JZU5pVGctYm1EelhabEZhMEdRa3Z6elZEWERGUXJrMUNYc1VhaXlJd3NfQVZLZ00tTmhUTmhtYWpWVmY4X1JkellKQjh6T2NmUkdQWktaaFI1QktsbDRJ?oc=5"
+          "domain": "sports.yahoo.com",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb3VUMktCVWc0OVprUm13ZXdJWUtxTE1yZ3ZWS09MNHBfNlJpUXR1TlpQMHBUVEo0bVdLUkEteVd2NzljaS1SNjVGYW1sUHBMb2F2T3BTazRLd1Ywb18wNlMza19LcHV2ZnVYTFBTakxpOExVXzhkWDlmMTFiSkJtM1otXzQ4clItWWZ1d2drSEFzSWFkLXdaa3pRc0NpNlBmTUpSX3p1NzkxdVd3d1RvQXVyaDZXYXhTZF91aW42YkRkY28tNkJ3djNsLXRrUE56dzNpZXRNTVd5eVJQX0RtVTgtUXV0aVBjZlVoc011ZVVPWnc1Y0lZTDRDUERnS0NvZmhpRQ?oc=5"
         },
         {
           "domain": "limapagi.id",
