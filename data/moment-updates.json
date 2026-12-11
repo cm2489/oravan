@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-10T05:12:17.918Z"
+    "generated_at": "2026-12-11T07:19:24.214Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1939,16 +1939,53 @@
           "reanchor:7d"
         ],
         "model": "record-only"
+      },
+      {
+        "id": "s_39e5e392",
+        "generated_at": "2026-12-11T07:19:39.112Z",
+        "as_of_day": "2026-12-11",
+        "text": {
+          "en": "The latest action in the official record on this measure is dated December 9, 2026.",
+          "es": "La última acción del registro oficial sobre esta medida es del 9 de diciembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4668-119": "floor_vote"
+          },
+          "vehicle_status_keys": {
+            "s-4668-119": "floor_activity"
+          },
+          "update_ids": [
+            "u_8b3f567e"
+          ],
+          "roll_calls": [],
+          "roll_calls_on_record": [
+            "s-119-2-235",
+            "s-119-2-236",
+            "s-119-2-240",
+            "s-119-2-242",
+            "s-119-2-243",
+            "s-119-2-245",
+            "s-119-2-246",
+            "s-119-2-247",
+            "s-119-2-248",
+            "s-119-2-249",
+            "s-119-2-250"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "changed_because": [
+          "status:s-4668-119 passed_chamber→floor_vote",
+          "updates:+1"
+        ],
+        "model": "record-only"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-10",
+      "day": "2026-12-11",
       "count": 1
-    },
-    "summary_refusals": {
-      "count": 3,
-      "day": "2026-12-10",
-      "reason": "en: absence claim \"No roll-call vote\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; en: absence claim \"No roll-call vote on it is recorded\" over a record that is not empty — the grounding holds a vote or action in this window,…"
     }
   },
   "annual-defense-policy": {
