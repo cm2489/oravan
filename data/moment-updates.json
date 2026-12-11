@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-11T07:19:24.214Z"
+    "generated_at": "2026-12-11T12:02:29.988Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1363,6 +1363,34 @@
   },
   "paying-college-athletes": {
     "updates": [
+      {
+        "id": "u_4751871f",
+        "class": "status_change",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-10",
+        "occurred_at": "2026-12-10",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-11T12:02:29.988Z",
+        "text": {
+          "en": "H. Res. 1692 failed passage in the House on December 10, 2026.",
+          "es": "H. Res. 1692 no aprobó en la Cámara el 10 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "record": {
+          "action_text": "Rule H. Res. 1692 failed passage of House.",
+          "action_code": null,
+          "action_type": "latestAction",
+          "source_system": "Congress.gov bill detail",
+          "status_from": "floor_vote",
+          "status_to": "committee"
+        },
+        "ai": true
+      },
       {
         "id": "u_8b3f567e",
         "class": "scheduled",
