@@ -3,7 +3,9 @@
     "schema": 1,
     "note": "Big Questions status lines as last flagged by scripts/moment-watch.mjs --mode=status. Deleting it re-baselines (no status diff, review dates re-flagged)."
   },
-  "pastReview": [],
+  "pastReview": [
+    "government-funding-deadline"
+  ],
   "questions": {
     "iran-war-powers": {
       "review_by": "2027-01-03",
@@ -71,8 +73,8 @@
       "review_by": "2027-01-03",
       "vehicles": {
         "s-4668-119": {
-          "fingerprint": "heldAtDesk|house||2026-10-05",
-          "text": "Held at the desk."
+          "fingerprint": "onFloor|house||2026-12-09",
+          "text": "Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments."
         }
       }
     },
