@@ -73,8 +73,8 @@
       "review_by": "2027-01-03",
       "vehicles": {
         "s-4668-119": {
-          "fingerprint": "onFloor|house||2026-12-09",
-          "text": "Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments."
+          "fingerprint": "failed|house||2026-12-10",
+          "text": "Rule H. Res. 1692 failed passage of House."
         }
       }
     },
