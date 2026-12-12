@@ -25,7 +25,34 @@ import { AI_LABEL_TEXT, LICENSE_AI_CONTENT, LICENSE_PUBLIC_DOMAIN, SOURCE } from
  * variants of each, unconditionally of which locale route you're on -
  * a reporter using either language should be able to verify what an
  * EN-locale *and* an ES-locale MCP query actually receive, on the same page.
+ *
+ * THREE ROWS OF TWO (layout pass 2026-11-28, rounds 3 and 4). Below 80rem:
+ * one 33rem column, exactly as before. From 80rem the page sits on the site's
+ * shell, its left edge under the logo. First Today's title row: the title and
+ * the intro on the left, the MCP note as small print beside them on the
+ * title's baseline. Then a grid of two equal columns on the frame's edges,
+ * read row by row, left then right, DOM order unchanged: "Canonical URLs"
+ * beside "Data as of"; "Where the data comes from" beside the AI-content
+ * policy; Licensing beside "Report an error". Each section opens on the 3px
+ * ink rule the approved pages use, and its prose, quotes and list keep the
+ * 33rem reading measure inside the column. Rows align to the top, so the
+ * rules line up across each row. Every sentence keeps its quote or box
+ * directly after it in the same section, so "shown below" stays true; no
+ * sentence points to another one.
  */
+
+/** The title row from 80rem: title and intro left, the MCP note right
+ *  (lib/layout.ts INTRO_ROW's columns, at this page's 80rem breakpoint). */
+const TITLE_ROW =
+  'xl:grid xl:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] xl:items-baseline xl:gap-x-12';
+/** The grid: one column, two equal columns on the frame's edges from 80rem
+ *  (lib/layout.ts PAIR_ROW's 576 | 64 | 576 at a 1440 window). */
+const SECTIONS = 'xl:mt-8 xl:grid xl:grid-cols-2 xl:items-start xl:gap-x-16 xl:gap-y-12';
+/** One grid cell; the grid's gap replaces its top margin from 80rem. */
+const SECTION_BOX = 'mt-8 min-w-0 xl:mt-0';
+/** A thin rule on a phone, as before; the 3px ink rule from 80rem, with the
+ *  prose, quotes and list inside held at the reading measure. */
+const SECTION = `${SECTION_BOX} border-t border-line pt-6 xl:border-t-[3px] xl:border-ink xl:pt-4 [&>div]:max-w-read [&>dl]:max-w-read [&>p]:max-w-read`;
 
 const EXAMPLE_SLUG = 'hr-1787-119'; // the same demo bill the walkthrough + ES spot-check use
 
@@ -85,16 +112,18 @@ export default async function CitationsPage({ params }: { params: Promise<{ loca
   const exampleUrl = absoluteUrl(locale, `/bills/${EXAMPLE_SLUG}`);
 
   return (
-    <article className="mx-auto max-w-read px-4 py-12">
-      {/* one cap on the column, not one per block */}
-      <div className="max-w-read">
-        <h1 className="text-h2-loud font-extrabold">{t('title')}</h1>
-        <p className="mt-4 text-lede text-ink-2">{t('intro')}</p>
-        {/* S12: the intro above already names the MCP server as one of this
-            page's audiences - this is the one link out to its own docs page
+    <article className="mx-auto max-w-read px-4 pt-6 pb-12 md:pt-8 xl:max-w-page">
+      <div className={TITLE_ROW}>
+        <div className="min-w-0">
+          <h1 className="text-h1-bill font-extrabold">{t('title')}</h1>
+          <p className="mt-3 max-w-read text-lede text-ink-2">{t('intro')}</p>
+        </div>
+        {/* S12: the intro names the MCP server as one of this page's
+            audiences - this is the one link out to its own docs page
             (endpoint, tools, client config, privacy posture), added here
-            rather than in the site-wide footer/header (smallest-surface). */}
-        <p className="mt-3 text-sm text-ink-2">
+            rather than in the site-wide footer/header (smallest-surface).
+            From 80rem it is the title row's small print, beside the intro. */}
+        <p className="mt-3 max-w-read min-w-0 text-sm text-ink-2 xl:mt-0">
           {t('mcpNoteBody')}{' '}
           <Link
             href="/mcp"
@@ -103,8 +132,9 @@ export default async function CitationsPage({ params }: { params: Promise<{ loca
             {t('mcpNoteLinkText')} →
           </Link>
         </p>
-
-        <section className="mt-8 border-t border-line pt-6">
+      </div>
+      <div className={SECTIONS}>
+        <section className={SECTION}>
           <h2 className="text-h3 font-extrabold">{t('urlTitle')}</h2>
           <p className="mt-2">{t('urlBody')}</p>
           <p className="mt-3 text-sm text-ink-2">{t('urlExampleLabel')}</p>
@@ -113,7 +143,7 @@ export default async function CitationsPage({ params }: { params: Promise<{ loca
           </p>
         </section>
 
-        <section className="mt-8 border-t border-line pt-6">
+        <section className={SECTION}>
           <h2 className="text-h3 font-extrabold">{t('asOfTitle')}</h2>
           <p className="mt-2">{t('asOfBody', { asOfField: 'as_of' })}</p>
           <p className="mt-3 rounded-control bg-wash px-4 py-3 text-sm font-semibold tabular-nums">
@@ -121,7 +151,7 @@ export default async function CitationsPage({ params }: { params: Promise<{ loca
           </p>
         </section>
 
-        <section className="mt-8 border-t border-line pt-6">
+        <section className={SECTION}>
           <h2 className="text-h3 font-extrabold">{t('sourceTitle')}</h2>
           <p className="mt-2">{t('sourceBody')}</p>
           <BilingualQuote
@@ -133,7 +163,7 @@ export default async function CitationsPage({ params }: { params: Promise<{ loca
         </section>
 
         {/* `ai-policy` is a public anchor: /glossary's AI label links here. */}
-        <section id="ai-policy" className="mt-8 scroll-mt-8 border-t border-line pt-6">
+        <section id="ai-policy" className={`${SECTION} scroll-mt-8`}>
           <h2 className="text-h3 font-extrabold">{t('aiTitle')}</h2>
           <p className="mt-2">{t('aiBody')}</p>
           <BilingualQuote
@@ -150,7 +180,8 @@ export default async function CitationsPage({ params }: { params: Promise<{ loca
           </p>
         </section>
 
-        <section className="mt-8 border-t border-line pt-6">
+        {/* Row 3: Licensing, then "Report an error" beside it. */}
+        <section className={SECTION}>
           <h2 className="text-h3 font-extrabold">{t('licenseTitle')}</h2>
           <dl className="mt-2 space-y-4 text-sm">
             <div>
@@ -180,13 +211,13 @@ export default async function CitationsPage({ params }: { params: Promise<{ loca
         </section>
 
         {/* The one thing on this page a reader DOES: report an error. It is an
-            action, so it is the page's one green control. */}
-        <section className="mt-8 rounded-control bg-wash p-6">
+          action, so it is the page's one green control. */}
+        <section className="mt-8 min-w-0 rounded-control bg-wash p-6 xl:mt-0">
           <h2 className="text-h3 font-extrabold">{t('correctionTitle')}</h2>
           <p className="mt-2">{t('correctionBody')}</p>
           {/* The site's public contact address, the one /about and /partners
-              name. The beta feedback form this used to point at was removed
-              on 2026-09-28. */}
+            name. The beta feedback form this used to point at was removed
+            on 2026-09-28. */}
           <a
             href="mailto:hello@oravan.org"
             className="ring-edge mt-4 inline-flex min-h-12 items-center rounded-control border-2 border-ink bg-urgent px-5 font-bold text-ink no-underline hover:bg-urgent-deep"
