@@ -91,6 +91,7 @@ const recordOf = (b: Row) => ({
   lastActionText: b.last_action_text,
   lastActionDate: b.last_action_date,
   billType: b.bill_type,
+  billNumber: b.bill_number,
   statusBasisText: b.status_basis_text,
 });
 
@@ -144,6 +145,30 @@ test.describe('scripts/moment-updates.mjs · the "Where it stands" prompt', () =
   test('a measure only one chamber has passed keeps "Passed one chamber"', () => {
     expect(recordStatusPhrase('passed_chamber', recordOf(HCONRES_93), 'en')).toBe(PASSED_ONE.en);
     expect(recordStatusPhrase('passed_chamber', recordOf(HCONRES_93), 'es')).toBe(PASSED_ONE.es);
+  });
+
+  test('S. 1051: the Senate agreeing to the House amendment to the bill it names reads "Passed both chambers" (2026-12-12)', () => {
+    const rec = {
+      lastActionText: 'Message on Senate action sent to the House.',
+      lastActionDate: '2026-12-10',
+      billType: 's',
+      billNumber: 1051,
+      statusBasisText: 'Senate agreed to the House amendment to S. 1051 by Unanimous Consent. (CR S6132)',
+    };
+    expect(recordStatusKey('committee', rec)).toBe('passed_both');
+    // The sentence names S. 1051, so it says nothing about another bill.
+    expect(recordStatusKey('committee', { ...rec, billNumber: 1052 })).toBe('committee');
+    expect(
+      statusKeyForTs({
+        full_identifier: 's-1051-119',
+        bill_type: 's',
+        bill_number: 1051,
+        status: 'committee',
+        last_action_text: rec.lastActionText,
+        last_action_date: rec.lastActionDate,
+        status_basis_text: rec.statusBasisText,
+      } as unknown as StatusKeyBill),
+    ).toBe('passed_both');
   });
 
   test('a record without the bill type reads exactly as before (an old caller is not broken)', () => {
@@ -298,6 +323,7 @@ test.describe('corpus sweeps: every writer agrees with lib/journey.ts statusKeyF
         lastActionText: (b.last_action_text as string | null) ?? null,
         lastActionDate: (b.last_action_date as string | null) ?? null,
         billType: (b.bill_type as string | null) ?? null,
+        billNumber: (b.bill_number as number | string | null) ?? null,
         statusBasisText: (b.status_basis_text as string | null) ?? null,
       };
       return recordStatusKey(b.status, rec, now) !== statusKeyForTs(b, now);
