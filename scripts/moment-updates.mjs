@@ -1363,13 +1363,13 @@ const RECORD_ONLY_PHRASE = {
  * caller, a test fixture) keeps `passed_chamber`, exactly as before.
  *
  * @param {string} status  the raw bill status
- * @param {{ lastActionText?: string|null, lastActionDate?: string|null, billType?: string|null, statusBasisText?: string|null }|null|undefined} record
+ * @param {{ lastActionText?: string|null, lastActionDate?: string|null, billType?: string|null, billNumber?: number|string|null, statusBasisText?: string|null }|null|undefined} record
  * @param {number} [nowMs]
  * @returns {string} a `bills.status.*` message key
  */
 export function recordStatusKey(status, record, nowMs = now.getTime()) {
   const passage = record?.billType
-    ? { bill_type: record.billType, status_basis_text: record.statusBasisText ?? null }
+    ? { bill_type: record.billType, bill_number: record.billNumber ?? null, status_basis_text: record.statusBasisText ?? null }
     : null;
   return statusKeyFor(status, record?.lastActionText ?? null, record?.lastActionDate ?? null, nowMs, passage);
 }
@@ -1408,7 +1408,7 @@ export function recordStatusKeys(statuses, records = {}, nowMs = now.getTime()) 
  * must be able to age a placement without waiting a fortnight.
  *
  * @param {string} status  the raw bill status
- * @param {{ lastActionText?: string|null, lastActionDate?: string|null, billType?: string|null, statusBasisText?: string|null }|null|undefined} record
+ * @param {{ lastActionText?: string|null, lastActionDate?: string|null, billType?: string|null, billNumber?: number|string|null, statusBasisText?: string|null }|null|undefined} record
  * @param {'en'|'es'} lang
  * @param {number} [nowMs]
  * @returns {string}
@@ -1573,7 +1573,7 @@ export function refusedSentences(text, failures) {
  *   rewriting what a revision says it was grounded in. The key read from each
  *   status and its record is persisted beside it, as
  *   `grounded_in.vehicle_status_keys` (2026-09-29, recordStatusKeys).
- * @param {Record<string, {lastActionText: string|null, lastActionDate: string|null, billType?: string|null, statusBasisText?: string|null}>} [records]
+ * @param {Record<string, {lastActionText: string|null, lastActionDate: string|null, billType?: string|null, billNumber?: number|string|null, statusBasisText?: string|null}>} [records]
  *   what each status is read against (planSummaries builds it): the clock's
  *   two fields, and the bill type and status basis the passage readings need.
  * @param {Record<string, any>[]} [votes] data/votes.json roll calls on this
@@ -1960,7 +1960,7 @@ export function recordMovedSince(entry, votes, windowFloor) {
  * record-only revision grounded in nothing would make every old update in the
  * window look new, and buy the model call this path exists to avoid.
  *
- * @param {{ momentId: string, entry: Record<string, any>, statuses: Record<string, string>, records: Record<string, { lastActionText?: string | null, lastActionDate?: string | null, billType?: string | null, statusBasisText?: string | null }>, votes: Record<string, any>[], rollCallsOnRecord?: string[] | null, day: string, contextRefs?: string[], generatedAt?: string }} p
+ * @param {{ momentId: string, entry: Record<string, any>, statuses: Record<string, string>, records: Record<string, { lastActionText?: string | null, lastActionDate?: string | null, billType?: string | null, billNumber?: number | string | null, statusBasisText?: string | null }>, votes: Record<string, any>[], rollCallsOnRecord?: string[] | null, day: string, contextRefs?: string[], generatedAt?: string }} p
  * @returns {Record<string, any> | null}
  */
 export function recordOnlyRevision({ momentId, entry, statuses, records, votes, rollCallsOnRecord: onRecord = null, day, contextRefs = [], generatedAt = new Date().toISOString() }) {
@@ -2473,6 +2473,7 @@ export function planSummaries({
         lastActionText: bill.last_action_text ?? null,
         lastActionDate: bill.last_action_date ?? null,
         billType: bill.bill_type ?? null,
+        billNumber: bill.bill_number ?? null,
         statusBasisText: bill.status_basis_text ?? null,
       };
     }

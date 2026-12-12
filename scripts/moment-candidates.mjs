@@ -242,7 +242,7 @@ export function floorCalendarChamber(actionText) {
  * @param {string | null} lastActionText bill.last_action_text
  * @param {string | null} lastActionDate bill.last_action_date
  * @param {number} [now]
- * @param {{ bill_type?: string | null, status_basis_text?: string | null } | null} [record]
+ * @param {{ bill_type?: string | null, bill_number?: number | string | null, status_basis_text?: string | null } | null} [record]
  *   the bill itself, for the passage readings
  * @returns {string} a `bills.status.*` message key
  */
@@ -252,12 +252,23 @@ export function statusKeyFor(status, lastActionText, lastActionDate, now = Date.
   // reads `passed_chamber`. Only when handed the bill, like the passage
   // readings below.
   if (record?.bill_type) {
-    status = recordStatus({ status, last_action_text: lastActionText, status_basis_text: record.status_basis_text ?? null });
+    // bill_type AND bill_number: "Senate agreed to the House amendment to
+    // S. 1051 …" counts only for the bill it names (agreedToOtherChamberAmendment),
+    // so without the number the copy read `committee` where lib/journey.ts read
+    // `passed_both` (s-1051-119, 2026-12-12).
+    status = recordStatus({
+      status,
+      bill_type: record.bill_type,
+      bill_number: record.bill_number ?? null,
+      last_action_text: lastActionText,
+      status_basis_text: record.status_basis_text ?? null,
+    });
   }
   if (status === 'passed_chamber') {
     if (!record?.bill_type) return status;
     const bill = {
       bill_type: String(record.bill_type),
+      bill_number: record.bill_number ?? null,
       status,
       last_action_text: lastActionText,
       status_basis_text: record.status_basis_text ?? null,
