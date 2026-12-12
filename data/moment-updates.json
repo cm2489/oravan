@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-11T12:02:29.988Z"
+    "generated_at": "2026-12-12T07:14:12.850Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2009,10 +2009,53 @@
           "updates:+1"
         ],
         "model": "record-only"
+      },
+      {
+        "id": "s_a3ca58ce",
+        "generated_at": "2026-12-12T07:14:25.586Z",
+        "as_of_day": "2026-12-12",
+        "text": {
+          "en": "On December 10, 2026, the rule for S. 4668, the Protect College Sports Act of 2026, failed passage of the House. The rule is House Resolution 1692. Three days earlier, on December 7, 2026, S. 4668 was scheduled. The bill is now \"In committee.\"",
+          "es": "El 10 de diciembre de 2026, la regla para S. 4668, la Ley de Protección del Deporte Universitario de 2026 (Protect College Sports Act of 2026), no fue aprobada por la Cámara de Representantes. La regla es la Resolución de la Cámara 1692. Tres días antes, el 7 de diciembre de 2026, se programó S. 4668. El proyecto está ahora \"En comité\"."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4668-119": "committee"
+          },
+          "vehicle_status_keys": {
+            "s-4668-119": "committee"
+          },
+          "update_ids": [
+            "u_4751871f",
+            "u_8b3f567e"
+          ],
+          "roll_calls": [],
+          "roll_calls_on_record": [
+            "s-119-2-235",
+            "s-119-2-236",
+            "s-119-2-240",
+            "s-119-2-242",
+            "s-119-2-243",
+            "s-119-2-245",
+            "s-119-2-246",
+            "s-119-2-247",
+            "s-119-2-248",
+            "s-119-2-249",
+            "s-119-2-250"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "changed_because": [
+          "status:s-4668-119 floor_vote→committee",
+          "updates:+1"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-11",
+      "day": "2026-12-12",
       "count": 1
     }
   },
@@ -3153,6 +3196,48 @@
           "updates:+2"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_dd2bc85f",
+        "generated_at": "2026-12-12T07:14:25.587Z",
+        "as_of_day": "2026-12-12",
+        "text": {
+          "en": "The latest action in the official record on this measure is dated December 3, 2026.",
+          "es": "La última acción del registro oficial sobre esta medida es del 3 de diciembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-2347-119": "signed"
+          },
+          "vehicle_status_keys": {
+            "hr-2347-119": "signed"
+          },
+          "update_ids": [
+            "u_ff4d4faa",
+            "u_2ea32f88",
+            "u_1657eca3"
+          ],
+          "roll_calls": [
+            "h-119-2-332"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-332",
+            "s-119-2-257",
+            "s-119-2-258",
+            "s-119-2-264",
+            "s-119-2-266",
+            "s-119-2-267",
+            "s-119-2-268",
+            "s-119-2-270"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+          ]
+        },
+        "changed_because": [
+          "reanchor:7d"
+        ],
+        "model": "record-only"
       }
     ],
     "summary_attempts": {
@@ -3341,6 +3426,41 @@
           "updates:+1"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_759d9cb2",
+        "generated_at": "2026-12-12T07:14:25.588Z",
+        "as_of_day": "2026-12-12",
+        "text": {
+          "en": "The latest action in the official record on this measure is dated December 3, 2026.",
+          "es": "La última acción del registro oficial sobre esta medida es del 3 de diciembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-5267-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "hr-5267-119": "passed_chamber"
+          },
+          "update_ids": [
+            "u_d45b67a3",
+            "u_05acd0f7",
+            "u_421fadb1"
+          ],
+          "roll_calls": [
+            "h-119-2-337"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-337"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+          ]
+        },
+        "changed_because": [
+          "reanchor:7d"
+        ],
+        "model": "record-only"
       }
     ],
     "summary_attempts": {
