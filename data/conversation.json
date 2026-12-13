@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-13T08:35:20.180Z",
+    "fetched_at": "2026-12-13T09:50:28.168Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-13T08:35:20.180Z"
+        "checked_at": "2026-12-13T09:50:28.168Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-13T08:35:20.180Z"
+        "checked_at": "2026-12-13T09:50:28.168Z"
       },
       "leans": {
         "center": {
@@ -982,10 +982,22 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0xFMU50TnZreUt0YW1rWElLSXVVal95ZmRzVTBOczF6V3gzVjhGRDgxM3U1eGlGaDBBemVyOHU5eWI2UXNZM0pJS09xMmZLVVo0dEdOV0pqNlBhUFlmVHd6QktHMHViNm1zTE5MMkRSeC1VcjFUbG1NMHVMTXNFMDJTa0RpNjV0YWhVdEVoR0dIU1MwZEJVLXd3cC00TmQyWWRnVXFTeWY3UHdkZ3ZZ?oc=5"
         },
         {
+          "domain": "logos-pres.md",
+          "firstSeen": "2026-12-13",
+          "lastSeen": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamJiZzBDZWM5aVBZbDIxZ3pINF9hd0FZd0NJTkpWblFINkVpc0JOaUtZUnVrN0RpZ3dlbnRCeHZRZHZxS2pnRnR6bG1EY2JDUm1ScGpKcGdLYk1CSTdyZkNGV2Z6QWxjWk5KREZJNlJvNVFMQ0dyM2pnSVg1aXpsOEpkUGJzS2dpU08xbkJXQzluZTZmU3JXTXUzNTJVSkREUnZkcGxsTWl0ajRkSFlqZ21B?oc=5"
+        },
+        {
           "domain": "punchng.com",
           "firstSeen": "2026-12-13",
           "lastSeen": "2026-12-13",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejFzWXNoSml5NzMzRlNKdEhiT1dvbVp0WnVfYk1NSmp0UE96QUwtcVg2a3Uyc2hwcnYzaXBRa3pqdkcyQVEwTU9VSGVUWWs0eDNLcW5ZVS1BUHFneGRzUGhaXzhvUFpGTmFWSDlIbHZvc2p1Tkd6WXFRd3AxRzdkdEpEa0xvTWM?oc=5"
+        },
+        {
+          "domain": "qatar-tribune.com",
+          "firstSeen": "2026-12-13",
+          "lastSeen": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZzlSekdlekN6Q2F2UzVPUXRpMlRxRUdKRU9YWGN1U0ZSZHdoZlpmWVd3bnhTNHdDOFd0cjhDek9PTkNZem00N0NWSkFFTi05b1Fab2Z4WEM2aXd3RG55RVNxbWRjTnJSN2wtREY3X2ZqVDdXOFVndTlDTGtFbTlCZGgzc0pkY3lyS21xWDZ4R1VtQ2RGcXFyLXJoaUt4cFBxMmptY1ZQTzJYS3ZZajUyWWVjb2YxVFJ6ZzFN0gHAAUFVX3lxTE9Da1BtN1Q5Mi1vVHQyOGkyQ3dUZ2dHeGlmX0JGelJfNkNRSWU3QUEyUG9ScjBDRHFUTV9wZ3JIZm1VVnlvMjZhMXEwdjBSdEREZElNNDYwSVJ6bXhjU2VtR0t2SE92Rk5mRE8yeGpxbXl5RW16dDFRbUVEOUk2ZlJSMVQ2TzNTVUVCUUNsSnRHc0JoeWxERkhEWmVQLUxTTkdBZDRSWTRfUHZzeDRCTVVUb1ZJM3FLR0U1T25jM1l4Tw?oc=5"
         },
         {
           "domain": "razonysaber.com",
@@ -1088,18 +1100,6 @@
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHA1a280NGFwUHhFVER1WjNmUnk2VUlYMTl5UTE0NXc0dmlhMk1ZMmJhTlp3SWd0STlkdjJqZXJMVEwtOGFnRG9JLVlSTW44UTJzQUFmYUkxWHh4STRSZy1YYksyazZtWkRRSktkbG9TQmt1Q1BNTWNNcjlTcDgtYTVSZjVfSjRnMzV5cllBcVJEbzZWakVJc2UtODJKclhaVzhyaGs3dS1xck12VFExS1NTVQ?oc=5"
-        },
-        {
-          "domain": "fox13seattle.com",
-          "firstSeen": "2026-12-10",
-          "lastSeen": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80amlqWnFkWkJYZDJDN05vd01rVzhhUzV5VmJnNWtCbFV0OU9lU0J6WWFtckpIdzZObUZrOVZ1UW5aUWRSLXRKeWt0WktoZkdZSkU1VE1TOFctY0dDY2JzOTcwTVVtZ9IBa0FVX3lxTE56QVB0Mmh2OTR1aE1LRVBDWkJVMEFweGRWMEoxS2xBWVNnYUU5Q1ZyTEZjT2s0WlVmVmN3UndMR3NDS0h6eUNpU2c1NlhwaVIwT25uVXNKQzgzbDhCTnNkUmZKWE4tb1dNS2dz?oc=5"
-        },
-        {
-          "domain": "kcbd.com",
-          "firstSeen": "2026-12-10",
-          "lastSeen": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3ZIdnZNYW9wYWJVNnpGZW85ZDNZN0VzWkJBTnRDMTNUTzZxa240RGlDMHVTblJ5UGRUelZIRlhwTTlEQ2xaeUt4dDk3RFNjSTN2Q3RFRUNNdmVCUHh0dnZrVTJfY0NmcGt5bF96elZ4MTUtWXRsV0IyRnRHSGw3REh6WFpyX0ZnNDNEMlN4Q1hOLWhsa2JzSzJEUndXampTaWdNc0Z3TjBBQQ?oc=5"
         }
       ],
       "mostViewed": null
