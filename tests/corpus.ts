@@ -361,8 +361,40 @@ export function senateLiveBillSlugs(at: number = Date.now()): string[] {
   // assertion drops the bill (a skip) instead of failing it.
   const sessionAt = (t: number) => (c: 'house' | 'senate') =>
     chamberSessionFrom(FLOOR_META, c, t, FLOOR_CHECKED) as ChamberSession;
-  const heldAt = (b: (typeof corpus)[number], t: number) =>
-    liveCallTarget(b as unknown as Parameters<typeof liveCallTarget>[0], null, sessionAt(t))?.held === true;
+  //
+  // THE ANNOUNCEMENT HALF, added 2026-12-13. The bill page hands
+  // liveCallTarget the bill's t0 announcement as well as its record
+  // (app/[locale]/bills/[id]/page.tsx, lib/bill-call-panel.ts), and an
+  // announcement from the OTHER chamber wins while that chamber reads
+  // in_session. H.R. 11270 sat in the Senate on its record (cloture filed
+  // 12-11) and on the House's billsthisweek list at the same time; while the
+  // House read in_session the page correctly routed to the House, printed no
+  // Senate line, and main's CI went red at 19:39Z on 12-12 and again at
+  // 05:29Z on 12-13. The target is now resolved the page's way, at both ends
+  // of the skew window, and must name the Senate, unheld, at both.
+  const pageTargetAt = (b: (typeof corpus)[number], t: number) => {
+    const session = sessionAt(t);
+    const rung = rungAt(b, t);
+    const announced =
+      rung.tier === 't0'
+        ? (rung.announced as { chamber?: 'house' | 'senate'; published?: string } | null)
+        : null;
+    return liveCallTarget(
+      b as unknown as Parameters<typeof liveCallTarget>[0],
+      announced?.chamber
+        ? ({
+            chamber: announced.chamber,
+            published: announced.published,
+            session: session(announced.chamber),
+          } as unknown as Parameters<typeof liveCallTarget>[1])
+        : null,
+      session
+    );
+  };
+  const routesToSenateAt = (b: (typeof corpus)[number], t: number) => {
+    const target = pageTargetAt(b, t);
+    return target?.chamber === 'senate' && target.held !== true;
+  };
   return corpus
     .filter((b) => b.status === 'floor_vote' && b.ai_headline)
     .filter((b) => isSignalFresh(b.last_action_date, at + CLOCK_SKEW_MS))
@@ -371,7 +403,7 @@ export function senateLiveBillSlugs(at: number = Date.now()): string[] {
         floorCalendarChamber(b.last_action_text) === 'senate' ||
         floorPendingChamber(b.last_action_text) === 'senate'
     )
-    .filter((b) => !heldAt(b, at - CLOCK_SKEW_MS) && !heldAt(b, at + CLOCK_SKEW_MS))
+    .filter((b) => routesToSenateAt(b, at - CLOCK_SKEW_MS) && routesToSenateAt(b, at + CLOCK_SKEW_MS))
     .map(slugOf)
     .sort();
 }
