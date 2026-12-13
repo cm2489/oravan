@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-13T05:58:53.137Z",
+    "fetched_at": "2026-12-13T08:35:20.180Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-13T05:58:53.137Z"
+        "checked_at": "2026-12-13T08:35:20.180Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-06",
         "week_label": "Most-Viewed Bills - Week of December 6, 2026",
         "entries": 9,
-        "checked_at": "2026-12-13T05:58:53.137Z"
+        "checked_at": "2026-12-13T08:35:20.180Z"
       },
       "leans": {
         "center": {
@@ -982,6 +982,12 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0xFMU50TnZreUt0YW1rWElLSXVVal95ZmRzVTBOczF6V3gzVjhGRDgxM3U1eGlGaDBBemVyOHU5eWI2UXNZM0pJS09xMmZLVVo0dEdOV0pqNlBhUFlmVHd6QktHMHViNm1zTE5MMkRSeC1VcjFUbG1NMHVMTXNFMDJTa0RpNjV0YWhVdEVoR0dIU1MwZEJVLXd3cC00TmQyWWRnVXFTeWY3UHdkZ3ZZ?oc=5"
         },
         {
+          "domain": "punchng.com",
+          "firstSeen": "2026-12-13",
+          "lastSeen": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejFzWXNoSml5NzMzRlNKdEhiT1dvbVp0WnVfYk1NSmp0UE96QUwtcVg2a3Uyc2hwcnYzaXBRa3pqdkcyQVEwTU9VSGVUWWs0eDNLcW5ZVS1BUHFneGRzUGhaXzhvUFpGTmFWSDlIbHZvc2p1Tkd6WXFRd3AxRzdkdEpEa0xvTWM?oc=5"
+        },
+        {
           "domain": "razonysaber.com",
           "firstSeen": "2026-12-13",
           "lastSeen": "2026-12-13",
@@ -1094,12 +1100,6 @@
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3ZIdnZNYW9wYWJVNnpGZW85ZDNZN0VzWkJBTnRDMTNUTzZxa240RGlDMHVTblJ5UGRUelZIRlhwTTlEQ2xaeUt4dDk3RFNjSTN2Q3RFRUNNdmVCUHh0dnZrVTJfY0NmcGt5bF96elZ4MTUtWXRsV0IyRnRHSGw3REh6WFpyX0ZnNDNEMlN4Q1hOLWhsa2JzSzJEUndXampTaWdNc0Z3TjBBQQ?oc=5"
-        },
-        {
-          "domain": "kcrg.com",
-          "firstSeen": "2026-12-10",
-          "lastSeen": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0FGajZydF9NTzlmb1F0c3RzREtyWUwwenZYRWpuUWFKTTNLekNOWHB6dXlWVHBJQ2FyeEhsbWZfTlQ3Mm9JZ0c5V0k1NldtSDRYNUREdjlZVDZubmVMbGJBQUFrUFlXLU5DbWh1ZUZmY25EMG9KcmxGVDNydXNBaTJUcllWZ1FpVWMxdjAycGVKcTJ6RXh1WDJpWWI5T3JnV2tfdmZVMFAzQQ?oc=5"
         }
       ],
       "mostViewed": null
