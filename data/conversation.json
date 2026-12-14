@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-14T04:44:57.515Z",
+    "fetched_at": "2026-12-14T10:17:35.538Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-14T04:44:57.515Z"
+        "checked_at": "2026-12-14T10:17:35.538Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-14T04:44:57.515Z"
+        "checked_at": "2026-12-14T10:17:35.538Z"
       },
       "leans": {
         "center": {
@@ -197,6 +197,30 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "dailybeirut.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlN0SHlDLUthc3ZTRXBiTy1NSFhzRElTby1wSndsN0lTdWJONFNFd0xCUXVkNjYzWjBuMEYxOTJqZ0I1Mm9TSUVfNUxTTVc4d01nZTk1SDl5VzN5MXdLaG94S25USUNSSzdCVWR1N2toWVZfaDgwSldyQ0ZGQk9KdnFfcXFMQjQ0ZUNxOHI4TmRjbV94OVIxVy1BS2tCVXN5aWlkTDhiTQ?oc=5"
+        },
+        {
+          "domain": "foej.in",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sZ2drektlMEdGb1J4M2VKOVV5X3ZMLV8wRmZWRVJQZjVVMWNnVmh6ZXB0U2JHVkg3RWwybGZTSnZOdDhrNXRPNG14MGpjajhmUFY3YzdEdVB2TWtTUWZhRndaVXlKdw?oc=5"
+        },
+        {
+          "domain": "thedefensepost.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mTUxSNTkyWFFnUk9vUTNQNlJ5MkFab3h5dFgxY1ZUUzBLZUJJdXNLWi0wb29iU01pWS00bDNEOFd5aGlCYUlDY0pURm52ZHlhTnd1N1ZiUXhJZDRkWTdCOXZ6dlFUWUtYeVBPYVNMYTc1aF9nbHRrMGlR?oc=5"
+        },
+        {
+          "domain": "wenewsenglish.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckxaVWYyYWtZY1U0QlVzQUxRUkRjUDdrMTkxWG81dnBSX3dLT0Q0NHE5RzRSTFB2WWZ2eS1sekdYNGtQcDcxaDFoU1dITGl2SXAzV0F6cnlYVENsbmFvNlBDbFBNNGdMckluUURhUFpaREtHT1JTemU2UXY1RHdpLV9uYkdzUXl3VFl4UHhpTzZ1SWs3b2NYY2NuUVc?oc=5"
+        },
         {
           "domain": "ydh.com.tr",
           "firstSeen": "2026-12-14",
@@ -790,6 +814,18 @@
       ],
       "mostViewed": null
     },
+    "hr-6207-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "inc.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-6267-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1180,6 +1216,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "vernonreporter.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbElTb1hJaDFlME8tMTZpZHpJM1lJM1lyOE0yaVAzb01vMFVVM09MelNxa3ZXYnJOT09ldVBnMTQwUE80ZjZwQm9SXzRPMGlnM0NsZkJwSmdzdC1KYkFFVmFpY184T0ZzMmlZYmdOS3BHTTdWSzNJc1E4Wk5zU3hPTG03VW1yZF9pVXY3OHh2VFBUNGtoTEhRc0dEZUdnQk9nT09YeVQ5YWZYMGM?oc=5"
+        },
         {
           "domain": "cannabisbusinesstimes.com",
           "firstSeen": "2026-12-09",
@@ -1929,6 +1971,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "aviationtoday.in",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR0VKVW9MRWN4WGNrOTZzMTh3M0Q4a0lxRGZRcXdwaDVfaU1DSlU5eFl2SWFkNVRucHNSckdyU3l1NmVGT0VQVEprQWtoR05kNHM2eUxjYlNqSHJIVnV4OHlDR2xnR2JjTDZDbC1RQm9ZY3phQXZrLVp4bHpGSmpQR0JudmktVXhHZHhJZzVCOGNpYVdVbFRZTzZSVXBKZXZrd1d5dTZ5WUllNWFFUWh0aFpBempQamQ0RllYb1QwNXZTenJKckhFdi1mWVRxOWZNRmFv?oc=5"
+        },
+        {
           "domain": "inforum.com",
           "firstSeen": "2026-12-11",
           "lastSeen": "2026-12-13",
@@ -2055,6 +2103,18 @@
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcmFWUUxFalhvWWg2d2ZtWkd2QnEwSHE4UXVFcnNoWE1SUnhTRG9CT0VDLXhoWUJKXzJ0dm94M21KamNjdnM5N0VVNnVBWmI0ODl4NFRLdndKcFFiYlhNSXZZTzZ1YnRiZEU1S0tnOE1LQ0xSQURpa1JXTlpwTlFRTW5pY2lkckFOZTd5SC1MVG00bGROQUNTdXNrZnlocTlUR1lXakxXbUZGTWFIYmNBNFJFU0xURVQyaS1iXzgwNG5hQ0RCaGgxR3BoMDc3enozX0o0X2dERG04dTlvdkh3aUE4c09jZmxyaU5vVWhOOA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-4460-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "gjsentinel.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDhDUWROcGNWUy1vWTkzeU1SZnN3cFlhdHFtbkgxQXBub1VJMTUzcmJKeHJGR00tWDNDaFhHVlFfME9UUFZkTU1LSktzQlYtam14UGs2b0ZKaHZhTHYzN2xQN2tkbFZLNDE4aENjYXR5OWNYWFc1c3FoTlBkV2I2QVlWSE1INFhrMDZQOGxncmRZUnFWaEpYVVNrd1Vra1JfNDNsX3h6akZ3NjZqMXAzcWpoVDVaWmdVZVpnS25iOU1pd1YxTUtRMUgxcXk2eHphX2VuWlhBLWtGNExDV0HSAeMBQVVfeXFMUDhXclNVYUdhblR6NGRSTjBoYnJHNXN4cEFoZmNJRURDZVc4M05QeVlzQ01WTWxQblhScHp0VE1XRTdaOFF4d3lDLXlWb1ZkLU95c0JteldVYjhTUFNyZzlQV3h1RTNTNzFHUEt2TjhiQzJ0QlRCdUlNQkU2ZHQtVHZiZWpTMV9pYXVZaE5oaFFyTnBIVU05LVk4VDhvM3VIYUdEdng4Sms4UmdNcE0tSjRLQTlNS0xqQmNhcWt6bW9oMzJwdXJEYkVxYlJNVHExSFBvTlNid21hRnd1SmNxalAzSms?oc=5"
         }
       ],
       "mostViewed": null
@@ -2250,6 +2310,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "beyondpesticides.org",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbG9LTjNOcFF0aVp5Q3RaMTFYV1c5Mjg3TjYzamNHQV90REk5UTY2Yi1KZHZwVnRfZElVOGkxRUNaUE4zTUtNN0tfU1ZwLVdmMWJ3emxMS1BXS2F3T1FXRE5BWDlVZ0NzaEI5TDRKT0tvUkFNbFRuMzMzb2F4VTVrcGpXZHdhWTdIdGdsZEFleXUxWTF1SGh3ZDFXQTFNbmFBV3pPTDR1c1JvZ1NfaEo4ZGszbUVvdWtKeFhMaFpqQW9TQmZqbTV6b29qV3J1TTJaNVdFU0hVcjNCTGRURjh1SlU4eE1sNy1rVEVkcm9JenBDVjhLWk10eQ?oc=5"
+        },
+        {
           "domain": "gmanetwork.com",
           "firstSeen": "2026-12-14",
           "lastSeen": "2026-12-14",
@@ -2274,7 +2340,14 @@
           "url": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "israelnationalnews.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10aTAyT0lUNEZqMFhrU19oanJBeVNWVXNSaXZFeEFMcW1WZng1RWEtbXQ4LWYwTF90Szk2V0RDeW9RTUQ0N1BIWUVUZ29OcHUtSmVQcEFwaUc5UQ?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "sjres-189-119": {
