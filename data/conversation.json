@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-14T00:48:09.050Z",
+    "fetched_at": "2026-12-14T04:44:57.515Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-14T00:48:09.050Z"
+        "checked_at": "2026-12-14T04:44:57.515Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-14T00:48:09.050Z"
+        "checked_at": "2026-12-14T04:44:57.515Z"
       },
       "leans": {
         "center": {
@@ -802,6 +802,18 @@
       ],
       "mostViewed": null
     },
+    "hr-6322-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "livemint.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS2FMMGc3cVBmYmxfVzl4RHVQRUVlM2dtcXpKeV9HWDlGZXVqX0dxeTZYbnpSWGxhdGNaanBUR0Uwa0pqZmktVVJLOVltX3J1MW94UjQ1dXIwLUp1Mjd6VjJaem1lNGpseUo3c085Y1QxSmdoaEUtWlZWMUR2M1V6QmoxNEFPdFB4ak1FSXgweEpfUTZjQ3NLemhDRUZ4MTB2bUc5cG5uVXFMZnp0QjRzdm8wNkFBT2RVb0JoQlNBUGJxNkNtQ0xjbERIb2QxcjdPRWVpWHJCaktPNGkxVlNqZHU3NUNBdWpCNnNzVUVOSi16aWlJY1dla3ZWRkZQTHfSAYQCQVVfeXFMTldIaWlFOEVBay1NbXotTzhzd2xIOHZYaHNlWHNaUmdFY3RaVXBGb041d2ZJYXNlcnFRYVdYLXVoSi1JQXZyT3pvd2JNMlN4R2JFVXB1ZWw2NjZfVVkyeVBJUENZbm9LWTRmRHV4YW1uUVhtcFd2MWgycV9uWHFTUnFsc29YODM5WUcyWmJLZFFFLTNnNTEyNUhiallWNkExWjBvTWJuNHl4RWthWGFYQTBJU3R5WkNOQW5zRDVQVWFwZnZkVGVLYWVveTlaM2NsNGMyRkF3Zi1DTUtWTDEtVjZuN1kyUEV0d3lQSWl6NngxNENhOHV3cHc1SnpCQ19QRElxYzM?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-6373-119": {
       "outlets7d": [
         {
@@ -1344,7 +1356,14 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTM4RzdpWjFCODFiMllFX1pPYk03dkRtbXY4c2FoWmpoNnFzdUVudjZZS1VjZ3VyMG41ZVhxWGt6UWdaWldQVXJUb0hIN01jVUxrRklNNnhYOEZ4WmdtX0w5Yl9kS1JnNy1rUVprTDRJTXJLYjUtdDdGYXVUY3U4endWRDVYeTUwTkRtX3hUcnlZTjB6TkdJcXBuTTRKc2ktaEdDSVFaYTBaUVEzZ3FJ0gG0AUFVX3lxTE9XVDZScW04dVVibURndWZQYzNMMjRGRkFyM0tjU1BuckFSXzJiVDlRUHJveU1vQU1wQ2xnc2UxZlRmbHJpLW5xazlGSXotYUlFbG9XQmQtbkc1ZVk1YjVqNXhiVTJWQmttSFZlV2JTVnNUTWhsMHFjT0lXZml3OHpxV1hlaXNsMTJfUjQ4MVFZTzRHYmIyeTc2U204LVJscFF6Mk5xQ0hCQ0RlX0xzVWppU0FqdA?oc=5"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "sg.news.yahoo.com",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WMEt0Rm9JV3VObnZxcXpGaUx4aXhrdDVKS2xETEtmdkRwUTZZUzNPeGRhY2RWeS1UdjM1bWNENVptSGhuRWZfQks4TkliRGxlMmNCNmFveGNsR0JLZTVVZ3dveHVoZFFlZ3V0c0o4ZGtqbmVIMDExQ1Vn?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-8730-119": {
@@ -1928,6 +1947,19 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU1hcXNBVWpCNDZlb2o4SjhJUnhfZU5CNUNBTW02OE1ZNW1ucGRwX2FIeXctRnZCSUE4Ynk0VTlzTWVZX3BQSGRRT194MXVRcUR5Z0ZoeVh6NllYcDY5NS1uenpxM3V1LWphNTcwRDZ6N3pObWZHYmt5eGNKX21oRU1RMlJucnpGaXE0WHhQTzJxa3hIbUUxaUwtazR6NWFmOElCVjlOX3I0eTAwb2tldmJDLW1QT2tM?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "s-3398-119": {
+      "outlets7d": [
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "url": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "s-3575-119": {
