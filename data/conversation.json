@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-14T15:33:54.162Z",
+    "fetched_at": "2026-12-15T11:07:17.346Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,29 +10,29 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-14T15:33:54.162Z"
+        "checked_at": "2026-12-15T11:07:17.346Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-14T15:33:54.162Z"
+        "checked_at": "2026-12-15T11:07:17.346Z"
       },
       "leans": {
         "center": {
           "status": "ok",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "dark_days": 0
         },
         "left": {
           "status": "ok",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "dark_days": 0
         },
         "right": {
           "status": "ok",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "dark_days": 0
         }
       },
@@ -42,7 +42,7 @@
           "url": "https://www.cbsnews.com/latest/rss/politics",
           "domain": "cbsnews.com",
           "lean": "left",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -52,7 +52,7 @@
           "url": "https://www.cnbc.com/id/10000113/device/rss/rss.html",
           "domain": "cnbc.com",
           "lean": "center",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -62,7 +62,7 @@
           "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
           "domain": "foxnews.com",
           "lean": "right",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -72,7 +72,7 @@
           "url": "https://news.google.com/rss/search?q=congress%20bill%20when:1d&hl=en-US&gl=US&ceid=US:en",
           "domain": null,
           "lean": null,
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -82,7 +82,7 @@
           "url": "https://feeds.npr.org/1014/rss.xml",
           "domain": "npr.org",
           "lean": "center",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -92,7 +92,7 @@
           "url": "https://rss.politico.com/congress.xml",
           "domain": "politico.com",
           "lean": "left",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -102,7 +102,7 @@
           "url": "https://reason.com/latest/feed/",
           "domain": "reason.com",
           "lean": "right",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -112,7 +112,7 @@
           "url": "https://rollcall.com/feed/",
           "domain": "rollcall.com",
           "lean": null,
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -122,7 +122,7 @@
           "url": "https://thehill.com/homenews/feed/",
           "domain": "thehill.com",
           "lean": "center",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -132,7 +132,7 @@
           "url": "https://thehill.com/homenews/house/feed/",
           "domain": "thehill.com",
           "lean": "center",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -142,7 +142,7 @@
           "url": "https://thehill.com/homenews/senate/feed/",
           "domain": "thehill.com",
           "lean": "center",
-          "last_live": "2026-12-14",
+          "last_live": "2026-12-15",
           "first_dark": null,
           "dark_days": 0,
           "last_error": null
@@ -256,6 +256,19 @@
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
           "url": "https://thehill.com/homenews/senate/6263836-iran-war-independent-commission-schiff-senate-democrats/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hjres-210-119": {
+      "outlets7d": [
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://www.politico.com/news/2026/12/14/iran-deal-trump-ndaa-01211096"
         }
       ],
       "unratedOutlets7d": [],
@@ -430,8 +443,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-14",
-          "lastSeen": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0tmcTM1RUhjSXBVU2tJYlgyZVlCSUpxbDZWemRiQjdES2JHaldYa3Z1TVBJamFRRnc0UkJXWFEyU01XNy16NzQ0RVFMd0JqaEN2OEVzVmFETk1fOGFIdDE2UmlnbjV0alFfa3dzYUtKMDhzTVJYTE10MXA0eWF3OEx6X3V1MDlGaGFwNHhRb3RNT3hZc2Y1S043RnFFbWd2Q2VtV0FWc1NKM1pS0gGyAUFVX3lxTE8tUWZVbnJPZDc4M2ZPRXdza0pOUm0weW1vc1dQdUVHRzZUSDZyd2pHRE9NZnhHY2tqQXRNRlVkYUhFNHh0dE5rQ3N6a0M0QUFkcUhuZUZQSjBPMlpkYm5BSnIteDZ2di05SGk2QXZHYm5ybVQ3QV96N1AxRUFlOFktRG5UbVNSQlRrTmNaLXNiWDlHS1c4a0NUSHBsWVA2QVYzLUpIdWV5bEExbUw5bmoyU2c?oc=5"
+          "lastSeen": "2026-12-15",
+          "url": "https://thehill.com/homenews/house/6279451-watch-live-hakeem-jeffries-democrats-year-end-priorities-iran-war-ndaa-fisa-college-sports-presser/"
         },
         {
           "domain": "nationalreview.com",
@@ -442,6 +455,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
+        },
         {
           "domain": "mishtalk.com",
           "firstSeen": "2026-12-13",
@@ -523,7 +542,7 @@
       "mostViewed": {
         "weeksOnList": 1,
         "lastRank": 2,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -572,6 +591,13 @@
     "hr-185-119": {
       "outlets7d": [
         {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/"
+        },
+        {
           "domain": "forbes.com",
           "lean": "center",
           "firstSeen": "2026-12-11",
@@ -585,12 +611,6 @@
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVHB0LVVqVU9yX3hLemZDbGJrWElDQXFQWEZndFNVZWtpcVRWd19vQUJXX0tHYTN0ZTlfbVNsSHBWVTVrTUprd3dQa1ZTMGVRRUxNMldFNUoyMU4wd0dXRTRTSE5mNDZvNVEwZUwwUXpOMllQX3o4R0FlbERwVUhEVEFJcVZ6dDVhTDVKU05Zd1BSU2Q1d0p5dmVDYmNOZjV0ZnNpOFlrajZIcXhNUzlrS1BxdmI5RnZtbDFvM3JPRjFSd1NZQ0dFaA?oc=5"
-        },
-        {
-          "domain": "freedom.press",
-          "firstSeen": "2026-12-07",
-          "lastSeen": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaV9NMy1EZXRsRE9LbEFBMFB2LTBJQkZUOEZRMEVhMGNPOGw3OE41MEJuQ09zTUY0MmxBTmFMOEMtZ3pHSXhJZVc3cElyay1mdFF0LXlUNngtSUxKc01YN2ExTFAyV2pVQVBnMWw3QnM2SHA2ZGhicW14LVd6Tmg2bHRuZGxWa2tUaktrUHdDQndfVGZjTWdfUFRYaTlqMzZ3OEpzRERCOTMzZw?oc=5"
         }
       ],
       "mostViewed": {
@@ -696,7 +716,7 @@
       "mostViewed": {
         "weeksOnList": 5,
         "lastRank": 6,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -780,7 +800,7 @@
       "mostViewed": {
         "weeksOnList": 3,
         "lastRank": 8,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -1168,7 +1188,7 @@
       "mostViewed": {
         "weeksOnList": 19,
         "lastRank": 1,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -1382,6 +1402,19 @@
       ],
       "mostViewed": null
     },
+    "hr-7735-119": {
+      "outlets7d": [
+        {
+          "domain": "reason.com",
+          "lean": "right",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://reason.com/2026/12/14/48-of-50-teen-mental-health-indicators-are-improving/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-7966-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1445,16 +1478,6 @@
       ],
       "mostViewed": null
     },
-    "hr-8552-119": {
-      "outlets7d": [],
-      "unratedOutlets7d": [],
-      "mostViewed": {
-        "weeksOnList": 1,
-        "lastRank": 10,
-        "lastSeen": "2026-11-23",
-        "lastWeek": "2026-11-15"
-      }
-    },
     "hr-8646-119": {
       "outlets7d": [
         {
@@ -1508,7 +1531,7 @@
       "mostViewed": {
         "weeksOnList": 1,
         "lastRank": 4,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -1560,7 +1583,7 @@
       "mostViewed": {
         "weeksOnList": 5,
         "lastRank": 5,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -1580,6 +1603,12 @@
     "hr-9416-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "natureworldnews.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2NzakhYYkdiOFdFSEZMbkdSWEpCOUxPUHp1MVBfdlpzaENEWHk1dEZYRXBCeE1yZE9mWEdxVjNlUGNfV0pJSkJINkxVYk51bFlORGoyemVOWjhxOU44NFVvbVlnX0l5Z2dYZVJOM3FEam03S3dwU1hjVGwtMFVObGtzbUg2VmNXUUR3bmlabUZhZzBzMXVkRVZOSEY5emh5TldEaFdjVzFnaE8xdmRVdEk3UkZLN1JIMW1n?oc=5"
+        },
         {
           "domain": "hoodline.com",
           "firstSeen": "2026-12-14",
@@ -1786,6 +1815,18 @@
       ],
       "mostViewed": null
     },
+    "s-1759-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://rollcall.com/2026/12/14/bill-to-allow-supersonic-flights-heads-to-trumps-desk"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-1829-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1838,7 +1879,7 @@
       "mostViewed": {
         "weeksOnList": 4,
         "lastRank": 10,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -1895,6 +1936,18 @@
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWxHazJXek5uNTZmNkJmbFFHeE1pV0lSd2RNSlRjMUo4SmFtWl9nNTBjZkMxZlQ3d0Z3ZE02eGYwU0QxYm1mTnVDWDMxbkVsbjE3WEU3TFduU2xoNEptSC13aFJhZmNVM09kekRmb1JydnAyXzBaUFpid2pnU2hfTWxLT2VGZWt5aENCeFRxeXFjcGtTR1dRRDVEMlFWTXplbjhoTnlZWk5ENEU3UnFkVERn?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-2666-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "budd.senate.gov",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWF9hSWRLZE5OWWotUmVWTGJlZlgwLTF2RlJYNEtjblVzRE5MdFdPbHFNODBwYnk5dEQ3ODBTS1VfU0hXTk4yeTBRdXVCSk1RVWMxSUFkenA3Z3JhNWJRdU5obV81SnNDck9Xa3pzb3A4VXlNWjhVWWZQaGlwTEQxYWd6RFZuZFJPd1I0NWRwdmRUd1NWeXNDc3h1bS1sTVp0TnhhcFZXdGNBVFFLTWhKQWRB?oc=5"
         }
       ],
       "mostViewed": null
@@ -2214,11 +2267,18 @@
     "s-4668-119": {
       "outlets7d": [
         {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-15",
+          "url": "https://www.politico.com/live-updates/2026/12/14/congress/college-sports-bill-tweaks-01209969"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-14",
-          "url": "https://thehill.com/newsletters/keeping-score/6278287-gop-house-college-sports-bill/"
+          "lastSeen": "2026-12-15",
+          "url": "https://thehill.com/policy/sports-gaming/6279934-house-rules-amended-pcsa-vote/"
         },
         {
           "domain": "nytimes.com",
@@ -2254,16 +2314,15 @@
           "firstSeen": "2026-12-11",
           "lastSeen": "2026-12-11",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGpwVzB3cW5QX0Q0Zy1lNmNROWFUbnJ5YUg1M0labnJuVEFVcW1QZHU5MVVCNk41UERfSUlFcUxWTkNESThBemJaYWl2YlctTGdGREJ5X1d2a1EzS0pmMUxUcTU5eEEzTWx3MXg1QzgxTi1IWDZDY3d4YWVDb0Izd3BVdXNDYTEzUzNuV2I2SW5QelRQRFR6QXQ2NFFTOEUyMDl2RFBCaXJNOWtoQ05va08wcUQwYVhCVzBoM3V3?oc=5"
-        },
-        {
-          "domain": "politico.com",
-          "lean": "left",
-          "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-10",
-          "url": "https://www.politico.com/live-updates/2026/12/09/congress/college-sports-bill-opposition-01201424"
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-11-24",
+          "lastSeen": "2026-12-15",
+          "url": "https://rollcall.com/2026/12/14/overtime-for-college-sports-bill-as-rules-committee-tees-up-return-to-floor"
+        },
         {
           "domain": "insidethegames.biz",
           "firstSeen": "2026-12-14",
@@ -2289,12 +2348,6 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGswaUF6MlZDWTNlMENoaXhfUE9leWlIX2VkT2RURUJhOWJCSnFnak9ObzFBT2dBdjRnaUF3YmFVQzhqWlpCLTZLTlAtcDBtUzlZeFA5c2VFN1VBUGlLT2Y1TElXdG13d3JIcXBQOG8tLUp1VmZwMzhyRE5lU1dYOU5kdlhfREtXOWRVWG5qYUVzYXRYOE9KSEJueTJiVUFvRWc?oc=5"
         },
         {
-          "domain": "rollcall.com",
-          "firstSeen": "2026-11-24",
-          "lastSeen": "2026-12-11",
-          "url": "https://rollcall.com/2026/12/10/some-republicans-join-house-dems-stopping-college-sports-bill-at-goal-line"
-        },
-        {
           "domain": "sports.yahoo.com",
           "firstSeen": "2026-12-11",
           "lastSeen": "2026-12-11",
@@ -2304,7 +2357,7 @@
       "mostViewed": {
         "weeksOnList": 1,
         "lastRank": 9,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
@@ -2314,8 +2367,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-11",
-          "url": "https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/"
+          "lastSeen": "2026-12-15",
+          "url": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/"
         },
         {
           "domain": "politico.com",
@@ -2347,7 +2400,7 @@
       "mostViewed": {
         "weeksOnList": 9,
         "lastRank": 7,
-        "lastSeen": "2026-12-14",
+        "lastSeen": "2026-12-15",
         "lastWeek": "2026-12-13"
       }
     },
