@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-15T11:07:17.346Z",
+    "fetched_at": "2026-12-15T11:44:54.304Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-15T11:07:17.346Z"
+        "checked_at": "2026-12-15T11:44:54.304Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-15T11:07:17.346Z"
+        "checked_at": "2026-12-15T11:44:54.304Z"
       },
       "leans": {
         "center": {
@@ -197,6 +197,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "peoplesworld.org",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0ExOGNrN1FmZlFMOE9XRXVhNk8zNE93aG5GTHViMkJMZkUyUGZ1S2dHMHFFYktjZDRyWFBkWkFaX0x1NmxwN3JrWk5jbTAxOWVjTjRWbmJIT0NCV01HQ2lLeUpYekdsd0lkZmU4RTlQM3gtN3ozMzYwVndJTU1tc1dIdlY2NXJkMHJfZVJ1b0w1blhzRW9HWWkxZ0liNmlMNWc?oc=5"
+        },
         {
           "domain": "aroundprague.cz",
           "firstSeen": "2026-12-14",
@@ -456,6 +462,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "dailymontanan.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQajNuRkxXcHp6dlA2OEJKNFNPU1NTU2VrMkZhM2FPXzBoT3dxSFJIYnNhN3A5OHBkRXNSWk1Nck5PRWltRWxrS01OODctOTNtNlVTa29mQXkzc2U2R180RXBLX3p1RTBnb1ZPWmRkWVlKbTVaY1BIZ3BUT3BCZW5xY056aWFhZFRXa0ZGZG80dXM?oc=5"
+        },
+        {
           "domain": "rollcall.com",
           "firstSeen": "2026-12-15",
           "lastSeen": "2026-12-15",
@@ -607,6 +619,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "local10.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS3R5MzRHeF83MEhlbEhrSnowdHpqUXVkX1RsYTNJck5IYUY3cGd4czRfSnBRc01ZZldGQWwteDRUSFQ3aFhha0NGMTB2UUNROGRvUXV3dEVYUHQ2cENkanIwa2x4a2Q1ZVpodWc2R3JJaURNbVRDQXdWOWhmY0preUNlVG9xMlo1cVY5dmJaTzVyaVFtb041RmlPVXJNeVYxUmJGNE0wZ3VzSmVnTjJQVzI3ZVNKMFk?oc=5"
+        },
+        {
           "domain": "koat.com",
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
@@ -733,6 +751,18 @@
       "unratedOutlets7d": [],
       "mostViewed": null
     },
+    "hr-2805-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "broadbandbreakfast.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ZDd1WTlJdHk0a1FvM0Q2Ukx1OXRqVTRNUktnSExBSHptSk1FdGdNVHNEaGpwYjByOHdYbm4tek91eHF2dmNJdktFa25RRG45YlNtcllNNnN1N0o2cnZVTmVzel9wOVFzWVlJZDFTbWQxRkdNSmc?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-2916-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -768,6 +798,18 @@
         }
       ],
       "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hr-3838-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "arabcenterdc.org",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2NiVFc4X3JOeWxmejY0cnBMUzJZMDN0cktKX0tZMG8wdDJVRDVGWWFVQ3pXUUFGOGJpZ2xPU3phUzd3VWlRSm94emhQLVZ1SUFIeVJIRkdSdzNfbHFBTGdpQ3loSkJSZzJSUzVCY0lDN3F4bkR5VjNqUTVSamswV05HMDE0LTdoa3ZSVEl0SkpMSkRPMWRNcWRFaHRtSzRWWFlTNTBOWE52LWQ2MVlpazlDdkZhQUEwTExUV1cxS0tCNHlmbWM0amx6c3lYclJtVUNBYlJQdk82QmlqenhYNjQ3YUYzRHdCNi1jakdITHBDNll4?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-388-119": {
@@ -1247,6 +1289,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "healthleadersmedia.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNU9lc0xuSmlRRGFCTEdEU1ZUY3JXT0xtTEs2T0N6Q1ZPNVdzRGhfSHBrZ3NZRHZlT2x1R1FnRWV6a2owNHh1OWltdHZCODYxa2dYbmVoZ2FySExHWG4ydWM3S01KZ3QwX1dwTkdZMG1FaFdpSlUtUVcySThnWVNOa2NleU1CdTZDREtPdUZ1cE1UWEZrQmxPNHFaTVBka0FWZTFheHR5eEJ5anI3bUZBeUR0R0RPSXdCX1NyTVJPQzktY1d1aGlqR2hyMA?oc=5"
+        },
+        {
           "domain": "democrats-appropriations.house.gov",
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
@@ -1388,6 +1436,19 @@
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmhtcEQ2Vmlwb3pOM0x0NDZfMEtJSFJnd3I4RXFJN1J5WW56SlJZazNSNG9aWDZLQ0tFNEtTdldhMk1RMVJyYXNoWll2aHVXeWpWSkFzNXpEOFVYRl9DQWl3eEFjejN6YWxQV3pIdGI1STloVWRWMzAtNWxCS1lCTjd4bWZpM2ZNRUJXajNHVlNUVzFSRTQyUmYzdjdKNGs0Nkt1Vk1WSHNnT21aeDM1eE9XZEY5YjlYVkJXTl8tWFl1Wng3c0s0dUZmZTJXQzhadHpZ0gHbAUFVX3lxTE8tTUFNLUQ5ZnVqQm1CSTJqQVVodmxwaHVfOXFEWUVxdXAwUkR1bVVJZkhrLW1qZnRhZ0NJYWdXYzBkVUktbHp3NEpyR2k2UlJzaGNiTkJTRXB1Nkt3TFA1bC1mT25teF8xa3d4LWFXTzZqMDdEM2lvU0VsQTZjY3F4Nm91VUNkeFQ4QWY2eDQ2UHduRE1mNnpxMDFNWU1qZGNJQ2RDeGE5VXdHODdvR0d0UHRUMWRzYTN2eEpGanhRdnY2TjZJU1lZc3EzMzY0R3RsN3E3TFNhSE5qWQ?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-7655-119": {
+      "outlets7d": [
+        {
+          "domain": "apnews.com",
+          "lean": "center",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTNJcnZMVlpyRHlvYWZWYWVMc0hLekJLX1R3NDJ3WWVKN3FKTWVnYzlRbjFmMm9KekF6SVBhazFjQ24tNXF5YkY5cmcySkNhTjgzQzIyR1owOVJyaVhjYTlxNHFnZkdiRDNsSVJ0U09wWWh0UUFsTDJoM2hSWU1MOTExVEFnQ2hyWmIxQ3ZuMnp2VGhlbmJkSDVNQkhjTFpOWG9wN1laLWlsZw?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-7691-119": {
@@ -1816,13 +1877,51 @@
       "mostViewed": null
     },
     "s-1759-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "nytimes.com",
+          "lean": "left",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUZBQ0tQYm9kZWU2NHBZeVR5bDQwSXV1LWRIa25MdS1nUjQ2U0Q5VHRUelgzSGdYZDZfS1U4SHRQUng4dUYteDJ2RDFsSC1sX1F5RHBGeGt6THRxbWpJaEdiQ1lFb0RlRnY4a2NYLVpqMjVGNmlHR3pEZGJwZ0hUYU9tcURiM0tTOWl5UGxPaEo?oc=5"
+        }
+      ],
       "unratedOutlets7d": [
+        {
+          "domain": "cleantechnica.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakw3c0lFTkdDc3QyYnFQbDVWS1BxU1k4Vzk1YVdPdk5vYkdnaXFOejRIZTRwbFlsREIxbHRseS02SHdxWWNUWHBUbzQ5SENsVHdEYVJtUjdXdGVNWVUtOWl3ZVMwZnZYd1BkUUNwNXZ0eERic3hGTndZQkVkU0RnanNDVkt5dkU1dndfSEVvOE9BYnJqTVdFZEdPT0lrOEI0RUwtUDFDakpYUzJpMTlkeUNuYmM0ZXRJaWpWVkx3VVZjWFVPcnZmMVh5UEFxWWwtY1JvMnVOamRIa3M?oc=5"
+        },
         {
           "domain": "rollcall.com",
           "firstSeen": "2026-12-15",
           "lastSeen": "2026-12-15",
           "url": "https://rollcall.com/2026/12/14/bill-to-allow-supersonic-flights-heads-to-trumps-desk"
+        },
+        {
+          "domain": "scmp.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZFFNQVhScVRsQ296dWdyMk0xa3Q2SFRnd0QyMFNsTGxsN2l0aUdSeWt3OXFMZ2Q0aGpmREs0ZWhsYWhiZVhHMHRCWVVsd2h5aTN4TlRjNnFyNUt3eGJrckdUeVR4VEV0VHNZa1FxT1RGOEJjeWpRdVpLSlBCVGRHZjMzcnBoRTBDSkxtVTh1endSMWdkT0NCVEJVSi10aFRpOEloUU5XLWNlXzUxOVMtUi1YU1NWUEp6VHA4MThQcGdTLVg5ZThNYVgwcjfSAcwBQVVfeXFMUGRoLTNIeEYxTEt3NjBKMVVOQ2FkVld0aHRPV3c5SG9McVJHOUpDaDF4Z2REZEE0V1FtZ0ljdVR2ZDROVExNNFNZdW9vMkRVQmRndk5HczJqdkpVZERwZkluSzFjQUktOW40X1JaU05oYW5WMkZiV0I2bktfUXRrNTFHZDRueTZaZ09iM1M1N2k0RmdWN0JrVkRxNjMzYzcxcGlsQ0w0OGdjRy1oOHVKZEFaMnZZUGVYdFZySlhDVWFpbDdWOURkOERWX0FH?oc=5"
+        },
+        {
+          "domain": "wfmynews2.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQU5NZHlfbTlzSm43cVl3d0t0V1Q2NWp5VUJ1RmlJT015azZUQ1p6SzExLTcxRHdyMkZQQ1dYR0dZeW10cHhhRkxZcEpLTGpqTnRZaTRndGRoYlFwZnFCOGhVRm44M1Uzcmo3R3N0dkN3bUhVZm1qRkdQa2daMU9QQmhkc0dWVWlSYUdkQnZkQ3ZmVFdBWjZteFBGZnlMOHhVRXkwbDc1SXozRklzdjJwUUpVTWN1dkVCRHZTS3U1ZzlKV1BmeEtyMW43T2JHR1N4bC1TV2F0ZW05VWdSS1hiMg?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-1782-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "disabilityscoop.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjBhX0JrVmdOcjBrWU9Bdk93XzhDUU1BTHFXRm4zMXYyWEUzdGE1OVg4Q3YwNFIwTmp3VlBiY2ZTUE8zYUJ6VjljRGlId3hHT1lqWkVtUjRDR3RhcEJLWkFjOU1TZHdPSU9sblBLSVRaMHBqVFhPMmFRb0VnVnhnNzg1SE4xV2hLWl9pUEpTdkdacVp3QkxkUlZuYWxYdG9xZFc4NHRjT2J5VFlOWWt5LTJIZzZtUWVzOVozdE5n?oc=5"
         }
       ],
       "mostViewed": null
@@ -2079,6 +2178,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "fox32chicago.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGFTNWxRb1JWRXZXWEdYNjlLdldKb04xbXdrYkpFLVZtVXR2RjlTYzRocXdFYk9LVjBBekR1R2hmMXpsdk41WmNzTlEzUmRka1hBNlc0cTJvb0ZUTFAydTRWMXIwNnhFLUNmdDZSVWM5SHRnbUhaZkd5WGxZaHpWSHZEVDZPYUdacllwMFVqaXp5eXZRSFg1a2pzSXRUcVJZX0pJWXhwSmpFcU10YU9YV1VzNkbSAboBQVVfeXFMTXFqcGFxd3pnTTljX240VXJFTHFfZjcxTnZUWlk0RGF2bW5GZzMxcTlTUF9Lb2ZvNlZienlPcUdIaGFaNjd2RklQRnJUNnliSnRMMkNDVm5HS1R6c1hnREhoTElPeUJwRkFMWm1IZzBrZXpFYUdFMGdmT0pvZmJ2Vm5JUS1HVHkyNGFoNUo4TV9IRFFyMEhmTF9CeWVJaDdlbkVVbVFxeDJYbmloRUJUUnVFMF8zLUtPU3F3?oc=5"
+        },
+        {
           "domain": "koco.com",
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
@@ -2318,6 +2423,18 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "cardinalnews.org",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc3hYMXA1RktXYkV5RmQwblNadEN1YlJtc1lfNF9HRFgyeVpIdzRZazJfUTNmZmhHaXEyWmdMNUNtUEdIdUlIbDVua1RHNEVhdUV4bWFoaWxvSFlsVFVTdTU2ejNjbzdwa1U2dGx6TmZrQ2Zma3ZUTlpleTBpeVE0MnpUTTd2S2NNdlpVTEx0UTRZbWc4aDYtaDlwYUh5RzQ0a0NwNnVRb2tJTWNwOVMyZWJrSmhCZng2OGxqY0hEd1BGNXlzcGNN?oc=5"
+        },
+        {
+          "domain": "espn.com",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmVucnVQdmlXclJZNkxsdEJEZDktMVZRSnlUSF9wd0NVQUp1dE5lY0tCYW9RYUE0Y2ZSSUtKeU44bkRGMFRJTzdzV09vZTZjam5qS2E3YlgwZVhiZjRIWW5paExibVd3WFVuY1dwdUp2ZWdBX0tjb2stVGRfNUxidVdjRFhZY3BRZGE2UGhRMVBlZ0U3MkVlOVhjRGVGRWxsVTZpYS0xdHBYSnJQR0E?oc=5"
+        },
+        {
           "domain": "rollcall.com",
           "firstSeen": "2026-11-24",
           "lastSeen": "2026-12-15",
@@ -2334,12 +2451,6 @@
           "firstSeen": "2026-12-13",
           "lastSeen": "2026-12-13",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUNHbDRpSndybHpIZ1ZWdTNWUm9uLTBVbmNXLURWTzRLY1ktMW5pcDQtVzRoYlIxZXZrYWgwSjRFbmVmMzZWaGJFa29uNnc2RWxMblEzb1cwdF9tcklLcnppWVYyZXc0WEljTFRDZnJiQWxoazJIRTFTSkt3X0lIWjJQNXA3elc1ajNRV2lzcmVJenZWQjlPRkgwUGZIWXdwS2pFdWUxU21BOVNXbV9yM055LTNXYTFrTUxIOWVHZzU?oc=5"
-        },
-        {
-          "domain": "espn.com",
-          "firstSeen": "2026-12-10",
-          "lastSeen": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEwzaDB6UTF5Q3R0ZDVHZk5XNVR6RFJfTW52MkJUSWQwS21MZ3lRcGhoM0FtU25TdUZjSVk5TjI2aDVFUWRhYXlpNnZySUliN3p0a2JfUTB4a3FMRXdtSlVBT3NER1VtRElnc3loY05zT2M5LThxVGR3UlFXemhfRkdNQlJhYXB3c2cyYURSZ1FSSDBf?oc=5"
         },
         {
           "domain": "frontofficesports.com",
@@ -2379,6 +2490,18 @@
         }
       ],
       "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "s-5526-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "everythinglubbock.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQk52bnVHYnEwUGU1ZVJPc0w4YUV2S0xHQVcyT0JFNEhoRVZOYnB2VmtsMTlOWkk0eTJrQ2Y2VUhVSXRBdzAwRk1NeTlZd0dXNXdNV1RKMTdjNGRKWi10Rll0V3hoeDZrQm9jYncyMWZZMGxQY3QxSXNPa3RVc2p5b09PcGtZLW1wRkhra1dLTVcxN2dxU0JmX2ZFa21mVThQcDJGaU81Vlk4a2JjM0Zpc2lrcmh5UdIBuwFBVV95cUxOZm1MWlRWNWZlWUVVak1TQnk5c2c4bm14WnhrRkNtc1V5V2I4WHJWenI5eG1BajNYbGZDYnFheEJ4dWZLaGVmVjlLRTVlanFlNFVhdVBuUzdZWlhDS1dnTW5ydDA1OFEwQ3pxR2dFRGZoSU00UkU4Z2RCQ3UxU3RDM0pZZnFLeEppY0lnT3RIamhKTjRET0NGNEZwN3RhOGJNX19VT2M2amJCV3llZm5SVkhCRHlwR2Z3NUlR?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "s-5602-119": {
