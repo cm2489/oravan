@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-15T12:37:38.130Z",
+    "fetched_at": "2026-12-15T16:25:55.917Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-15T12:37:38.130Z"
+        "checked_at": "2026-12-15T16:25:55.917Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-15T12:37:38.130Z"
+        "checked_at": "2026-12-15T16:25:55.917Z"
       },
       "leans": {
         "center": {
@@ -670,6 +670,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "kosu.org",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVp0T1Fsdk9FWmUtLTlOeE9ma2FuM3VKclpjUUVtV2FFYzl5VFE4OUFCZ2YwUUpzRjhZaUduc3U1U2ZDdl91MFlIdWRMX1RHVzJGdVpVOU9hVm9QdTctVlZ2VzVQNmEtckpzdWpLOXFLZjVMczQ4RF83eklyNnA4bXJpR2FQX3ZFTHEydFJiQ24zejJURk1ja19adllPbEI5Y0E?oc=5"
+        },
+        {
           "domain": "wisevoter.com",
           "firstSeen": "2026-12-13",
           "lastSeen": "2026-12-13",
@@ -970,6 +976,12 @@
     "hr-6207-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "247wallst.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5"
+        },
         {
           "domain": "nolabels.org",
           "firstSeen": "2026-12-15",
@@ -1375,6 +1387,19 @@
       ],
       "mostViewed": null
     },
+    "hr-7275-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://thehill.com/policy/transportation/6280927-watch-live-house-transportation-hearing-faa-modernization-air-traffic-control-safety/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-7567-119": {
       "outlets7d": [
         {
@@ -1488,6 +1513,13 @@
           "firstSeen": "2026-12-15",
           "lastSeen": "2026-12-15",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTNJcnZMVlpyRHlvYWZWYWVMc0hLekJLX1R3NDJ3WWVKN3FKTWVnYzlRbjFmMm9KekF6SVBhazFjQ24tNXF5YkY5cmcySkNhTjgzQzIyR1owOVJyaVhjYTlxNHFnZkdiRDNsSVJ0U09wWWh0UUFsTDJoM2hSWU1MOTExVEFnQ2hyWmIxQ3ZuMnp2VGhlbmJkSDVNQkhjTFpOWG9wN1laLWlsZw?oc=5"
+        },
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk"
         }
       ],
       "unratedOutlets7d": [],
@@ -1830,6 +1862,18 @@
       ],
       "mostViewed": null
     },
+    "s-1092-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "massmarketretailers.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczlDeGxISlJYRnp1RlFrN0U4d0drcUdyQ3RoYWVIMUw0NXY5bVhVdVFiWjY4eUVaaVdaZnZrSGpfejR6Uk55TnU0Z0lNNTNrRzlJNVRBQVVDZ01JaHFQbHVEWTRnZXlXbFFob2FVUnlsYXJUUzRodi1VaEVQalNHaXkyNDdLSWo4R0dYU0dFVUNfcVEyZlhkemtKNzB2ekd6NGJMMk5ZQnYyZGY5ZVE?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-1112-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1950,6 +1994,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "avweb.com",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSVl90TDg1Y2pwYXgyYWQzYVg0T3Bael9HelpqUHdNcGtBOUdzRkQtMTRKd24zdG1CZHRzaVpJS2NPVDBjQkdwYmlWZklqS3RVSXRCZHJXeXJwNUlmMzlaRHlKT2l3dGV2dHFIVWlhc0VYR3c5NjRLZDlyRQ?oc=5"
+        },
         {
           "domain": "cleantechnica.com",
           "firstSeen": "2026-12-15",
@@ -2465,6 +2515,13 @@
     "s-4668-119": {
       "outlets7d": [
         {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-15",
+          "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/"
+        },
+        {
           "domain": "politico.com",
           "lean": "left",
           "firstSeen": "2026-12-01",
@@ -2484,13 +2541,6 @@
           "firstSeen": "2026-12-11",
           "lastSeen": "2026-12-12",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONDgtZEM1QnZaZlNXOHFORy14Y1RoLVVLZ01VMFJpTWhFUDRYMFYyM2FWY1JPYkxBOTdXck9KUlptdWNPbkF1bURlTjNiZU1QZm1iOC1HTWVBeUFuOVRTOUR4TXhsdmpJV2ZxNkZwdjlwVUdETHBWLTFDU0w0VTRmbVBYV2NFdExlaVlfbkYtZ2FtV1NiYi1fRGs5cEN0dGN6bzFYVndB?oc=5"
-        },
-        {
-          "domain": "cbsnews.com",
-          "lean": "left",
-          "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-11",
-          "url": "https://www.cbsnews.com/news/protect-college-sports-act-house-trump-ncaa-nil/"
         },
         {
           "domain": "pbs.org",
@@ -2626,8 +2676,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-11",
-          "lastSeen": "2026-12-11",
-          "url": "https://thehill.com/newsletters/energy-environment/6273477-house-sends-permitting-bill-changes-to-trumps-desk/"
+          "lastSeen": "2026-12-15",
+          "url": "https://thehill.com/homenews/6281638-house-votes-on-college-sports-bill/"
         }
       ],
       "unratedOutlets7d": [
