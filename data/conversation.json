@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-16T07:34:24.740Z",
+    "fetched_at": "2026-12-16T10:06:36.140Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-16T07:34:24.740Z"
+        "checked_at": "2026-12-16T10:06:36.140Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-16T07:34:24.740Z"
+        "checked_at": "2026-12-16T10:06:36.140Z"
       },
       "leans": {
         "center": {
@@ -515,6 +515,12 @@
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm0zVXJkZDBoR2lzQXZiUnBVSU94MktrOC1BNEM3T1Rmajc4UVFkbTJuM1JkdTZPQjhJR19VZ0FIT2kxM1EyU0hrdndhakhqM19URVZ4MksycU1HSzR3UkpxQkE5Skt0YXhCSHBuSUFUbHFmNF9FSUpGRFB0azE4Wnkxb3Y0Vkk?oc=5"
+        },
+        {
+          "domain": "thetelegraph.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWVlZS3N5NmJlM3Mtbm1pY00zZjZZYnVYaFROMHhLUlZ4N3pMMVoydU5yRDFEcjZtaWRScEdueFM2YWNscU1hYlhOdGJCZHVTcWdzb2RmX1Zoa1A0SFFNTjd6Tko2NFhxcDFMN3VhUXFHQUJhczVYY190cnFtdXAyZ1FRZVg?oc=5"
         }
       ],
       "mostViewed": null
@@ -578,6 +584,18 @@
         "lastSeen": "2026-11-27",
         "lastWeek": "2026-11-22"
       }
+    },
+    "hr-1657-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "vegconomist.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3VKRVMtQ1liR2Nid3Z1S0NXTlpveF9KQ01Ya2dWa1hKMFhaWDhGdUVDeEx5eWc1RU5pVXRJbDU1Ujk1UXZiS3NqenVnd2xFOHN1UnpmVVc1d0tmX19kaDA2WXNERDJ1aWlOU01IM0o0dlZ0X2JlMWtieHVVNFFpLUEwMXZQZjR4WEFjakI1WXdQOVM2TEZPWnBVb0JMU05xeTZYRlpwRnFvUkJBU054LUJLYUNDdzFOUEF2Nzd5dFVNYVJKUEtCSENn?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-1706-119": {
       "outlets7d": [],
@@ -1001,6 +1019,19 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUJ3SE5NNEd2VEVZbkllVnNzcGdsbUlUbXlsSnVWQkNadkVXOHNhblV3SVVBS3FGZUhOb3RNeW9kb3cwVlBMN3NNY0txNC15QVktVFNueGZwUUxfWnJNeHBobXVWaGlNTHhKUFJKcWM5aWhTWkRuUTZWckp4cExYT1JpZlM0ZXNITFBZNkM4b1RNOUhJZUZKa01jSWx1Z2JyMXNfcWFpVQ?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-6047-119": {
+      "outlets7d": [
+        {
+          "domain": "npr.org",
+          "lean": "center",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNME1ZM2lxcC01NE5EX3otZjdJMWlreUJKa3p3MTZwZnU2eFpONmh1TUJ6NkFqeGE0NVdLWmpxV2d1M1V1YldUc1dqWS1xNnNCdUd5QkRIZW9QclFBNC1ScjdqNm5mbDZkUl9SVjl3Y05Hc2liYTgxalRydjhPOWwzLUJ5MEg3a19Z?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-6086-119": {
@@ -1429,6 +1460,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "investing.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMnh3em5FOFdVWlBQdDJFQTRBSUNMbXRydVB5SmJTeW9CRFZDRHZWY0pqZ2JIVjRoR3pnRHZReU02NkpLNnpuY1NaTUt0VE5VWUQ0bE5JZHNRTWNOeGY0cXQyclI4LU4td2I0bHdxd0IxZW5xMW9FRWk3Y0Z4MmRHU1kzODBwcnE3WXpBeUtyWU5zZkQ5cjNnVEhaMnZXWm8wUUlEWExQN2dVamI0alFBLXkyQThuZnhfbWRTX0NNdDh0ZEZIYUNxRDRPWXY?oc=5"
+        },
+        {
           "domain": "thestate.com",
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
@@ -1694,6 +1731,18 @@
         "lastSeen": "2026-12-16",
         "lastWeek": "2026-12-13"
       }
+    },
+    "hr-8823-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "sportico.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQk9TTGxqVUlTR0l1a0dhUVV2MHpCdEhCQUNiQUxIaU9WUjB6b0Y4QTg4aHFsLWg4TjRUSkVMVW11Q0REaC1KNGludEVqVV9UZm80TnpQaGpzMXBOcEh0b0hvNWdnaUNOaXhPdk1LSzltRzlGY0NxMWJ3R1d4X2xLUFhYV0ExclN3SXZHWDBrU0JualpFaDJmSkJBMi1TVkRwTF9SdTdodlZCdw?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-8870-119": {
       "outlets7d": [],

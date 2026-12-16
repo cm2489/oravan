@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-16T07:22:51.497Z"
+    "generated_at": "2026-12-16T10:07:13.529Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1364,6 +1364,97 @@
   "paying-college-athletes": {
     "updates": [
       {
+        "id": "u_0348357b",
+        "class": "vote",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-15",
+        "occurred_at": "2026-12-15",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-16T10:07:13.529Z",
+        "text": {
+          "en": "S. 4668 passed the House on December 15, 2026, by a vote of 218–205 (roll no. 364); 191 Republicans and 26 Democrats voted yes.",
+          "es": "S. 4668 fue aprobado por la Cámara el 15 de diciembre de 2026 con una votación de 218–205 (votación no. 364); 191 republicanos y 26 demócratas votaron a favor."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+            "https://clerk.house.gov/evs/2026/roll364.xml"
+          ]
+        },
+        "record": {
+          "action_text": "On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364).",
+          "action_code": "H37100",
+          "action_type": "Floor",
+          "source_system": "House floor actions",
+          "roll_call": {
+            "chamber": "house",
+            "number": 364
+          },
+          "day_position": 12
+        },
+        "ai": true
+      },
+      {
+        "id": "u_08483d5a",
+        "class": "vote",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-15",
+        "occurred_at": "2026-12-15",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-16T10:07:13.529Z",
+        "text": {
+          "en": "A motion to commit S. 4668 failed in the House on December 15, 2026, by a vote of 208–209 (roll no. 363); 208 Democrats and 0 Republicans voted yes.",
+          "es": "Una moción para remitir S. 4668 fue rechazada en la Cámara el 15 de diciembre de 2026 con una votación de 208–209 (votación no. 363); 208 demócratas y 0 republicanos votaron a favor."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+            "https://clerk.house.gov/evs/2026/roll363.xml"
+          ]
+        },
+        "record": {
+          "action_text": "On motion to commit Failed by the Yeas and Nays: 208 - 209 (Roll no. 363).",
+          "action_code": "H36210",
+          "action_type": "Floor",
+          "source_system": "House floor actions",
+          "roll_call": {
+            "chamber": "house",
+            "number": 363
+          },
+          "day_position": 10
+        },
+        "ai": true
+      },
+      {
+        "id": "u_513a011e",
+        "class": "floor_action",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-15",
+        "occurred_at": "2026-12-15",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-16T10:07:13.529Z",
+        "text": {
+          "en": "The House passed H. Res. 1698 on December 15, 2026.",
+          "es": "La Cámara aprobó H. Res. 1698 el 15 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "record": {
+          "action_text": "Rule H. Res. 1698 passed House.",
+          "action_code": "H1L220",
+          "action_type": "Floor",
+          "source_system": "House floor actions",
+          "day_position": 0
+        },
+        "ai": true
+      },
+      {
         "id": "u_4751871f",
         "class": "status_change",
         "vehicle": "s-4668-119",
@@ -2056,12 +2147,12 @@
     ],
     "summary_attempts": {
       "day": "2026-12-16",
-      "count": 1
+      "count": 2
     },
     "summary_refusals": {
-      "count": 2,
+      "count": 3,
       "day": "2026-12-16",
-      "reason": "en: absence claim \"No roll call\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; en: absence claim \"No roll call on the measure is recorded\" over a record that is not empty — the grounding holds a vote or action in this window, …"
+      "reason": "en: forbidden vocabulary \"party name\" (inherited table, moments spec §3.3); es: the English and the Spanish state different numbers — only in the English: 26, 184; only in the Spanish: none"
     }
   },
   "annual-defense-policy": {
