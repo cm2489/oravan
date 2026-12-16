@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schema": "floor-signals/v1",
-    "fetched_at": "2026-12-16T17:55:32.868Z",
+    "fetched_at": "2026-12-16T22:03:35.440Z",
     "sources": {
       "daily-digest": {
         "status": "error",
-        "detail": "no Formatted Text URL in the Daily Digest section of 2026-12-14; fallback: no \"Next Meeting of the SENATE\" granule in CREC-2026-12-11",
-        "checked_at": "2026-12-16T17:55:32.868Z",
+        "detail": "no Formatted Text URL in the Daily Digest section of 2026-12-15; fallback: no \"Next Meeting of the SENATE\" granule in CREC-2026-12-11",
+        "checked_at": "2026-12-16T22:03:35.440Z",
         "url": null,
         "published": null,
         "covers": null,
@@ -15,8 +15,8 @@
       },
       "billsthisweek": {
         "status": "ok",
-        "detail": "44 scheduled measure(s)",
-        "checked_at": "2026-12-16T17:55:32.868Z",
+        "detail": "45 scheduled measure(s)",
+        "checked_at": "2026-12-16T22:03:35.440Z",
         "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
         "published": "2026-12-14",
         "covers": "2026-12-14",
@@ -51,7 +51,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -70,7 +70,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -89,7 +89,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -108,7 +108,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-09T00:33:11.478Z",
       "stale": false
     },
@@ -127,7 +127,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-10T02:55:57.439Z",
       "stale": false
     },
@@ -146,7 +146,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -165,7 +165,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -184,7 +184,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
@@ -203,7 +203,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -222,7 +222,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
@@ -241,7 +241,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -260,7 +260,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -279,7 +279,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -298,7 +298,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -317,7 +317,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -336,7 +336,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -355,7 +355,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -374,7 +374,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -393,7 +393,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -412,7 +412,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -431,7 +431,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -450,7 +450,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -469,7 +469,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
@@ -488,7 +488,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
@@ -507,7 +507,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
@@ -526,7 +526,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
@@ -545,7 +545,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -564,7 +564,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -583,7 +583,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -602,7 +602,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -621,7 +621,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -640,7 +640,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -659,7 +659,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -678,7 +678,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -697,7 +697,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -716,7 +716,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -735,7 +735,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -754,7 +754,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -773,7 +773,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -792,7 +792,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -811,7 +811,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -830,7 +830,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -849,7 +849,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -868,8 +868,27 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-16T17:55:32.868Z",
+      "fetched_at": "2026-12-16T22:03:35.440Z",
       "first_seen": "2026-12-08T01:53:20.158Z",
+      "stale": false
+    },
+    "s-5985-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Export Import Bank Reauthorization of 2027",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+        "published": "2026-12-16",
+        "covers": "2026-12-14",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-16T22:03:35.440Z",
+      "first_seen": "2026-12-16T22:03:35.440Z",
       "stale": false
     }
   },

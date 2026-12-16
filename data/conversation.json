@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-16T17:55:41.794Z",
+    "fetched_at": "2026-12-16T22:03:45.236Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-16T17:55:41.794Z"
+        "checked_at": "2026-12-16T22:03:45.236Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-16T17:55:41.794Z"
+        "checked_at": "2026-12-16T22:03:45.236Z"
       },
       "leans": {
         "center": {
@@ -664,11 +664,25 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEs3dS00cVNCQ2NWNHdPX0RWdEdDX1RzWlo0VU5tVjlWS002a2pYVy1OaXNORkUtQzVpdDJEUVFDUk1pdnVrR3hZLXJsNEtneEJPNjRKMGNadHRobEt5REx6bFRIZFYwcnB0S1V1UUU0MTFhMWdUamFnSHFGSU5fT1VROVNWNWZYWmxNZmpPUTVWUHRrcGhvc1ltdVA4ZG10Z3JYY005M3NJN3d0VXFwSGpjOA?oc=5"
         },
         {
+          "domain": "nbcnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFdELWR0TUVJVDZhVXJGUVlmWjhRMDJSUVFWN1BHc3RWbVRDOG9JakV0RzNkU3FkUjhoUTNQQ1JXdThEZkZTbjhYZEdYNk8tRjBoSTVObWQ5ZzUyS3hhdXlUbHhISFc4XzNvakUtcnpsY1dfNkpkZ3ozVTV2Tk9IRzZXVmVRaDctRDZnVWQ2dU1UdTFvdkdtT29fOEt4dGhWMjlUOU5WeFd3eGZKZ0xwVUswal9ldw?oc=5"
+        },
+        {
           "domain": "people.com",
           "lean": "left",
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFI2aTJvNmt5SFItRkVmZzFVY2kwcGdhbTIxTG1UbjRiYmRhLVpZVGxLZVhKZmZ4Q0ZUbmdVR3hERk9HeVlOdy1CdUdpTFM1OFoxbG85bEJWdm5WTFJ0QTJrZVVfZkhyaXdYTGJyODhzNUJ6Smh1QW5heHRpSVVibGtFcm1COW41bW9JUkc0Qk00eEFNM3kyMUFpWW0yRjgyTGhxQkh1RHM?oc=5"
+        },
+        {
+          "domain": "theguardian.com",
+          "lean": "left",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPODdnVUZDbG5vczdHV0JSUXFudXpkNmRDOEhxRkNXd0hRNnE0UGpfckdhdkNkLUpfRmVKWGF0X0lMaXdyMGFhWnNUTThnb2N6dTVRUm1RUlZWVE5qTFMyazdVZGVBd1BpdUVvUzZQblUzaTJCU1A2LWhSYnQ3bmFuekJBVHJvRnJRLTZnVU53ZEtLcWhNRXotcnVQaGliaEVPSjZF?oc=5"
         },
         {
           "domain": "thehill.com",
@@ -686,6 +700,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "aa.com.tr",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNFFndGpyR3l4Wk54T0c5Xy1raC1ZMk0ycXlKSUR0cjBuLV9IYnlJNTFuUWYycC1aZUV6ODhfLWVzc3NPdHduajRmSUthYXoyTGRyeDdIOFZsWktDaGs2bjUtcXlfelFfd09Sa2VVcUw1MzY3Qk4zclhjUzRCSlRlWlFEb1REQUt3Ti00S2tLM2FxdVhnOHBsRUd1RXdwbFMwSVp6Mm4zTGgxS3doSmJ5MldGd1VyNWJVUDVSYzBWMjhXRHBlZnN3?oc=5"
+        },
         {
           "domain": "local10.com",
           "firstSeen": "2026-12-15",
@@ -959,6 +979,19 @@
           "firstSeen": "2026-12-10",
           "lastSeen": "2026-12-10",
           "url": "https://thehill.com/blogs/in-the-know/6269598-digital-creators-push-hollywood-tax-credit/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hr-4911-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://thehill.com/the-120/6285739-voter-trust-new-congress/"
         }
       ],
       "unratedOutlets7d": [],
@@ -1757,6 +1790,18 @@
       ],
       "mostViewed": null
     },
+    "hr-8743-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "edweek.org",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYndsZ3NUYVZrc3p1Z3pESGdFdEdlVk9zZm1pWnM0X1dSVGxJLW9EbjhMWkgzdnN5dkg2VzFvMHhjcm1sZFZEUEZkWnVHZU1GcURiNGF2ako5S0d0YlJ5NFBFQ2RYYkVSTzl1d3UtVVRuZVdPb3NHZkdWaVNvR05Ocmw5Tmx3aDhMWEl6QWJQRHhFUm56bEFqeUxlcXJzVllZTXF1VWNCRjRKX0RZY1N4QVgxU0hORzd5S3FEb1JxazEyQVlw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-8800-119": {
       "outlets7d": [
         {
@@ -2526,6 +2571,18 @@
       ],
       "mostViewed": null
     },
+    "s-3219-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "nmpoliticalreport.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSDBIalp6X0djd2lOdDc4SFlObjVQNWFJN0RfdHh6emRCOTc2SWdPRmFqWVlqdzFqZklFVXVIdFFhUUg0UWRsaEc0OV9fcWJ3RkV6QkhPWVRfYUhTYVYzQ2t5a0hrNXVxU0dXVHhoYWRJU3FJX1BLd0JDVkJ4akRZdVYxS25faHd1MDU4aFlNWWw4NUhOOW9TVExiVjEtZ21qWkhwQk1Ydkp5em1NRFhuNkpINEZjdFYxeXhaV2NRMnZzWWJ4WDBfZkp1aDJzdw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-3257-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -2664,6 +2721,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "ellsworthamerican.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOGQyODg4SmlxbEFxSEZXdWJmeGNfZ1B5d2NIbHp1TUkxY0l4el9GS1lyRDBjc29Nb1ItbENZN1lYUWNSTlJqNGhHWncyQktUNzhDN1ZfN3FFTEVSNVA5RU5BZzlHUENkbE80OGlCWlpaSmp5YlRtQ1l0Q2laa25YQjFNTExtYWdiZmdEaUlsX18tRlB3NnVDNExWOC0xWXpJb0w3bnR0OUt5WDhtOUFXV3ZlQVRiSWJUX09iUkN4Mkt5c2VCd2FqRnNIeWJDVWxDWU03VHB5RnVodS03bTBaWE9R?oc=5"
+        },
+        {
           "domain": "gjsentinel.com",
           "firstSeen": "2026-12-14",
           "lastSeen": "2026-12-14",
@@ -2764,6 +2827,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "applevalleynewsnow.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSkd0NHJDbnZnd25kRWpaX3ZLaTB4Ukk3Z3NfUlZoUXh3SXFSWXk2MzhqMEdZaVRZcGFnZzJVWGNyOFNGTmtERGxZYklhMkdqMkhaLUIwZHFnMlRtaFh6VkZIYXlQcXNvVE9PZzZraDVLSjN6WDN6a3RjUS1FWGZYTVNGTnBsdlhEdVRGWl9iaXROS2dMTDNIWm44ZlFXWVRrMU5OYWNBSlIzMm5YX2IwSG5ISzh0ZHhQX0ZscmN0S1J5T1pQTjFVTlM3WHVOcVFoNEp4TDJ1cnpLM0hhTzNsb3QtZXMxc0lfb2RHSEtpTGcwWW5kYjFTRDhmaGk?oc=5"
+        },
         {
           "domain": "espn.com",
           "firstSeen": "2026-12-10",
