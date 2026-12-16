@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-16T10:06:36.140Z",
+    "fetched_at": "2026-12-16T17:55:41.794Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-16T10:06:36.140Z"
+        "checked_at": "2026-12-16T17:55:41.794Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-16T10:06:36.140Z"
+        "checked_at": "2026-12-16T17:55:41.794Z"
       },
       "leans": {
         "center": {
@@ -321,6 +321,18 @@
       ],
       "mostViewed": null
     },
+    "hr-1118-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://rollcall.com/2026/12/16/best-of-capitol-ink-2026"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-11235-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -427,6 +439,13 @@
     "hr-11244-119": {
       "outlets7d": [
         {
+          "domain": "reason.com",
+          "lean": "right",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1INFFraTdHNGl3QkJ6THJfN05Kb0twNGVTWXFWVEVZMExrMjA1U2F5Y3JtaElLMkhqRklvZjF2R2VELVM4cVZkLW9QdGRHNVhrTXNEYm5XVFBPQW5mNHhwYVFiM1QyZXJaTUFtRWVQaHpqdGFyVWxKeUd4TnB1Q2s?oc=5"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-14",
@@ -447,6 +466,12 @@
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV3hvc25HZEZKODBVZ0hmSlZPUGlDV0NTUEw1UXZoekNURmdwVndTSHYzbF9zNUdNN0ptamgxQmRGN0ZtMmo4WHdEM1RiWGZjbDhTdUdEVng2M3lzWWVPRWt4RnQ5WlJOMDVrVzYxZzNJYlkyMktVd1ZjQVVFQkFTWmpXSTUtWGIwdmtDeGFoZm96ak1Cbktmb0s0M1NZd9IBowFBVV95cUxPNGhybUt2YVUwZExaQzF3cGptNFptT0xLQV83VXl3NUNkT3p5aWo5YXVOLTB1QVZCeHI3Q1NvR2t6eW1jWTFUOVNoMVNXQ2tNLUZwNEFuYkhzU055Q01WZm5tdy1jeUItemtkMEViZjBBcWxLeHNCWmFhT3RGOVh3UFM2TjJMZzVFcGlqWlhSdFUtYU9iT2s3cktjdDY5RUs3LUZz?oc=5"
+        },
+        {
+          "domain": "aldailynews.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWEFCdTV0SjFUakRldXZMR2h1dDNPVXdwM1pFd0FYN2RfZHNYa3NzODRobFR2QmF3cEMyVXhKRkJvRDRzeV9RRGR5QnFtRWlQRUVSYk9HbnZRZFNERlVQVzhIOHpCN1RabXFjRi0weXNfODlWenY1a09uYW5Icm5lNjllZ3JoeVQzc29WUWFKbw?oc=5"
         },
         {
           "domain": "rollcall.com",
@@ -649,8 +674,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-15",
-          "lastSeen": "2026-12-15",
-          "url": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/"
+          "lastSeen": "2026-12-16",
+          "url": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/"
         },
         {
           "domain": "forbes.com",
@@ -756,6 +781,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "thenevadaindependent.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGg2cFNTd2RodGxNRmFmNTdEaDZyblFZUFNSQmZFSEpIcnF2VFM2bHduTHgycUFvZjNGUDMxZ2JQcTF0MzVRU2FYYUM3eHAwekM3NW5TOThaa0pGaUVzc1pDc0ZSS0tHLWo1dHFrMjcyYnJGWmNPWThock5FR05pWXF6SUUteEE2eVZTRXFabENHaVMzWW5GZldwdXZrTmROSEZlTFNqMUx4bzNxazhoUzhvRkc1ZmwxSm5r?oc=5"
+        },
         {
           "domain": "nevadacurrent.com",
           "firstSeen": "2026-12-10",
@@ -1535,6 +1566,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "nbcwashington.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOG5zci1FQ1owSTY5Tk5va1QzUWtZYmd5Mm5QOWJyYkVxNHlid1ExZ1lHS0paN1hYUElhUk9SMFEtTEVNak9FaThPX3R1MG1Jb3pfVE9tNlFrRU55bXFMUXAxMHVtRXZfUnQ4MnFvSU56YkFxYk9hUzZ3aW1KSWtMeE9OZWdWampJcHJqbEJ0RHBnVDhvMFBkTmlDQUVCZ25wcEcwS2RjU3JoZVN1cmVTSkpuVDJJRU5UMERZS3plUG04d1V5aVhF0gHPAUFVX3lxTE5reVBWMk1wNkdBLUhpaTFrRkVaeUNFUlplOWFnOTFkSFpmS2o3bXdRWUprUkQ1dXVzOUlobURiQzhvZ2kxY1Z5R2xibUxwT0hfVzFKdUFDUVBfV2VjeWdYV3BNaHpkVlN1MW9QMWRXb09WWThQWVlWN0RUMWluVHFNZ0o5UmREYldxVV82M05kUHh6SmZRZWNhYmc2RGZobE1sVm1TWENkQXAwQ0VpekI4YnJON3ZHQ185ZVFyc3RZcXczZzNLNHk0TzUyWWszWQ?oc=5"
+        },
+        {
           "domain": "nbcboston.com",
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
@@ -1695,6 +1732,19 @@
       ],
       "mostViewed": null
     },
+    "hr-8705-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://thehill.com/homenews/state-watch/6285132-ohio-ten-commandments-bill-signed/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-8730-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1754,6 +1804,19 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTZabU5FQ0xyM2hWYnRJZzRfNmVPTmNwNlZpanpFTDVsdWk5cmR3dF9jUWZXaGJVVlNFeDA4bElybzQ5Q25RcHBnWlJYTHZ0VWtub0hYVTRnQ0hsbGVZa1ZiYThENjNueUxJSU9wdUZMckJ6ejVBVHhEcnZOWFdtb2VTRmZLUkw1c0VQOG1R0gGTAUFVX3lxTE83ZV9LQXlDc0ZTYWZSRGhzblVpR256Y3dKZGFudkMyaVJuTGRPU3FXTFc3NUs4aENmcXlhQnMxVGhXZnR6T3l2TWhsMktMalYxZkt2akNPOHpBWHNja2J4ZU4yM216WGczQlVTeFBUbzR0Zm1zalZLaHVZZWJnUkpybUxkZnZXUWlUUXM2V1gza2l0WQ?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-8902-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://thehill.com/homenews/house/6284110-watch-live-house-select-committee-us-china-competition-ai-nvidia-scandal-mccartthy-sullivan-trump/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-9010-119": {
@@ -2087,6 +2150,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "ainonline.com",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk5IeGUwak9iNElwSXhQX2NwSEpyNWkyQ051X1pjLU9fQzN1RlJhaFhaQ2dacS1McGljSms4Q2ZtMlBYNUdVY0xseFRqSjZYNmRGYURpNVFydjBNUkp5aGRMMnk5RXY0X0VrVVpMVVdiSEo3eERMQ1hUT2FzbFRmYXRaVGx4OFo4NDV5ZldfVUNHRkpmMG9nZjNhVGVIS0dXQ3dYLVVZcFAyNlNmM1ZsTg?oc=5"
+        },
+        {
           "domain": "airwaysmag.com",
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
@@ -2103,6 +2172,12 @@
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbENBcmxjYS1hWmk0QWt2clVfSUd0dDB1WDc5OWJoQmM2elVOcXhXM0JCYnpRWjlDWXJta1ZTemhkN29ldVdfU21wSEgxbEVUNGhGT3huX0NVQmZDSmhZWmNmNW1ZME5UNnhrU0gzbjBLZnhjTlRvNGFtTnNlUndQZkdzaDVhYWpuNUJ6cDdoVk5ObjZUT19vSGZyTUhIOUxfOGpoekpIVGI4VVF1enE3VjFn?oc=5"
+        },
+        {
+          "domain": "therundown.ai",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmJwcUR3eFlKMy1jQVpCbGh3Z2FlMHpZaHo3NnNkMExmbmRXR3FkR2otU0NwdVRvX1M4UUcyX3hBaDFVSDlvX1B3V2lpU1hMd2pZTWRMNlRHRDRKbEI4ZnlIam9kbk4wWk8ybWtHQUR4WWpIM1VxaHZHd1hJZXB2ZFFB?oc=5"
         },
         {
           "domain": "wknofm.org",
@@ -2769,8 +2844,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-15",
-          "url": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/"
+          "lastSeen": "2026-12-16",
+          "url": "https://thehill.com/homenews/administration/6283770-live-updates-trump-house-ndaa-fisa/"
         },
         {
           "domain": "politico.com",
@@ -2788,6 +2863,19 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vd3NmT2licDBfYTA2WmJ1WkNoZFZFRGFMTEgzTFhhbkkxS3kxTkxzNmd0T0JrYXZQd0EwNGl1VzFxZGUwWDB3ZWd4LXpyRzFPWGtNMlZqaEx5MTFpbnYxS2s3NkNWREZiZXdhc2hkd0lEYnFyaTJ5eERsSQ?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "s-5239-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://thehill.com/homenews/senate/6284984-booker-padilla-ice-electric-glove-bill/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "s-5526-119": {
@@ -2859,6 +2947,13 @@
     },
     "sconres-40-119": {
       "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "url": "https://thehill.com/homenews/senate/6283501-senate-faces-tight-legislative-deadline/"
+        },
         {
           "domain": "foxnews.com",
           "lean": "right",
