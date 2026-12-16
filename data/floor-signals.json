@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schema": "floor-signals/v1",
-    "fetched_at": "2026-12-15T16:25:48.548Z",
+    "fetched_at": "2026-12-16T06:30:50.355Z",
     "sources": {
       "daily-digest": {
         "status": "error",
-        "detail": "no Formatted Text URL in the Daily Digest section of 2026-12-14; fallback: no \"Next Meeting of the SENATE\" granule in CREC-2026-12-10",
-        "checked_at": "2026-12-15T16:25:48.548Z",
+        "detail": "no Formatted Text URL in the Daily Digest section of 2026-12-14; fallback: no \"Next Meeting of the SENATE\" granule in CREC-2026-12-11",
+        "checked_at": "2026-12-16T06:30:50.355Z",
         "url": null,
         "published": null,
         "covers": null,
@@ -15,8 +15,8 @@
       },
       "billsthisweek": {
         "status": "ok",
-        "detail": "38 scheduled measure(s)",
-        "checked_at": "2026-12-15T16:25:48.548Z",
+        "detail": "44 scheduled measure(s)",
+        "checked_at": "2026-12-16T06:30:50.355Z",
         "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
         "published": "2026-12-14",
         "covers": "2026-12-14",
@@ -51,7 +51,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -70,7 +70,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -89,7 +89,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -100,15 +100,15 @@
         "quote": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
         "quote_lang": "en",
         "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
+        "announcement": "Items that may be considered under suspension of the rules",
         "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
+        "published": "2026-12-16",
         "covers": "2026-12-14",
         "covers_label": null,
-        "track": "rule",
+        "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-09T00:33:11.478Z",
       "stale": false
     },
@@ -116,18 +116,18 @@
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Foreign Intelligence Accountability Act",
+        "quote": "Foreign Intelligence Accountability Act, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
+        "announcement": "Items that may be considered under suspension of the rules",
         "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
+        "published": "2026-12-16",
         "covers": "2026-12-14",
         "covers_label": null,
-        "track": "rule",
+        "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-10T02:55:57.439Z",
       "stale": false
     },
@@ -146,7 +146,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -165,8 +165,27 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
+      "stale": false
+    },
+    "hr-11346-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "D.C. Violent Crime Accountability Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+        "published": "2026-12-15",
+        "covers": "2026-12-14",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-16T06:30:50.355Z",
+      "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
     "hr-11373-119": {
@@ -184,8 +203,27 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
+      "stale": false
+    },
+    "hr-11424-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Water Resources Development Act of 2026",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+        "published": "2026-12-16",
+        "covers": "2026-12-14",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-16T06:30:50.355Z",
+      "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
     "hr-1144-119": {
@@ -203,7 +241,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -222,7 +260,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -241,7 +279,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -260,7 +298,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -279,7 +317,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -298,7 +336,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -317,7 +355,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -336,7 +374,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -355,7 +393,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -374,7 +412,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -393,7 +431,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -412,8 +450,84 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
+      "stale": false
+    },
+    "hr-6703-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "America the Beautiful Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+        "published": "2026-12-16",
+        "covers": "2026-12-14",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-16T06:30:50.355Z",
+      "first_seen": "2026-12-16T06:30:50.355Z",
+      "stale": false
+    },
+    "hr-7273-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "NASA Reauthorization Act of 2026, as amended",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+        "published": "2026-12-16",
+        "covers": "2026-12-14",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-16T06:30:50.355Z",
+      "first_seen": "2026-12-16T06:30:50.355Z",
+      "stale": false
+    },
+    "hr-7613-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "ROTOR Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+        "published": "2026-12-16",
+        "covers": "2026-12-14",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-16T06:30:50.355Z",
+      "first_seen": "2026-12-16T06:30:50.355Z",
+      "stale": false
+    },
+    "hr-9237-119": {
+      "tier0": {
+        "source": "billsthisweek",
+        "chamber": "house",
+        "quote": "Major Richard Star Take Care of America’s Veterans Act",
+        "quote_lang": "en",
+        "quote_kind": "floor_text",
+        "announcement": "Items that may be considered under suspension of the rules",
+        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+        "published": "2026-12-16",
+        "covers": "2026-12-14",
+        "covers_label": null,
+        "track": "suspension",
+        "certainty": "consideration"
+      },
+      "fetched_at": "2026-12-16T06:30:50.355Z",
+      "first_seen": "2026-12-16T06:30:50.355Z",
       "stale": false
     },
     "s-1092-119": {
@@ -431,7 +545,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -450,7 +564,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -469,7 +583,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -488,7 +602,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -507,7 +621,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -526,7 +640,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -545,7 +659,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -564,7 +678,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -583,7 +697,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -602,7 +716,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -621,7 +735,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -640,7 +754,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -659,7 +773,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -678,7 +792,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -697,7 +811,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -716,7 +830,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -735,7 +849,7 @@
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-14T05:16:49.568Z",
       "stale": false
     },
@@ -754,7 +868,7 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-15T16:25:48.548Z",
+      "fetched_at": "2026-12-16T06:30:50.355Z",
       "first_seen": "2026-12-08T01:53:20.158Z",
       "stale": false
     }
