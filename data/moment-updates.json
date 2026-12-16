@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-15T11:35:42.761Z"
+    "generated_at": "2026-12-16T07:22:51.497Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2055,13 +2055,13 @@
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-15",
+      "day": "2026-12-16",
       "count": 1
     },
     "summary_refusals": {
-      "count": 1,
-      "day": "2026-12-15",
-      "reason": "en: absence claim \"No roll call\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; es: absence claim \"No se registró\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is …"
+      "count": 2,
+      "day": "2026-12-16",
+      "reason": "en: absence claim \"No roll call\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; en: absence claim \"No roll call on the measure is recorded\" over a record that is not empty — the grounding holds a vote or action in this window, …"
     }
   },
   "annual-defense-policy": {
