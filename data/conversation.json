@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-17T12:53:51.590Z",
+    "fetched_at": "2026-12-17T18:22:38.892Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-17T12:53:51.590Z"
+        "checked_at": "2026-12-17T18:22:38.892Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-17T12:53:51.590Z"
+        "checked_at": "2026-12-17T18:22:38.892Z"
       },
       "leans": {
         "center": {
@@ -695,6 +695,13 @@
     "hr-185-119": {
       "outlets7d": [
         {
+          "domain": "apnews.com",
+          "lean": "center",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5"
+        },
+        {
           "domain": "axios.com",
           "lean": "center",
           "firstSeen": "2026-12-17",
@@ -749,6 +756,13 @@
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5"
+        },
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://www.politico.com/news/2026/12/16/trump-veto-epstein-files-bill-01217452"
         },
         {
           "domain": "reuters.com",
@@ -856,6 +870,12 @@
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQzhYMnlRakZvQTNwZzNrUkpWdXIxSDJWX3JMTWQ1TmFZUG5DdmJ3S29Nckh5RDdCdnRFdHVrVVEwcDJ0QjFVLU9teHNNelA1cm5iai1qWmxiSF9EOEItcUhMRUw4cFpVZVhzWlhqa2lLYm4xQmIwSXEzdGNzRlhJNEZucGpPWTJiNUVRUGNiNVpsT0tXai1qZFZCZk1mX2VJdnpV?oc=5"
+        },
+        {
+          "domain": "scrippsnews.com",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZG03YlNVd3piRlRRQ2ctWXg0aTVLeWdyMFV0MHNwYmI3aEc2RjNXY1MxajNZbTM5UXNvWTBoVDZyVi1jYlZuQzBJdHZwMUNPZWRqUkJ6VXNYZVpUUGJYZzh3T2Zla3d0SF9IYUJLOGx4dUkzUjBLWkd0alN3VkNMSENEd0MtQmNwNGhGV2pvaWltdndZekt2MFhPRVBYOTBRNEdxRkd5b3RvVHJId1FKbjBuQTBzZw?oc=5"
         },
         {
           "domain": "tvpworld.com",
@@ -1814,6 +1834,19 @@
           "firstSeen": "2026-12-15",
           "lastSeen": "2026-12-15",
           "url": "https://reason.com/2026/12/14/48-of-50-teen-mental-health-indicators-are-improving/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hr-7758-119": {
+      "outlets7d": [
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://www.foxnews.com/politics/senate-democrats-block-dalilah-law-aimed-revoking-illegal-immigrant-cdls"
         }
       ],
       "unratedOutlets7d": [],
