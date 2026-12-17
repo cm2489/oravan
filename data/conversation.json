@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-17T19:25:07.045Z",
+    "fetched_at": "2026-12-17T22:46:22.014Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-17T19:25:07.045Z"
+        "checked_at": "2026-12-17T22:46:22.014Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-17T19:25:07.045Z"
+        "checked_at": "2026-12-17T22:46:22.014Z"
       },
       "leans": {
         "center": {
@@ -755,11 +755,25 @@
           "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
         },
         {
+          "domain": "cnn.com",
+          "lean": "left",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZGQxX255M20wU2dRa1gxdlpCZ3ptNmdrcHZmd2dwTEFubm55QXdpanV6bHNzeVZtSjNTZTgxdzRZRGQ1clc1QnowcDU0R3dSdHk1VXVKeUhVYk1YWXpOTEFxcVdlU2FVeGZsSDJTajZicnZNTTE0RU10TEZKU0pSWkxTY3RMcHFZU3JCSzlyTUZJdHZENGN3ZFlDd1BBQVN4a0JmQVdOUUJYMk9OSzh1U1RRQlp3Y2p3Vm93VjlPaV9EUQ?oc=5"
+        },
+        {
           "domain": "foxnews.com",
           "lean": "right",
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
           "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+        },
+        {
+          "domain": "latimes.com",
+          "lean": "left",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkpjUmVnak1YWUhMZ1dKNmQyUXM2UFFSdWZtMWdKNHRUTnFzVnlXY3JMMkZoamh1OUZ3V3FaYVpMMlV4dzJMQ05Wc0V3M0VNV1BMUjlWeEJpcFhUTGd3cDZ1SnI2bi13OWR0b0NzU1lrWmpXT0l0Ul96c21rNC10cnJ5cTl4SHZaYUJ0eDlPbXVRbmZHeGFDRUxrbXJvaDREZUVFaU5lWlJKbFNEVWtRMmZqT2dodw?oc=5"
         },
         {
           "domain": "motherjones.com",
@@ -804,11 +818,25 @@
           "url": "https://www.politico.com/news/2026/12/16/trump-veto-epstein-files-bill-01217452"
         },
         {
+          "domain": "reason.com",
+          "lean": "right",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://reason.com/podcast/2026/12/17/trump-threatens-congress-over-epstein-files-i-will-veto-again/"
+        },
+        {
           "domain": "reuters.com",
           "lean": "center",
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5"
+        },
+        {
+          "domain": "semafor.com",
+          "lean": "left",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORXpoOWdpeFRGWENSS2RIR0NVYkJiNkUzcHUwUU1QSHg1eTlnc0pCLTNBV29lNjhuclFPeVpNaEQ3UDllcUh3M2VyVFVsTUZPR3h1UURaTTVmdWdpVGl3UVVpLWwtYVpKQ3ZkVGZ6cnV4VkJYZFZJQ0FWSFBCQnVSS3h5Y2VRTTIxT1dyOHd4RHdIRFV2Q2xMTmlB?oc=5"
         },
         {
           "domain": "thehill.com",
@@ -844,13 +872,6 @@
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QYlRYNlFjcXlVNTBJaV9EN3J3WjBnOWUycC1fMEt5OEV0TTNsV2F6VHNlbFhuSnZQMDlDTUQ3c0FJT0l6VVMwY2l3TnBlXzdRTTE1Wjh1NF9hTDJ0SHo5UWt0ejhtb190eDIyYktyTEdXeUVkVkNqa2plRUhTQTg?oc=5"
-        },
-        {
-          "domain": "cnn.com",
-          "lean": "left",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nekZkNDA1WTBXNjNrZHhBUlowSERyM3ZDUGNHQXBXZnN6Mm54Zm81eXFoUmVTRzUzcWc4aXNOcFZaQ0JzTHlMX0hZRmR3VHNYam1JdHlDY2M0VG5SU2pVSUU5ZGRJZHZMVXlTNVNac0c3TVd1UXdjcWdXMlI?oc=5"
         },
         {
           "domain": "people.com",
@@ -930,6 +951,24 @@
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGRnczVnVDRkVW92cEJiYl9wMVVYVE5ZRnAwdGg3Z0xQdmlkejdyRmhCM1F2dVctVm5HeXh0SlJCajVCSFExYU53MG1uTndNUVZTREJTdm5Pbmc0bGtJa0lZbFlLWmxDc1VnWURIOUxyMUlNT0xYTGMwT01ZYWRfOGlzYlVjTTZyZGR3WURDaHFPd0w5bEZiMnFFc3g3UjBIRjdKSlhxazVMSDdIUFhTLWFBVlhnalF2Q0JPbzNnS3FGZS1XREh4cGlZRURtb04zd2JfYWRvenVPMENiQ3c?oc=5"
         },
         {
+          "domain": "hankjohnson.house.gov",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFdUZnVib3RtWnJZQnpLUENyaGRwc1l0MGdESEMxdFdtNTdJZzc3UlVZVk95SVJ1RVBnUVBwRGQ1T3hMLXpKVGRzZy1ya0s3am5OU3EzQWtTYkNUTFN4WFIzSVFqZVNIcDNKdGs1OS1hbVBLeFoxZm95VnF4OG1CTWkyUy1hY3JsMV93cXhHVGpFbU4yR3FhNlpPMG5yTzdqTUFhYWp2MTVqTWhkYVhGWTdpclplNlJBTzZjLUYtTQ?oc=5"
+        },
+        {
+          "domain": "kare11.com",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQmppY05aUVZ4NWlrX29PVng5N21iZ2d5S3NJTmdlMGczSTBmSGhPaFBxdEJmYXUzaGFmTDBTdllSUkoxT2xja3FiR0Q2REIyYlZsUUVQN2VFbFJPR2RnV0hCX3o5dklsN2tqRVJlSXVCTzFicGo1ZmxHSlNKQ3NjQmgwdURoQW9nSFdEaHRtTFpMRlI4N044LW9USWtWbkdxWk9ZcUJzVHQ3dVo4OGgzX3ZhbkVXMk9fVVBoaF9UUDlNekZ0TVFhYmJfeHZEUDBkVlVnODRVem5aVEQxQ05YRS1uY1RyMXhHdmdTZXl0Rzh0b1IzV0lsZDhtRFVmalpsaWRNMFhNNEEta2hkRlJBcmNMNTE0Y1NxcmpQQnhkc1dDRTBM?oc=5"
+        },
+        {
+          "domain": "ktvz.com",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNW9IRVRXNGhEY2N3cXphSEswZXliQXp0elRKSjhLVzhOazN4RTFwZFdRWl9xcmlubUFWS2NhODBkR21QMm44d1VoUldSNVVSTzI2ZXQ2eWViZ2ZjMzZwR3Q2dzYtbmxwVjhOcVBsWWdxYnhUSHlMYm1yTjNxa0FGMWJNT1JvUDk2WXJVMWxLZVJZbENaZ3l3QU93c1ozakhTdnRQbW9ZVEMxam5KendQaGRlV2tuV2l6dXBlV1JCX3NldW1Cb2VoUU1MUzdweVg4SXJyTXRqQzd5dlh1cFI1X0huczl2QQ?oc=5"
+        },
+        {
           "domain": "lailluminator.com",
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
@@ -1006,24 +1045,6 @@
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6UFNCTTRvaTgxdU94RkxDNF9fSWdtOGdIaXpKVjBWYzdmSmUwc0pXREtYa3VxSU1yWE1ZXzJ2YTRzMkdoc2pfT3dsT25BLThicnM0bUpzNUxidHViN2tvdGdXdHkyaUdBaUowQmMzS3VnaHRFdmxyZ3l4aF8?oc=5"
-        },
-        {
-          "domain": "wpde.com",
-          "firstSeen": "2026-12-17",
-          "lastSeen": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQMk1NOGhSUEl0N2Z4dkdVUzQ4SjlMblhHcXBYZlpUUVVMUENsNXJwcW1xa2NCb1FKT2xQVlN2NzVjbjRZdldEd1JMSWVkWG1VM0NzZWhXdWk0dVYxUGlZY1NldmM5djlKQmk4emd6WXlKYU1id0JSTUtGSmRvaHFaeDdFMzVuT1J1eXRxQXhXempMZGt1dFRDTE9RVlpwTWZ2MmNmT2VXSGNKa2ZjM2ZhTXFxUWF1ZWhmYkN5MWVRYWNkQVh1X3YwSjVmelZRNlZwRkNVbVNqckkzUnJtc21nRkR2S0hva2dWRVh2c2VmTHJuNVVPa0JrejlBSlJya0d2MHlwNE1uOW5GMEVRSHk3bUpaMzdLNEtSTXl1RHRaUVV3WkJwbmxFelJqelE0WVRjYXQzMG9TdFRUc1lXdE56aS1oR2wtNUZibXRuakRubW5RaThqYzhnMEZRLXJTVmdGellQX045ek5BV2VGdEx5VUg3RFdHZWxlMXIwcVNJS08?oc=5"
-        },
-        {
-          "domain": "wtnh.com",
-          "firstSeen": "2026-12-17",
-          "lastSeen": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWlnSVNVMTg0dnV4V0xwNVBkR1dDTUlTQjFNVWw4MmlFV29iVXFDWTluQmtIdks2MnIwaXFTSDJFajVsdGE0N1U3VmdsWC1YdUtLMXdmWmpLMnZfWXlOdmczb0Z6S29CYVlnVHNLbU4zQ0xsaTZwU2FlWFRvZE5iMXJnc1pjMC11OUhLWGRIZWlRT2NaZ00w0gGcAUFVX3lxTFBmcGNYWjNUYnMxNGZoZVA0TmhRRHVqQlIycl9lWTBFM0VkYjIyRGlJaTNUcE1YcEM5bGZPc3B2cXlvcUgzZ2Q2R1JGcVRGbUpMRUtUYjdSSG5xN3NsWWFRZzZoSldkZnVRaHlTeC1TUnF2ODVnOE9mQ05fU0x6SzU2dXZxMzAwelpvSGs5M3VMdUhJVTFFazdyakZmdQ?oc=5"
-        },
-        {
-          "domain": "nbcconnecticut.com",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWYxWnRvLXNoYWlSdG94ZFh3cnN0VjFGMjM4VzJHSjVkWXBJY1RJOG5ZOUdFNDM2VDBKRUR2OTNWYmlzNWlIbHFoeTZhVWpIQllLTGFRek1KMEhHaEhJTzVqT1lCU0RrZ2JwVEtyaG1zZHZhTG9nd3dXYlAwQVlCaXdaOHEtY3JDUTZYckN5YkNpZ0VNUnJqaHdzS1JnTHc1dEQwQW1hd9IBrwFBVV95cUxQZzExQTN4N2tmSEdUQzdna0hhTU1ZU29IdDBKRHpUTW9zVjYzN2VDYzFSRkw1eE02ZmVZZHh2UmVzcGVFanozbmxCSkFFMGQwak9uRkNpeTh3RDBiSEszSGRjbURYQmdnQjRFQXJFRDlCbGhPWHpzUWYtYzhVTVFsZjVIRWZNOF9OdVFQUG1oLW5NYjhtVHAwOWNjZFlmS2ZMOHJKSnNBZXBpMi01NWFB?oc=5"
         }
       ],
       "mostViewed": {
@@ -2912,8 +2933,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://thehill.com/newsletters/healthcare/6286366-whats-next-for-insulin-legislation/"
+          "lastSeen": "2026-12-17",
+          "url": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/"
         }
       ],
       "unratedOutlets7d": [],
@@ -3224,8 +3245,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-16",
-          "url": "https://thehill.com/homenews/administration/6283770-live-updates-trump-house-ndaa-fisa/"
+          "lastSeen": "2026-12-17",
+          "url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/"
         }
       ],
       "unratedOutlets7d": [
