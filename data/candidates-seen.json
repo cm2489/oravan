@@ -1,11 +1,10 @@
 {
   "_meta": {
     "schema": 1,
-    "updated": "2026-12-11T08:10:43.024Z",
+    "updated": "2026-12-17T20:43:39.212Z",
     "note": "Slugs already surfaced by scripts/moment-watch.mjs. Removing a slug re-notifies it."
   },
   "slugs": [
-    "hr-9237-119",
     "s-3597-119"
   ]
 }
