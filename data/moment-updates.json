@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-16T22:18:44.881Z"
+    "generated_at": "2026-12-17T12:53:55.705Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1363,6 +1363,61 @@
   },
   "paying-college-athletes": {
     "updates": [
+      {
+        "id": "u_146fee47",
+        "class": "status_change",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-17",
+        "occurred_at": "2026-12-17",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-17T12:53:55.705Z",
+        "text": {
+          "en": "Senator Thune moved to refer the House message on S. 4668 to the Senate Committee on Commerce, Science, and Transportation with instructions to report back immediately with amendment SA 7117.",
+          "es": "El senador Thune propuso enviar el mensaje de la Cámara sobre S. 4668 al Comité de Comercio, Ciencia y Transporte del Senado con instrucciones de reportar de inmediato con la enmienda SA 7117."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "record": {
+          "action_text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+          "action_code": null,
+          "action_type": "latestAction",
+          "source_system": "Congress.gov bill detail",
+          "status_from": "passed_chamber",
+          "status_to": "committee"
+        },
+        "ai": true
+      },
+      {
+        "id": "u_46513457",
+        "class": "floor_action",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-17",
+        "occurred_at": "2026-12-17",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-17T12:53:55.705Z",
+        "text": {
+          "en": "A cloture motion on the motion to concur in the House amendment to S. 4668 was presented in the Senate on 2026-12-17.",
+          "es": "Una moción de clausura sobre la moción de concordar con la enmienda de la Cámara a S. 4668 fue presentada en el Senado el 2026-12-17."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "record": {
+          "action_text": "Cloture motion on the motion to concur in the House amendment to S. 4668 presented in Senate.",
+          "action_code": null,
+          "action_type": "Floor",
+          "source_system": "Senate",
+          "day_position": 2
+        },
+        "ai": true
+      },
       {
         "id": "u_0348357b",
         "class": "vote",
