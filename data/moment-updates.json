@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-17T12:53:55.705Z"
+    "generated_at": "2026-12-18T19:04:21.310Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2249,11 +2249,64 @@
           "updates:+3"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_3efc90aa",
+        "generated_at": "2026-12-18T19:04:36.177Z",
+        "as_of_day": "2026-12-18",
+        "text": {
+          "en": "On December 15, 2026, the House passed S. 4668, the Protect College Sports Act of 2026, by a recorded vote of 218 to 205 (Roll no. 364). Republicans: 191 yea, 21 nay. Democrats: 26 yea, 184 nay. Earlier that day, a motion to commit failed by a recorded vote of 208 to 209 (Roll no. 363). Rule H. Res. 1698 also passed the House on December 15, 2026; on December 10, 2026, Rule H. Res. 1692 failed passage of the House. In the Senate on December 17, 2026, a cloture motion on the motion to concur in the House amendment was presented, and Senator Thune moved to refer the House message to the Senate Committee on Commerce, Science, and Transportation with instructions to report back forthwith with amendment SA 7117. The bill stands \"In committee.\"",
+          "es": "El 15 de diciembre de 2026, la Cámara de Representantes aprobó el proyecto S. 4668, la Ley de Protección del Deporte Universitario de 2026 (Protect College Sports Act of 2026), por votación nominal de 218 a 205 (votación núm. 364). Republicanos: 191 a favor, 21 en contra. Demócratas: 26 a favor, 184 en contra. Ese mismo día, una moción para devolver el proyecto a comité fracasó por votación nominal de 208 a 209 (votación núm. 363). La regla H. Res. 1698 también fue aprobada por la Cámara el 15 de diciembre de 2026; el 10 de diciembre de 2026, la regla H. Res. 1692 no fue aprobada por la Cámara. En el Senado, el 17 de diciembre de 2026, se presentó una moción de cierre del debate sobre la moción de aceptar la enmienda de la Cámara, y el senador Thune presentó una moción para remitir el mensaje de la Cámara al Comité de Comercio, Ciencia y Transporte del Senado, con instrucciones de informar de inmediato con la enmienda SA 7117. El proyecto está \"En comité\"."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4668-119": "committee"
+          },
+          "vehicle_status_keys": {
+            "s-4668-119": "committee"
+          },
+          "update_ids": [
+            "u_146fee47",
+            "u_46513457",
+            "u_0348357b",
+            "u_08483d5a",
+            "u_513a011e",
+            "u_4751871f",
+            "u_8b3f567e"
+          ],
+          "roll_calls": [
+            "h-119-2-364",
+            "h-119-2-363"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-363",
+            "h-119-2-364",
+            "s-119-2-235",
+            "s-119-2-236",
+            "s-119-2-240",
+            "s-119-2-242",
+            "s-119-2-243",
+            "s-119-2-245",
+            "s-119-2-246",
+            "s-119-2-247",
+            "s-119-2-248",
+            "s-119-2-249",
+            "s-119-2-250"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "changed_because": [
+          "status:s-4668-119 passed_chamber→committee",
+          "updates:+2"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-16",
-      "count": 3
+      "day": "2026-12-18",
+      "count": 1
     }
   },
   "annual-defense-policy": {
