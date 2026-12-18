@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-18T19:15:35.864Z",
+    "fetched_at": "2026-12-18T21:06:58.213Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-18T19:15:35.864Z"
+        "checked_at": "2026-12-18T21:06:58.213Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-18T19:15:35.864Z"
+        "checked_at": "2026-12-18T21:06:58.213Z"
       },
       "leans": {
         "center": {
@@ -282,6 +282,13 @@
     "hjres-88-119": {
       "outlets7d": [
         {
+          "domain": "reason.com",
+          "lean": "right",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "url": "https://reason.com/2026/12/18/congress-votes-to-ban-chinese-cars-for-15-years-or-longer/"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-17",
@@ -356,6 +363,12 @@
     "hr-11115-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "icis.com",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXVHMUZNcDV4TUdFX0c3OC1Hc05lWXdEUWRUWms3b3g5WmNHU0JzRmtCeWM2RWFYb0trTkprRnlGTm1JaHF1cUNWbW1pTWJYUVJuTmVvZEUzVGxOaUtmWXY5S0w4ZksyUHgyLTktbDZXMkFSc0poUjUySXpkSzJRT3BvYXA4Vk51dDdueDVqc3JuWUJ5eTBNSkNiUUNXbjJobGRIUnpvYWRjZHA3SnVCa1ZIOGkyS1h5Y1BaOEtn?oc=5"
+        },
         {
           "domain": "dtnpf.com",
           "firstSeen": "2026-12-17",
@@ -526,6 +539,12 @@
           "firstSeen": "2026-12-18",
           "lastSeen": "2026-12-18",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0htQzF4bjBiRXR4TnZlb0pWNmR2N1VUSGZJM1VDNjZuN2tnekF0c0EtYnpBeXZZY1g4ZFV1MmRtOUF4amZhaHJ6NHZyQjNCbDFOQ1Rua2VWSG1QSGF5TmdJR0xFTWVNRk5LNTQtUWFRaGZXd1lJMkNFeFdtX2xRS1h3WDR6aUc1YjEtbDhab3RTMTg2TjlKRGZuRVdSMnRQaHYxUC1YTmVqS0VkU21OUVVCc0YwalF2TkJ6cENqVExITWpnT0E?oc=5"
+        },
+        {
+          "domain": "www2.ljworld.com",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcHB6X3poa1dXSjNzNG90ZWQ4RjZXUVA4dHNKdmh4c0dJZkRDeTJDSWxrak9PWmdSMkJjcW9IMkJQTk5fMGVwVjNfYVhJQ2J4Y1RCankzTGxldkJwSmFxX0oxdFZ3N1BGS1k4Mnp0TTZPTjd5Yi1UX0JNZmI5MTdQaXhlRGJNR3FVN0NXVVFtOUNtbHNoeHRSVEVERE1xbjdBRGFJamotTDV2YkZPNVVzcWJ6dkdVTWNPMGtvX1hYN1FVejFKckpUcERQNW9qMUpDaXRWUGFvOUh6amp6anE3S080ZktUSm5oSXpicF9yQnJCb096czdGNTJsOA?oc=5"
         },
         {
           "domain": "lmtonline.com",
@@ -1748,6 +1767,19 @@
           "firstSeen": "2026-12-12",
           "lastSeen": "2026-12-12",
           "url": "https://www.politico.com/live-updates/2026/12/11/congress/lutnick-testimony-executive-privilege-01207996"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "hr-7004-119": {
+      "outlets7d": [
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-democrats-rules-01221045"
         }
       ],
       "unratedOutlets7d": [],
@@ -2986,6 +3018,13 @@
     "s-4668-119": {
       "outlets7d": [
         {
+          "domain": "axios.com",
+          "lean": "center",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRGtsakxmcngxYzZGb0c0NWYyQzFUT2hRVU1wV2VvcVNkNWtJdlVNUmJnVUw2YUtQRHFxUkMwZnlpNjBydGs0U09XQ0Y2RzYwdndtVG9yXzhDeFpOQ0RzS1RoRU9BX2JDN3UwbEM2OXNld0hjUlF1Uk9iS2RsMXVyaXV6SEU?oc=5"
+        },
+        {
           "domain": "wsj.com",
           "lean": "center",
           "firstSeen": "2026-12-18",
@@ -3288,6 +3327,12 @@
           "firstSeen": "2026-12-18",
           "lastSeen": "2026-12-18",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVk93c1Rhc3JvWE9Jb1I2VHVlMTUzY2V6ZnUyUGc0T29QeDY5VElCcDk0NEI2TTM0d3h3QU8xVlR2RVNBX0psMVQycTJoLUtsMmVrbXhPeW45eGoyTERtLU9JTm5hanNWcFcxejNFSjh6bmJvTm4yMEJEYWFGNzhyTjA4YXROX2Vob05hbkdfQkNhMTRxNlBTNkxJbF9KNGhpQUVJNklzcGIyVU5TQUE?oc=5"
+        },
+        {
+          "domain": "ktvo.com",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQTRLMmVRVEZxTVZOQXJJU2h5TFpIVmhIRFc1LXNud1hJbzZJSjc1RjRpWElLT0xCNlNZNm5aWXRmZDRfWWRSbndfcjNsQmNaMnFYNllQbTdLR0NTVE5Td2dyTVBBRzE2ODJWQXlqWmR6QjZlVUluZ2FBc0phRkhSYjNTYzVWYzlYT240VFlBaGZ5Mld3bU9WZmJFSlJoaVpvOURvMFdmdjAwMzFHbFZ6LXlXcFJYRDk4SDRrSmNYbkhWRmRUUFFuUWhrWDYwZGhsVjZhcnktVWFSb0hlMjdUMWstVHRoanlxNFJLZ3pBaGx3c0NRSkxkYnB5dW54ZHM4WVhDZUE5b2NHNWUxY1A1SQ?oc=5"
         },
         {
           "domain": "everythinglubbock.com",
