@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-19T16:58:24.598Z",
+    "fetched_at": "2026-12-19T18:03:34.785Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-19T16:58:24.598Z"
+        "checked_at": "2026-12-19T18:03:34.785Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-19T16:58:24.598Z"
+        "checked_at": "2026-12-19T18:03:34.785Z"
       },
       "leans": {
         "center": {
@@ -816,6 +816,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "abc7.com",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHU0WFpreVgwRVpBd0JGT3NXTW5mbGxtT0wwbkhmZExOSkktUktKWTlodEdPTnVJUm8wMVFyakVfM1lZZ0dod3ItRVd2UVZiNXlGNEdNZ0hYNDNROU55Z3VqNjZKeGlHOG9RbFkyd2lBSXo0YXVjMTVWRkQxRWV0NW5jM3dIeUg5dkdsQTliWlMtend1VVFZZk4zeEdweEFwTU9aSXNlcERFVHlBV1pUc1F3aGtxbGhtelFmNFo4LVNfR0JfRDlQVmRuUQ?oc=5"
+        },
+        {
           "domain": "abc7ny.com",
           "firstSeen": "2026-12-19",
           "lastSeen": "2026-12-19",
@@ -826,6 +832,12 @@
           "firstSeen": "2026-12-19",
           "lastSeen": "2026-12-19",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3lhRFBIakVhOWR5VXJQc2ZCNlI1aUpGZllpajl1cjFXdjk3QWt6T29ENTJHaFJYZzhvbF9RbHZLUHBFT19tZU1jQ3FOWndTZnBfN0xGbGcwRjZvOWRSTEF0T0RZZzJnbFRTTl9mWTdkLTFVN00tMC1jdUNGeE5hdzZKUzB6cVNLSVFsaUo3SWFOWURPX1lBTVQ4S1JVdlMzUVJoNUVuaTZwNURyM1BaS0VyRXhUV3QzaUl3QXV1ZmttUQ?oc=5"
+        },
+        {
+          "domain": "dw.com",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY2xpQkh0bkU3TnFVTUdUQ2ozZkszZlNoYnUyUXc1R0JFMlZ5YmwtbUR5UnppRDVBVHNvZzZTZVh3aU5OVWRYVmJ4NGhYNnhTREVLNVh0emdNa0dmY1VCZ284cXYzUDcwT0x2cU1NV192MXA2dlBfWGNMUHkyaFZkS2JzZUpnTDB1TTY1aFNIdk1naVFoYkxJcDZGUllGVmRBTE16edIBpAFBVV95cUxPSWZGaTc5bEhyTk5sVFNQc2kzNXNpZV9ZTTRNRzFQeHNNYW1Tb1FTZkFhQndSeGEwNmVIZUtnNkpBaFJBdkp5b0FiQ0VGbVZlMEI5RTNHVXlXT0czODhkVzNLWGlDSklvMDZJWXJwNTRnUDlxNXl5WFZycUlrUTBiSVlSQ20weG5BQS1KaFlwRUJVTGxBdF9VQlpVMFcxbXRDa3Y5MQ?oc=5"
         },
         {
           "domain": "kcra.com",
@@ -952,18 +964,6 @@
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-18",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY3E2RG90MC1oNmNPTnZCUE03aktBTkNYbXE1SE9ndmo0Nks3T3I1ejZyY2dNcjVaTTc4Mm91cVU3dXgxUEVMMWwwVndXZUxSQ1h3OEd1cUlFcTBsVWQ1dzJQRWZsTzRXT3hEZnN0eGhwMWNyQ2V3cDhGQW42U3VlZE13cE52aTB1QXEtUDd3eE9XTk5vLUd5dVlFQ0RIeG5SUW80NklIaW5iMkk?oc=5"
-        },
-        {
-          "domain": "news4jax.com",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ0p3Ulhybmo1QVJCNGRYZWRkek84ME9IaHZNb01LSDYwaVBLcjEzMlJMVGRJRzk0M25IdE1SLVZDdWJzREpkcnZIa3NtSEdVdmd3bjM0UjI3VndRVTdENWZ5TXJBb3I5Tkg5WEM2T0RQRDhRdHIzWV9LcS1sZWhDZGc2ME5jQzFUUTJvN1VOLXhWRFVrR1Z3UTd2NWVhQVhhT09BX19vWkV2TFNObDlpVXhfQmNsenlCMWJmY2dXbVRrSzBmR2x1LUpGQS13LW9Ob1pB?oc=5"
-        },
-        {
-          "domain": "scrippsnews.com",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWTRabGZmc0xUaHNXRmExbDJYWk1hUVU0ZVA5WHhHQkh2bkw2dnItY3BaRk1jV2RaU1U0YjhaNGFKZFVmaU51em54QWJ2MFh4NF80Sjd1cENJNUhxcHlwNTgwRGNEVnVXYklla1U3d1hNQ1J5WXZPcGRlLVBtcVpkZVpFQ3pEZkQyT2kxdWVLX1ljSFVsamRMdFJGY19xMmp3YlZoWlFzdFhlS0FpQTlVenBHQ0ZkUXdxdUxVak9KTQ?oc=5"
         }
       ],
       "mostViewed": {
@@ -3222,6 +3222,12 @@
           "firstSeen": "2026-12-19",
           "lastSeen": "2026-12-19",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTERuZlNpTDlrcEg1RFVCb3pXcmx6NmFoS2RXV3VGYjJzQkc4UGF0Y3RTYWlzLWJ2ZXZRczB5NnB6aVh5U2JaZTQzR29Oai0wZkRwQ0twYWhIVGRLTVk2X3FaZGh6dXIyQ193dmJYRDktMUhvZVN2bC13SWhuZ0JyNDJQYVhNemhvb2RUaUZEY1FtNU5jeEE2Y19RRVVpMlRCNkh3b0tlUnVnQQ?oc=5"
+        },
+        {
+          "domain": "wcvb.com",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjl6STkzbVA5czVrYXU1T05FWXc0aU93bTRTZDVUX3pEZGpyU3FFYUp2TWt4b2pGbDZhTE1fdk5HeGdtdm1SbC1ZVWtFVFdGNzQzVlFZVGR6YUNFaTVQR2p2cHFwbGxzRXlfREVrN0FyR2t2NFN4dGZORVJ4TW10V01JQnRTTl91S05VUE01NjU3NG51c21TeHkxSGlPNV9WVEtpRXplUTZsdw?oc=5"
         },
         {
           "domain": "wisn.com",
