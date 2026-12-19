@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-19T18:43:02.295Z",
+    "fetched_at": "2026-12-19T20:14:13.196Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-19T18:43:02.295Z"
+        "checked_at": "2026-12-19T20:14:13.196Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-19T18:43:02.295Z"
+        "checked_at": "2026-12-19T20:14:13.196Z"
       },
       "leans": {
         "center": {
@@ -504,7 +504,15 @@
       "mostViewed": null
     },
     "hr-11321-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/"
+        }
+      ],
       "unratedOutlets7d": [
         {
           "domain": "ancor.org",
@@ -660,6 +668,13 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3p4UktXdWZ1bFJJNll6VDNycVl4M0lRZlhiOHV5akQ1MVZHSjI5eFpsNTNmZjZGOGcwU3FBNnZ5ZE1sU2xpa2k2cEp6T3piSTEtQXJVZHlxSXE2NG95R21mQjVadlNkSlZzSzZNczJPYW9nM2pKMlJNTmlpa1JPVUhEUzFZaGgtNm9WMXVQLUdDTGliVDdLX2NfOWV5b2NGYTllQklERjROTjNvWGE5dEVuYmxWbmh2?oc=5"
         },
         {
+          "domain": "washingtonpost.com",
+          "lean": "left",
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUjhOdGpBVDVFQ2YxOTdTMkhYS18ycUdXakZDZTNFc2ZCbGp2V2FyZ0FzdVhCNTljS1p2VTJaUmUxVkEwVnVGNGl4MXAtMl9uU01FclhSaFhMVVQ4ak1RTWxSeUdtcVZrZ3E2cXY1LTZYMHUxb05Caml3cFlpRTZET2h6RFdzR05YNGszR3dQalhpcVU2VFluV0dIVThXaXBRRGkxaFA4U1FCd2RURXFRYmpYOEpFNEtVaXhuMFp5QVp4MmJrWG5TaWVKTjlZRC1MOHVrMHgzQXNsdEdmV1JkQU1Cc3p6RUNickdORF84bWh6MWRT?oc=5"
+        },
+        {
           "domain": "apnews.com",
           "lean": "center",
           "firstSeen": "2026-12-17",
@@ -798,13 +813,6 @@
           "firstSeen": "2026-12-17",
           "lastSeen": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORXpoOWdpeFRGWENSS2RIR0NVYkJiNkUzcHUwUU1QSHg1eTlnc0pCLTNBV29lNjhuclFPeVpNaEQ3UDllcUh3M2VyVFVsTUZPR3h1UURaTTVmdWdpVGl3UVVpLWwtYVpKQ3ZkVGZ6cnV4VkJYZFZJQ0FWSFBCQnVSS3h5Y2VRTTIxT1dyOHd4RHdIRFV2Q2xMTmlB?oc=5"
-        },
-        {
-          "domain": "washingtonpost.com",
-          "lean": "left",
-          "firstSeen": "2026-12-17",
-          "lastSeen": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlNfQjRjRFE0cDYzX1ZGQU12a2NtZWZ6eVRIMDJDSEZxU01sY0tTV1ZjbFVJb3R2SGY2aFgtV1dwYkhWdzdGZ0daNGtGaEdkWVo1N2tKNHFzU2xCRWdkS284X29HajBnTlljMjRTVEZ3cEtXU05NTFBYRUtiUEI3S0FVeHl4azZLN2RtMFRiVmc1eE5nLVVIblZR?oc=5"
         },
         {
           "domain": "wsj.com",
@@ -1805,6 +1813,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "animals24-7.org",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlRTdzJyNzhOcEdTNE91SlRlTWt3Q0xmaDBydXVNTG9qOURQbVBrRkNHSEwzWWhLNVJhd2hYQzU3bU1mRUhKSllsMGFtMlg1TzdwY1AydUg3dnM3T2pWTU5EYko0Vk1qU0J3TjJfRlFRbEY5TUlta3ZOU1NSOXZhelpXNXl6c21QMldva3pRNkk0S1RIS3dIVUVkcnJXY3lWbjh0M1N1X3BiMjZ6UHc?oc=5"
+        },
+        {
           "domain": "ivpressonline.com",
           "firstSeen": "2026-12-19",
           "lastSeen": "2026-12-19",
@@ -2157,7 +2171,14 @@
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRUExRUtDOTVSYnk5eXRJNjRoRFFCbFpPSkp5OWl4VDEwbHYyeFVZd2VYUnRLUUxUSk9nNHp2enpkd3lScGxJbTEtOVYzejNRMDNuWHdRdG82OHlrQndSRGN0R3c1SC0tcVE2b3B4YXRmYTNOM3hwVVh4anhtVXFHdE9oSzhWZE5WdUN3ZHZyeERtVzMtR0pZOXdHNXNqeW1ycDFvNWZ2ei13RlhIeGQtd0xmM1p6SF9CV213dzNsQ1M0OXF0QnhfSGE1emRQeGhuY0h5dWROTll1cjVWVE0xNnBWMldjcWtnODRFZlVn?oc=5"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "yahoo.com",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZPN3dKXzRQa0NjakhFZjc1ay1sck93MUlMYmozSy1iTm42VWJfSno1WVRrbXF1YWpZU2FuUkJGZVd2Y2pFMXVQXzZ1ZkdlVHhIaVB1dzNYdVRFS3RELUlVT25tZUFLel9LMVYyZVFaWWhUMnZFVktVQlp3bXV5d0tmWHRyX1Ztc3dlMmVyUnlaUQ?oc=5"
+        }
+      ],
       "mostViewed": {
         "weeksOnList": 5,
         "lastRank": 5,
