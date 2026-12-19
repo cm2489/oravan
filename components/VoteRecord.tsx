@@ -212,9 +212,11 @@ export async function VoteRecord({
 
   return (
     <section id="votes" aria-labelledby="votes-h" className={className} data-vote-record="">
-      <h2 id="votes-h" className="text-h3 font-extrabold text-ink">
-        {t('heading')}
-      </h2>
+      <div className="min-[62rem]:border-t-[3px] min-[62rem]:border-ink min-[62rem]:pt-4">
+        <h2 id="votes-h" className="text-h3 font-extrabold text-ink min-[62rem]:text-h2">
+          {t('heading')}
+        </h2>
+      </div>
       <p className="mt-1 text-sm text-ink-2 tabular-nums">{t('coverage', { date: floorLabel })}</p>
 
       {delegation && <VoteDelegation house={house} senate={senate} floorLabel={floorLabel} />}
