@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-19T00:27:59.175Z",
+    "fetched_at": "2026-12-19T01:50:54.268Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-19T00:27:59.175Z"
+        "checked_at": "2026-12-19T01:50:54.268Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-19T00:27:59.175Z"
+        "checked_at": "2026-12-19T01:50:54.268Z"
       },
       "leans": {
         "center": {
@@ -816,6 +816,12 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVhXVmpyY0NaazBtMld3YW1TLVV2Sy1KYkFVRnhfSDR5dGRDWDc3Z0FvRjFZTm5VVVIxMzdJUS1oYWw2WWkyQVZTSmd1NUVwQWdTZms4MXdtM1NROFQ0WEFobGpUdWltRmduRVNobnFMUEJUODJOWmpod0pVNEVJa0dmV0V2RUpQa2pPb0dQTk1CMnRTNVUwUjNPMzEtNEgtUnNURks5R05zWmlO?oc=5"
         },
         {
+          "domain": "snopes.com",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TQm9pODUzeUxsbEE2RDZrVHB4eU5KVGtkNFNSUTdEczhIWUltQ2VhT3NUTWZURldRSnRVR0NCN1BCQWp3SlFrdlJZb1I4MV9OeGN4NTBTRGNmNlVCUHhvT19scmFtSy1KRHRseEszX3lJQm16NFV3ZGxQaTk?oc=5"
+        },
+        {
           "domain": "aa.com.tr",
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-18",
@@ -952,12 +958,6 @@
           "firstSeen": "2026-12-18",
           "lastSeen": "2026-12-18",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaGxwMmgwcDdfZFBNZTVqQ3N0ZUFHTTMwaFg3ZU9RdW9sbDRXZk9MZjFnYVlSLTI1WElNNTJocERuc3lpNW9SVERBbmNjS2QwRGV2U1RvSmtTMWl4OWVCSFJzRHN4YVdjaFR2Ujg2VWhXWnF6enhZWWl3cG1ndEsxV3ZydXhVa3BzREN4UTVpWldHOGdQWVJvN1JLdThERVlxZDZRXzNzbGV1TGFab0E2M1BUWWdlU08wZUEtMUwwUDdjcWljTm96ZWkyUUl1N2RGSkhScURKUWFDVTM4NnBXYTI1ZENhc05qeUdGLXpNOFFmNDQ?oc=5"
-        },
-        {
-          "domain": "whas11.com",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQb0pUeVVPN1ZXOEtzbkNndXR4a0dnUG9Xdmp0emJVdEZHazgtZ29zRjA4S2xzNFMwOWtCSkxCMXJrSmJyVDVWZTFMeDdjWkUyUXR6UG9pckd2OWF3WGl2VXloWlRObS02bE5ENVhZUHViVmg3TTJXRklHUTMyQm9QU2g4TDJVS3huM3NlSTIxZjBsWldyMUg4cTlZQ2lHUUQ2YkoxaDVMQXAxanhhQi0taWtpUnozM0ZsblJzME05VXJWRmlyWnRlcENwWXNqT1BVYmdnZ3B1M1RZZFlLZV9PQ29RdGlXRWlvQUJwc2s4cWZmZnhKY0I5NDZTTVVwYl9xUEpPeUtidUQ?oc=5"
         }
       ],
       "mostViewed": {
@@ -988,6 +988,12 @@
     "hr-226-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "rgj.com",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjRoeDBPMEIxZTA4TUVlTDNuaHV0VVpMZk92Q0dRdi14ay00M1VGeUtnbUdpZjc1SlpOdFlBbUdsVmhtRmdfemxON0Z3NXpsVDh1Rmg4OUtvV3VPNm5LRjhuTHdGd3pVNjZiRzE4YVh4U1ZxUEoyT0VHSXN2RzBOYTBiTGt0LWlfdlp4U2QtOV9yd3lnZ1B3VFFUTmRkVzhZelpEdnlaZXRxeWI2VWtrNXh6QkhNUFVUVjhRVHV0aWg?oc=5"
+        },
         {
           "domain": "kosu.org",
           "firstSeen": "2026-12-15",
@@ -1222,6 +1228,18 @@
         "lastSeen": "2026-12-13",
         "lastWeek": "2026-12-06"
       }
+    },
+    "hr-5334-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "middleeasteye.net",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXFrQXFJWG1hYkRub216c0h3SVp6MGlmaDhaRHZVS2FUa0o4a2pyQlQzOWwzU3hCUEl2dzhkQm50dG82Ui05WnA3ZXNxVjE0WG9TdkQ2TmVsY1dQOWVsWXVNUHIzMWs5azFZdWF4U3U4R2xPYWgxUTQwX216MkoxcWN4WTUxNUlqZ0FQWDJEUHJXaTZncXBXaFozRzVsdDNhOUkybGpsVU5fWl82cjdEd1dFOVd1dw?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-5371-119": {
       "outlets7d": [
