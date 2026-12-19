@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-19T18:03:34.785Z",
+    "fetched_at": "2026-12-19T18:43:02.295Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-19T18:03:34.785Z"
+        "checked_at": "2026-12-19T18:43:02.295Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-19T18:03:34.785Z"
+        "checked_at": "2026-12-19T18:43:02.295Z"
       },
       "leans": {
         "center": {
@@ -261,7 +261,14 @@
           "url": "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "scrippsnews.com",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVWVkWk1vR2RmZ1NlUXYxdzh2dTRaNmotOURNYjdKaFV6NWhxM3FWWGpoSkJ0d3lpWVRyTHdkQml5b1BEZ0tiTGhpMVllaU9aM1FmZHotT2M0VUlOc0xTMFFlemdJenRIZFR2UkdBTzBUUVRPMzRtc2l3eW1KNHJ0ZjgwTjZSUVFMLTVxSlB0TGVpMFlySXJ6bGF4M1VqWWJiWjNGZWVsZjRHbnRHSkhyMHlvTQ?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-1-119": {
