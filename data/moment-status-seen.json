@@ -73,8 +73,8 @@
       "review_by": "2027-01-03",
       "vehicles": {
         "s-4668-119": {
-          "fingerprint": "recordStep|||2026-12-17",
-          "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate."
+          "fingerprint": "recordStep|||2026-12-20",
+          "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
         }
       }
     },
@@ -86,8 +86,8 @@
           "text": "Received in the Senate."
         },
         "s-4784-119": {
-          "fingerprint": "recordStep|||2026-07-27",
-          "text": "Motion to proceed to consideration of measure made in Senate. (CR S4276)"
+          "fingerprint": "failed|senate||2026-12-20",
+          "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340."
         }
       }
     },
