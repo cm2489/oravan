@@ -3,18 +3,34 @@
   "rows": {
     "paying-college-athletes/u_46513457": {
       "first_seen": "2026-12-19",
-      "verdict": "left",
+      "verdict": "would-withdraw",
       "vehicle": "s-4668-119",
       "day": "2026-12-17",
       "stored": "Cloture motion on the motion to concur in the House amendment to S. 4668 presented in Senate.",
       "record": [
         {
           "day": "2026-12-17",
+          "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate."
+        },
+        {
+          "day": "2026-12-17",
+          "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate."
+        },
+        {
+          "day": "2026-12-17",
           "text": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate."
+        },
+        {
+          "day": "2026-12-17",
+          "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate."
+        },
+        {
+          "day": "2026-12-17",
+          "text": "Measure laid before Senate by unanimous consent."
         }
       ],
-      "note": "the nearest action that day is",
-      "why": "the nearest action that day is not a rewording of it: the word amendment → amendments is not a swap between two outcome words"
+      "note": "the record no longer holds it; that day it lists",
+      "why": "on no date of the bill's list"
     }
   },
   "unchecked": {},

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-20T16:06:44.342Z"
+    "generated_at": "2026-12-20T18:33:58.811Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2465,11 +2465,71 @@
           "updates:+2"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_e3437d80",
+        "generated_at": "2026-12-20T18:34:44.954Z",
+        "as_of_day": "2026-12-20",
+        "text": {
+          "en": "The Senate voted twice on S. 4668, the Protect College Sports Act of 2026, on December 20, 2026. By a recorded vote of 71 to 27 (Roll no. 332), it agreed to the cloture motion. By a recorded vote of 71 to 27 (Roll no. 333), it agreed to the motion to concur in the House amendments to the bill. Republicans: 46 yea, 5 nay on both votes. The House acted first. On December 15, 2026, it passed S. 4668 by a recorded vote of 218 to 205 (Roll no. 364). Before that, it rejected a motion to commit by a recorded vote of 208 to 209 (Roll no. 363). The House also passed the rule H. Res. 1698 that day. On December 17, 2026, cloture motions were presented in the Senate.",
+          "es": "El Senado votó dos veces sobre S. 4668, la Ley de Protección del Deporte Universitario de 2026 (Protect College Sports Act of 2026), el 20 de diciembre de 2026. Por votación nominal de 71 a 27 (votación núm. 332), aprobó la moción de cierre del debate. Por votación nominal de 71 a 27 (votación núm. 333), aprobó la moción de aceptar las enmiendas de la Cámara a la ley. Republicanos: 46 a favor, 5 en contra en ambas votaciones. La Cámara actuó primero. El 15 de diciembre de 2026, aprobó S. 4668 por votación nominal de 218 a 205 (votación núm. 364). Antes, rechazó una moción de devolución a comisión por votación nominal de 208 a 209 (votación núm. 363). Ese día la Cámara también aprobó la regla H. Res. 1698. El 17 de diciembre de 2026, se presentaron mociones de cierre del debate en el Senado."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4668-119": "floor_vote"
+          },
+          "vehicle_status_keys": {
+            "s-4668-119": "floor_activity"
+          },
+          "update_ids": [
+            "u_5129ac76",
+            "u_5229ae09",
+            "u_146fee47",
+            "u_1674097e",
+            "u_46513457",
+            "u_0348357b",
+            "u_08483d5a",
+            "u_513a011e",
+            "u_4751871f",
+            "u_8b3f567e"
+          ],
+          "roll_calls": [
+            "s-119-2-333",
+            "s-119-2-332",
+            "h-119-2-364",
+            "h-119-2-363"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-363",
+            "h-119-2-364",
+            "s-119-2-235",
+            "s-119-2-236",
+            "s-119-2-240",
+            "s-119-2-242",
+            "s-119-2-243",
+            "s-119-2-245",
+            "s-119-2-246",
+            "s-119-2-247",
+            "s-119-2-248",
+            "s-119-2-249",
+            "s-119-2-250",
+            "s-119-2-332",
+            "s-119-2-333"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "changed_because": [
+          "status:s-4668-119 committee→floor_vote",
+          "updates:+1"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
       "day": "2026-12-20",
-      "count": 1
+      "count": 2
     }
   },
   "annual-defense-policy": {
@@ -2512,6 +2572,34 @@
           }
         },
         "ai": false
+      },
+      {
+        "id": "u_70008c75",
+        "class": "status_change",
+        "vehicle": "s-4784-119",
+        "day": "2026-12-20",
+        "occurred_at": "2026-12-20",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-20T18:33:58.811Z",
+        "text": {
+          "en": "The Senate did not invoke cloture on the motion to proceed to S. 4784 on December 20, 2026, in a vote of 56 yea to 42 nay (Record Vote Number 340).",
+          "es": "El Senado no invocó cierre en la moción de proceder a S. 4784 el 20 de diciembre de 2026, en una votación de 56 a favor a 42 en contra (Voto de Registro número 340)."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4784"
+          ]
+        },
+        "record": {
+          "action_text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+          "action_code": null,
+          "action_type": "latestAction",
+          "source_system": "Congress.gov bill detail",
+          "status_from": "floor_vote",
+          "status_to": "floor_vote"
+        },
+        "ai": true
       },
       {
         "id": "u_44d368a1",
@@ -2829,7 +2917,12 @@
     ],
     "summary_attempts": {
       "day": "2026-12-20",
-      "count": 1
+      "count": 2
+    },
+    "summary_refusals": {
+      "count": 1,
+      "day": "2026-12-20",
+      "reason": "es: the English and the Spanish state different numbers — only in the English: none; only in the Spanish: 51"
     }
   },
   "stock-trading-by-members-of-congress": {
