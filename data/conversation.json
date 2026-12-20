@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-20T04:50:36.439Z",
+    "fetched_at": "2026-12-20T10:46:05.985Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -9,15 +9,15 @@
       "press": {
         "status": "ok",
         "feeds_total": 11,
-        "feeds_silent": 0,
-        "checked_at": "2026-12-20T04:50:36.439Z"
+        "feeds_silent": 1,
+        "checked_at": "2026-12-20T10:46:05.985Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-20T04:50:36.439Z"
+        "checked_at": "2026-12-20T10:46:05.985Z"
       },
       "leans": {
         "center": {
@@ -2581,11 +2581,18 @@
     "s-4668-119": {
       "outlets7d": [
         {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-20",
+          "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-19",
-          "url": "https://thehill.com/policy/sports-gaming/6292459-ben-sasse-protect-college-sports-opinion/"
+          "lastSeen": "2026-12-20",
+          "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
         },
         {
           "domain": "axios.com",
@@ -2607,13 +2614,6 @@
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmZkSFV6eUlnWUtrakRWODR6MkY3TklhRFBJOXBvTkV1Z1pwTjFCa2hzb2p3czRvQkpPVDZCVmhLdTk2ZlBxeGk0cHBwWm94WDhkdUpjcFZqa1F5bXJoV3dSc1IzYVQ0eDJzNjZoUlJTV3p6ZUNENXl1NU9GZ1BnamZNdmJpMjY2MjB2TjUtUzJiN0hISVdXX25RT3RRUnowX0dr?oc=5"
-        },
-        {
-          "domain": "cbsnews.com",
-          "lean": "left",
-          "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-16",
-          "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/"
         },
         {
           "domain": "nytimes.com",

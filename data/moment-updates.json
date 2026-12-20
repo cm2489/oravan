@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-18T19:04:21.310Z"
+    "generated_at": "2026-12-20T10:46:10.330Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1364,6 +1364,84 @@
   "paying-college-athletes": {
     "updates": [
       {
+        "id": "u_5129ac76",
+        "class": "vote",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-20",
+        "occurred_at": "2026-12-20",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-20T10:46:10.330Z",
+        "text": {
+          "en": "Senate roll call vote 332: “On the Cloture Motion S. 4668” — “Cloture Motion Agreed to”; Yeas 71, Nays 27, Not Voting 2.",
+          "es": "Votación nominal 332 del Senado, registro oficial en inglés: “On the Cloture Motion S. 4668” — “Cloture Motion Agreed to”; a favor 71, en contra 27, no votaron 2."
+        },
+        "source": {
+          "kind": "roll_call",
+          "refs": [
+            "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00332.xml",
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "record": {
+          "action_text": "On the Cloture Motion S. 4668: Cloture Motion Agreed to. Yeas 71, Nays 27, Not Voting 2. Senate roll call vote 332.",
+          "action_code": null,
+          "action_type": "roll_call_vote",
+          "source_system": "senate.gov roll call vote record",
+          "roll_call": {
+            "chamber": "senate",
+            "number": 332
+          },
+          "question": "On the Cloture Motion S. 4668",
+          "result": "Cloture Motion Agreed to",
+          "totals": {
+            "yea": 71,
+            "nay": 27,
+            "present": 0,
+            "notVoting": 2
+          }
+        },
+        "ai": false
+      },
+      {
+        "id": "u_5229ae09",
+        "class": "vote",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-20",
+        "occurred_at": "2026-12-20",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-20T10:46:10.330Z",
+        "text": {
+          "en": "Senate roll call vote 333: “On the Motion (Motion to Concur in the House Amendments to S. 4668)” — “Motion Agreed to”; Yeas 71, Nays 27, Not Voting 2.",
+          "es": "Votación nominal 333 del Senado, registro oficial en inglés: “On the Motion (Motion to Concur in the House Amendments to S. 4668)” — “Motion Agreed to”; a favor 71, en contra 27, no votaron 2."
+        },
+        "source": {
+          "kind": "roll_call",
+          "refs": [
+            "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.xml",
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "record": {
+          "action_text": "On the Motion (Motion to Concur in the House Amendments to S. 4668): Motion Agreed to. Yeas 71, Nays 27, Not Voting 2. Senate roll call vote 333.",
+          "action_code": null,
+          "action_type": "roll_call_vote",
+          "source_system": "senate.gov roll call vote record",
+          "roll_call": {
+            "chamber": "senate",
+            "number": 333
+          },
+          "question": "On the Motion (Motion to Concur in the House Amendments to S. 4668)",
+          "result": "Motion Agreed to",
+          "totals": {
+            "yea": 71,
+            "nay": 27,
+            "present": 0,
+            "notVoting": 2
+          }
+        },
+        "ai": false
+      },
+      {
         "id": "u_146fee47",
         "class": "status_change",
         "vehicle": "s-4668-119",
@@ -2302,15 +2380,113 @@
           "updates:+2"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_84566c37",
+        "generated_at": "2026-12-20T10:47:05.763Z",
+        "as_of_day": "2026-12-20",
+        "text": {
+          "en": "On December 15, 2026, the House passed S. 4668, the Protect College Sports Act of 2026, by a recorded vote of 218 to 205 (Roll no. 364). Republicans: 191 yea, 21 nay. Democrats: 26 yea, 184 nay. Earlier that day, a motion to commit failed by a recorded vote of 208 to 209 (Roll no. 363). On December 20, 2026, the Senate agreed to a cloture motion, then a motion to concur in the House amendments, each by a recorded vote of 71 to 27 (Roll no. 332 and Roll no. 333). On both votes, 46 Republicans and 24 Democrats voted yes. The bill is now listed as \"In committee.\"",
+          "es": "El 15 de diciembre de 2026, la Cámara aprobó S. 4668, la Ley de Protección del Deporte Universitario de 2026 (Protect College Sports Act of 2026), por votación nominal de 218 a 205 (votación núm. 364). Republicanos: 191 a favor, 21 en contra. Demócratas: 26 a favor, 184 en contra. Ese mismo día, una moción para devolver el proyecto a comisión fracasó por votación nominal de 208 a 209 (votación núm. 363). El 20 de diciembre de 2026, el Senado aprobó una moción de cierre de debate y luego una moción para aceptar las enmiendas de la Cámara, ambas por votación nominal de 71 a 27 (votación núm. 332 y votación núm. 333). En las dos votaciones, 46 republicanos y 24 demócratas votaron a favor. El proyecto figura ahora como \"En comité\"."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4668-119": "committee"
+          },
+          "vehicle_status_keys": {
+            "s-4668-119": "committee"
+          },
+          "update_ids": [
+            "u_5129ac76",
+            "u_5229ae09",
+            "u_146fee47",
+            "u_46513457",
+            "u_0348357b",
+            "u_08483d5a",
+            "u_513a011e",
+            "u_4751871f",
+            "u_8b3f567e"
+          ],
+          "roll_calls": [
+            "s-119-2-333",
+            "s-119-2-332",
+            "h-119-2-364",
+            "h-119-2-363"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-363",
+            "h-119-2-364",
+            "s-119-2-235",
+            "s-119-2-236",
+            "s-119-2-240",
+            "s-119-2-242",
+            "s-119-2-243",
+            "s-119-2-245",
+            "s-119-2-246",
+            "s-119-2-247",
+            "s-119-2-248",
+            "s-119-2-249",
+            "s-119-2-250",
+            "s-119-2-332",
+            "s-119-2-333"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "changed_because": [
+          "updates:+2"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-18",
+      "day": "2026-12-20",
       "count": 1
     }
   },
   "annual-defense-policy": {
-    "updates": [],
+    "updates": [
+      {
+        "id": "u_0e1bf356",
+        "class": "vote",
+        "vehicle": "s-4784-119",
+        "day": "2026-12-20",
+        "occurred_at": "2026-12-20",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-20T10:46:10.330Z",
+        "text": {
+          "en": "Senate roll call vote 340: “On Cloture on the Motion to Proceed S. 4784” — “Cloture on the Motion to Proceed Rejected”; Yeas 56, Nays 42, Not Voting 2.",
+          "es": "Votación nominal 340 del Senado, registro oficial en inglés: “On Cloture on the Motion to Proceed S. 4784” — “Cloture on the Motion to Proceed Rejected”; a favor 56, en contra 42, no votaron 2."
+        },
+        "source": {
+          "kind": "roll_call",
+          "refs": [
+            "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.xml",
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4784"
+          ]
+        },
+        "record": {
+          "action_text": "On Cloture on the Motion to Proceed S. 4784: Cloture on the Motion to Proceed Rejected. Yeas 56, Nays 42, Not Voting 2. Senate roll call vote 340.",
+          "action_code": null,
+          "action_type": "roll_call_vote",
+          "source_system": "senate.gov roll call vote record",
+          "roll_call": {
+            "chamber": "senate",
+            "number": 340
+          },
+          "question": "On Cloture on the Motion to Proceed S. 4784",
+          "result": "Cloture on the Motion to Proceed Rejected",
+          "totals": {
+            "yea": 56,
+            "nay": 42,
+            "present": 0,
+            "notVoting": 2
+          }
+        },
+        "ai": false
+      }
+    ],
     "summary_revisions": [
       {
         "id": "s_366592aa",
@@ -2556,11 +2732,50 @@
           "reanchor:7d"
         ],
         "model": "record-only"
+      },
+      {
+        "id": "s_73ef4c8e",
+        "generated_at": "2026-12-20T10:47:08.677Z",
+        "as_of_day": "2026-12-20",
+        "text": {
+          "en": "On December 20, 2026, the Senate voted on cloture on the motion to proceed to S. 4784. Cloture on the Motion to Proceed was rejected by a recorded vote of 56 to 42 (Roll no. 340), with 2 not voting. Republicans: 51 yea, 0 nay. Democrats: 4 yea, 41 nay. Under the record's rules, the Senate's roll call is the official count of how senators voted.",
+          "es": "El 20 de diciembre de 2026, el Senado votó sobre el cierre del debate (cloture) para pasar a considerar el proyecto S. 4784. La moción de cierre del debate fue rechazada por votación nominal de 56 a 42 (votación núm. 340), con 2 senadores sin votar. Republicanos: 51 a favor, 0 en contra. Demócratas: 4 a favor, 41 en contra. La votación nominal del Senado es el conteo oficial de cómo votó cada senador."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-8800-119": "passed_chamber",
+            "s-4784-119": "floor_vote"
+          },
+          "vehicle_status_keys": {
+            "hr-8800-119": "passed_chamber",
+            "s-4784-119": "floor_activity"
+          },
+          "update_ids": [
+            "u_0e1bf356"
+          ],
+          "roll_calls": [
+            "s-119-2-340"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-277",
+            "h-119-2-278",
+            "s-119-2-195",
+            "s-119-2-340"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4784"
+          ]
+        },
+        "changed_because": [
+          "updates:+1"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-09-30",
-      "count": 2
+      "day": "2026-12-20",
+      "count": 1
     }
   },
   "stock-trading-by-members-of-congress": {
