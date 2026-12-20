@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-20T10:46:05.985Z",
+    "fetched_at": "2026-12-20T16:06:31.559Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -9,15 +9,15 @@
       "press": {
         "status": "ok",
         "feeds_total": 11,
-        "feeds_silent": 1,
-        "checked_at": "2026-12-20T10:46:05.985Z"
+        "feeds_silent": 0,
+        "checked_at": "2026-12-20T16:06:31.559Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-13",
         "week_label": "Most-Viewed Bills - Week of December 13, 2026",
         "entries": 9,
-        "checked_at": "2026-12-20T10:46:05.985Z"
+        "checked_at": "2026-12-20T16:06:31.559Z"
       },
       "leans": {
         "center": {
@@ -366,8 +366,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-14",
-          "lastSeen": "2026-12-19",
-          "url": "https://thehill.com/policy/defense/6291657-congress-ndaa-military-pay-raise-consequences/"
+          "lastSeen": "2026-12-20",
+          "url": "https://thehill.com/homenews/senate/6293189-five-democrats-vote-gop-ndaa/"
         },
         {
           "domain": "bloomberg.com",
@@ -2588,11 +2588,46 @@
           "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/"
         },
         {
+          "domain": "cnn.com",
+          "lean": "left",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1pQQUR1MGtUQVV6QVhHcDVVSjNzZ0wtVE0tWEE0X3RUN2xXQ3p6YWNpQ3BEM0tLems0NlY4QWFfTnZYWGNqYnYwSTkwX3pCQzV4UWdrR19wQ0Z2OTBfRVpwSk5iOEx2aVdkQktwdEtZZlJ3Nm9Hd0kyXzBFS21hdG0xMmVRblE?oc=5"
+        },
+        {
+          "domain": "npr.org",
+          "lean": "center",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5"
+        },
+        {
+          "domain": "nytimes.com",
+          "lean": "left",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNThCZF9DQlNvcm00cnVobW14bndfbE5sWFJYQV9ic3h2OXYyYzFTZHVqcTBJTkFtUk5DU2phX2dxd2lzeDJoY1J0VE9ORWw4VlA4VERvck5kNUVOa0EzMFVXbzFGSXE5b2FhMmdDUEp3a1N5Q3dmWTc5UGdUQXNXYUVVTldFQXJsWlFFNA?oc=5"
+        },
+        {
+          "domain": "politico.com",
+          "lean": "left",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0duVjIxZkJoUG14RkFnRE1GRjR2b25DMXdCZ1V2NUgtUWVWM3hZN0szWHE5Zlp2TFItYk1wY3p6REdFeDJ4ZFkyTjJXMG1KRG9mbzRlS2FCSFpzSmlrMTVhR29STkFybUhwdmZERjhZN09QV3RpRjVQa1RCaVJJWmtqUnA1X01V?oc=5"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-20",
           "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+        },
+        {
+          "domain": "usatoday.com",
+          "lean": "center",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRkFzVmJobGhLeTRwTVdjOHViUVRSZFo0bHBoOV85VzRIOFZtd21ucUh5a1Jna0dMRkRycXlEZ0hDTjM3eWh0Rjh0cWNHRC1PMVBLc1B5RllKS2dXeGRKSVl5WHhFdXd2RHkwbHM5Y2hLZUhzOFo5czFkcXJERlB0V1ZpMVNfVzhkNUtuUU54SWwwSWdxeHgtUzhlTUkzRzFBZy16U01fbVh1aW45ZHJXVUtDMGpEcXZja2JyQk02T1pueFoxN1k2MEVhZmkxYkd1MHVsMVFDWDZsUWxxYXhRZWln?oc=5"
         },
         {
           "domain": "axios.com",
@@ -2616,27 +2651,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmZkSFV6eUlnWUtrakRWODR6MkY3TklhRFBJOXBvTkV1Z1pwTjFCa2hzb2p3czRvQkpPVDZCVmhLdTk2ZlBxeGk0cHBwWm94WDhkdUpjcFZqa1F5bXJoV3dSc1IzYVQ0eDJzNjZoUlJTV3p6ZUNENXl1NU9GZ1BnamZNdmJpMjY2MjB2TjUtUzJiN0hISVdXX25RT3RRUnowX0dr?oc=5"
         },
         {
-          "domain": "nytimes.com",
-          "lean": "left",
-          "firstSeen": "2026-12-11",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXAxeUltTkZYVl8tbkhwcVdiWE5NSER2MUMzZWRta1Iyd2xKWGtKaEQ5T1c4My1CUVZ0R0R2eDNUZ3p1ejFpSEs5YmRrYUJzWGVfcEk4Z2JrTE1xcFNEeXBTMlk3bUZlTlMzYTdGdzhycWdlMEJPdjRXUzl4enNPcGNsVXI2cmx5VkJxMkJ3?oc=5"
-        },
-        {
-          "domain": "politico.com",
-          "lean": "left",
-          "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-16",
-          "url": "https://www.politico.com/live-updates/2026/12/15/congress/house-passes-college-sports-bill-01213473"
-        },
-        {
-          "domain": "usatoday.com",
-          "lean": "center",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUjZ2QWNYSjRvTHpObDhja0x6cENBTkV2NzZtVjhoNG9aSFZsWEhUQ2NYaU85QzZfUlprTGRMY3l5bFBJUmNQb0Qyb2FJWmNoMmRiX0ZUcTVuVnAtc2NmV3pETllSSFZCVXpZSXhoejk5cjRXczByRk02cG9rZHFUS1hxbDhaUERCOEE4M2FjcXJuYl9OLW1zbncyUURPNXZUUUhSblI1clQ2SnRWVXd1eW92Uy1ZbUxJWEVLVk9pYXZzWGNieVJtREllUTNNU1RNcHBpTWJVaDZmTEFFYXFuNg?oc=5"
-        },
-        {
           "domain": "usnews.com",
           "lean": "left",
           "firstSeen": "2026-12-16",
@@ -2646,10 +2660,46 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "cbssports.com",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTJlMFJJZDB6TTVvcWRSOTFuczhLZWQzbERDczZSMGhIblpnMlJwM0FsUjZlRXg5Y3FVcVl5cG93Z0x5b0VvOUtaTGJrVUNXazlFamZuZnVoZEgtVEs3QXkySUZET2h6T2lyR2doVGhBMTJMSTgwTDRlMUluTml5dUZzT1NjdjZfeTJjTFowLWxXaG01ZEZ1eTNaUQ?oc=5"
+        },
+        {
+          "domain": "crainsdetroit.com",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0d4WlBPR0JEWnRkeElqdmRQeWw0WW80X3FycUNEamZkaE9XTkktcHQyRWd3SnhrREwxNTA3OEJ5dnExWGpGN2ExUTRIdlo2akVHbFdDRVMxOERTQjFZYXF6Sk41aFIzYzU3bVNubXMzelZLb2N2UWNqSm5yZEwtZWtSZTY1ODZz?oc=5"
+        },
+        {
+          "domain": "foxsports.com",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3c5c1BNY2ZHOEhTXzNncE5LQUI3RHhxclNteDV6eFNQbjFZLWtNanp3cFB2MTN4c1EwTG5qVmtpdjJsSm5NVW1OSVQwbElVemtpU3NGRTZGVWJCeEFmRTZyYXR5WU94SWh4LWpBYlFvU29rN0ppZWhWTGtNZUJfQURfbnBXR0FsakpXdzNXaG5YZlloNk1nbk9iam4zM3FHQ0JNcTZyekxmM3hYX2Nza0FR0gGyAUFVX3lxTFBINXFzUlBXTFFJa3dXWHNPZzZ2X3R1bHN5NUFLR0xXaU05ZWE0VnR4Ny1EcVRrd0NWRGdiY3FPb1Fta0oxQ3pzU2tOQmpWbm5mQi1PMS1NbENXY3pFMTN6cWpEU2dPaWh5d1l6R2lFREMyc3hjUHo3N1NBZ25iTXhYNFlKTXFGRTlNWFhmb1RpbXlEWWRzZzdQWV80N3BnUm9ZTUpZX2ZYUmxadUJtcUc4a2c?oc=5"
+        },
+        {
+          "domain": "kmbc.com",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMk1LRkJzUEhZeFBGLUtuZjBkQU4tQl9ndXNTQzQ5ekZ2Y0FKb2ZPR1c2Y1BvZ1A5aUVGWmNqajVIRFJ4bndTaHN4SlRMT2tVY0plUUhHUDJpS0FOSWw1Yll0UDRkcnFoWWNiWnd0UUV0T1dVV3BEN1hxS0hxZHhtakxFaXJndlRuNUZqU2xEc3lwRXU2NWpqVnE1UWtWWmdQYVlnTjlIWC02ZVpFYTRLbWRUcHpsak1HNUlkQnJkS184RXY0eEE?oc=5"
+        },
+        {
           "domain": "sports.yahoo.com",
           "firstSeen": "2026-12-11",
-          "lastSeen": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPaGZ1UXVRTUZJNVZuQnk5ZWNqWUZuNjVRRi04Q3JTLUpldVlDT3V6eWlpWVlMM1k0SGRjSXNzS09NWklWWW1nZF9NbjJWd2pNMGs5YjlYVVdFT19kbzJiTXc2Z3M3Tktjd0NMb0QzdHFWWkk5MWRoaFBlcVJ3M2xIRTY4LUFjZGNRcWhSUW1tRmVIRWN1Z1JWVm5aSEFOc1BwQi1MNWlMa3JyWjZxTkUzSmw2Ql9NNkhTa19CYnNFYVNyeXA3T01iZ2tQZ2JncGh1bk0xWDdDczFXd1otWmFMcHRjTnlicnU1UVQ4QzVtSWUtN0hleUVobW5CRnFCQnlnYlhQeWN2VFZwMTdPOUhNbjh3?oc=5"
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkVrckwxTnBxUVFERnU3MlMwR0o5RER1VzlQSGU2THRBYl91S3ZHSDhDQUVra1lfWTNRYzlNY0Zya0NoWlZaUFowRUNRTkVQQ0xRMUVQcGJJUDU1WVplcV9fVTFCMVpCWnE0OXpxRFlzcEVFM3hKcDhoUTZfVDRabEwtYnI0cXpiaDBUV0p3NHBWMjNsZ0p5dEw4MGtaZHFrRlMwa0ZRSzJqODF0ZlFfRGhMQWhnNWNjVVlyZUluTnMwTk9GSXBiSmo2OFJXVlRCeXNOYWlLNTR1c2dZWm5jU3I2RHBkUV9mRUlpZjZWazM?oc=5"
+        },
+        {
+          "domain": "texastribune.org",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGZhMlVZWHVveUNZVlBXTGt3M1dPUWRIZHh5cmhEeWduSkdZTEtNMk5TVFZwMDM3Q1JIY05JQ2Y2NVJZVGlNRXUzYzNKcFlreF9aNlB0dFM3SkkyaVExVGdxRkJ6UVg3OFUzeHNUVnlHX2RHTHpwRE1LcWFNTWdaY2F1MUVRT3RxY1p3OTlHUkw3Uk5LYWcyc1p1QWNJMmlRWjl0OVNoQkZsM0tUSHJ6QUZLSkhLSXlrU2c?oc=5"
+        },
+        {
+          "domain": "washingtonsun.com",
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VczdfcjdjZmxLWm9DTkh2b3Yxdmh1TmhuZDI3eHFlbmtVT0VTUjlhT2NBOEstNGlxS0Vialdfem9JOWpSeGFSMVVfR0U0TlQ0VHdUeXdqQWthRElnQVhPNzZfTU5tZUd6TFR5dXhMZXdVQkhXa1NHbDFR?oc=5"
         },
         {
           "domain": "kcra.com",
@@ -2758,42 +2808,6 @@
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2NWVXppT21XR05tRi1uOHhlemc1TmJXbWcwSWU3QzhSUl92Vy1uNjRJcFNiX1F0Y2ZFcWJTM3U4MGZEZUJvV1l1dlYzWThtX3R3R3puWHRfM19pQWlRUlp2Z2hBSnBkOFVIWDFfNGhyTmtJeUU0clE3bVowZ0FfemtvakxycjZVZjdFSUI2TkYwVlVrbGp4RnpCZ0R3WE5SaUdIMGxzTHR2bWM?oc=5"
-        },
-        {
-          "domain": "scrippsnews.com",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcUk0Y2U0MTNpb2Voa3JaZEJObHFpM3V5MHpsVGhMa29IY0VybDJVLWtvc0dmX0p6dmVXY3JIa2ZZQTJaaTFlSXZjb1U1bFpVQTNTeVBNdGY3NElwR0pWY0pDZzhSVEhfUWl6Qk1kZzZLN2UzOHZqa2I0b3ZuZklWelplVTR3VFlPcEc1bmExbm4wNDBiYTQ1RWFaT0dVWEdla1VaWlJEZnRhU0taUjdkRjBfeUExUkpiNDV3Q1BMa2I4Zw?oc=5"
-        },
-        {
-          "domain": "siouxcityjournal.com",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW5GQkVscHd0OGdYS210SEtSaDNWQnpyMWJJUFpSUUlZTXRCems1Sjdkb21VT3hZMGtNV0xhaVBUUW9KaE11ZDVXa3NSdzNPdVFqRnl3UXB4WDlWc2dWdXR6Yk9aVi1hWFhRRGJZczZKN0NVM0U3MjZDOU5GT096MjZZbUpuNVFncmJ1VkUxY2FNOTlvWWwtLXJZTTR1ck1XYk9QMnE2cmdwMUU?oc=5"
-        },
-        {
-          "domain": "tdn.com",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkxndWpLUktZbHNXSkJqdC16bi1aVmNCckJaS0laUUhHaUN1NE1mdWduNHVKTlJDQTVEbmNFZGJmNS0wOVVtUVg3TWJjYjVSejl1RmhMWEI2LXBaa0lJRGlfRnpiQjhLWTBuc3o2X2hUd2EzMy04dEhzUVFadlYtQlUwZTFfX2JlVTlaZEJ5RlJ0cFFKNE0tT0RR?oc=5"
-        },
-        {
-          "domain": "thenewsherald.com",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEp0NGN3aGZzMWFxUVZLcU9rZzVYeVM3OTVUdTlRT0ROcmJHa2RpcWJLX0xXcVhnSzVud3V4MDViaXZlYURrVVRvMVp2SWVjM2N4a3pGVDR0M2d0eXF1VDJ0cV9OU0FxSTZNQktqVFJXNU4zT0dDaGtIbjRoYmtkVDNvRmVnRW5MeHc?oc=5"
-        },
-        {
-          "domain": "trib.com",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPank1cVlydGY4dFZhRnlmWmo1dkE5Y0J3LXpqSkZQVlJ5aURqcEFzQV8yRE4xeDVBbGlyZm94REF1Z0xfZlM4THhab19SbGU2MWlteXNyOVhYSTR6Tm9XQkVkVk1vS1g1S0pXNnlOUGs0bU9MNE5iRlN6UFBRYmNuRGx1dlN0Mmg2UDl0bnBhd3lxa2pkeEp3RkJxOA?oc=5"
-        },
-        {
-          "domain": "wkrn.com",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNME5OcGtpTmRzTkJnTEVkWGZEMlBINTBnWEd0OUZoMUdoZ1pMdTRxbG15V2dNakV2ZjNXVVp1MHhmNTZZX0N6dUVQUmJ6SGx3MnR2R0VLNkV3Q0hrSUhBX2N4T1M0NlRlVDdBVnQyTzRsNW5mQjAyNm56MVYyQnpieDJIdzVoYWVRclpfRXlEdVNOLV9kMUpZc0RHc2FBRFF4LTVOeWw3YVZMZ093VG1ybnZHSWU?oc=5"
         }
       ],
       "mostViewed": {

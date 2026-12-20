@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-20T10:46:10.330Z"
+    "generated_at": "2026-12-20T16:06:44.342Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -1470,6 +1470,33 @@
         "ai": true
       },
       {
+        "id": "u_1674097e",
+        "class": "floor_action",
+        "vehicle": "s-4668-119",
+        "day": "2026-12-17",
+        "occurred_at": "2026-12-17",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-20T16:06:44.342Z",
+        "text": {
+          "en": "A cloture motion on the motion to concur in the House amendments to S. 4668 was presented in the Senate on December 17, 2026.",
+          "es": "Se presentó una moción de cierre sobre la moción de concurrir en las enmiendas de la Cámara a S. 4668 en el Senado el 17 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+          ]
+        },
+        "record": {
+          "action_text": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate.",
+          "action_code": null,
+          "action_type": "Floor",
+          "source_system": "Senate",
+          "day_position": 2
+        },
+        "ai": true
+      },
+      {
         "id": "u_46513457",
         "class": "floor_action",
         "vehicle": "s-4668-119",
@@ -2483,6 +2510,33 @@
             "present": 0,
             "notVoting": 2
           }
+        },
+        "ai": false
+      },
+      {
+        "id": "u_44d368a1",
+        "class": "floor_action",
+        "vehicle": "s-4784-119",
+        "day": "2026-12-20",
+        "occurred_at": "2026-12-20",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-20T16:06:44.342Z",
+        "text": {
+          "en": "“Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.”",
+          "es": "Registro oficial, en inglés: “Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voi…”"
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4784"
+          ]
+        },
+        "record": {
+          "action_text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.",
+          "action_code": null,
+          "action_type": "Floor",
+          "source_system": "Senate",
+          "day_position": 0
         },
         "ai": false
       }
