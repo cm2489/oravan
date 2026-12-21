@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schema": "floor-signals/v1",
-    "fetched_at": "2026-12-21T01:43:59.427Z",
+    "fetched_at": "2026-12-21T05:25:02.598Z",
     "sources": {
       "daily-digest": {
         "status": "error",
         "detail": "no Formatted Text URL in the Daily Digest section of 2026-12-19; fallback: no \"Next Meeting of the SENATE\" granule in CREC-2026-12-16",
-        "checked_at": "2026-12-21T01:43:59.427Z",
+        "checked_at": "2026-12-21T05:25:02.598Z",
         "url": null,
         "published": null,
         "covers": null,
@@ -15,11 +15,11 @@
       },
       "billsthisweek": {
         "status": "ok",
-        "detail": "47 scheduled measure(s)",
-        "checked_at": "2026-12-21T01:43:59.427Z",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-14",
-        "covers": "2026-12-14",
+        "detail": "15 scheduled measure(s)",
+        "checked_at": "2026-12-21T05:25:02.598Z",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-21",
+        "covers": "2026-12-21",
         "covers_label": null,
         "via": "docs.house.gov"
       }
@@ -36,897 +36,289 @@
     "dropped": []
   },
   "signals": {
-    "hjres-152-119": {
+    "hr-6504-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+        "quote": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11115-119": {
+    "hr-8770-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Corn Ethanol Mandate Elimination Act of 2026, as amended",
+        "quote": "SAFEGUARDS Act of 2026",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11158-119": {
+    "s-1262-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Unaccompanied Children Protection and Accountability Act",
+        "quote": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-08",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11244-119": {
+    "s-1514-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+        "quote": "Quinault Indian Nation Land Transfer Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-09T00:33:11.478Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11245-119": {
+    "s-2440-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Foreign Intelligence Accountability Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "rule",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-10T02:55:57.439Z",
-      "stale": false
-    },
-    "hr-11321-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Health Care Extenders and Improvement Act",
+        "quote": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11333-119": {
+    "s-277-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Registration Review of Glyphosate Act of 2026",
+        "quote": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11346-119": {
+    "s-282-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "D.C. Violent Crime Accountability Act",
+        "quote": "Katahdin Woods and Waters National Monument Access Act, as amended",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-15",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-16T06:30:50.355Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11373-119": {
+    "s-296-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
+        "quote": "Finish the Arkansas Valley Conduit Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-11424-119": {
+    "s-3467-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Water Resources Development Act of 2026, as amended",
+        "quote": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-16T06:30:50.355Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-1144-119": {
+    "s-3923-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
+        "quote": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-08",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-2290-119": {
+    "s-4035-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "World War II Women's Memorial Location Act",
+        "quote": "DEATH BETS Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-12",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-2306-119": {
+    "s-5691-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Adams Memorial-Great American Heroes Act",
+        "quote": "Memorializing Peace Corps Service Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-2317-119": {
+    "s-6088-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "Northern Nevada Economic Development and Conservation Act of 2026",
+        "quote": "Export Controls Modernization Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-20",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-2385-119": {
+    "s-620-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "CREATE AI Act of 2025, as amended",
+        "quote": "Veterinary Services to Improve Public Health in Rural Communities Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     },
-    "hr-255-119": {
+    "s-71-119": {
       "tier0": {
         "source": "billsthisweek",
         "chamber": "house",
-        "quote": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\"., as amended",
+        "quote": "Baby Changing on Board Act",
         "quote_lang": "en",
         "quote_kind": "floor_text",
         "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-08",
-        "covers": "2026-12-14",
+        "url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+        "published": "2026-12-18",
+        "covers": "2026-12-21",
         "covers_label": null,
         "track": "suspension",
         "certainty": "consideration"
       },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "hr-2805-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "PLAN for Broadband Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "hr-3307-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Eastern Mediterranean Gateway Act, as amended",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-08",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "hr-3334-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "USCP Empowerment Act of 2025, as amended",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "hr-4931-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "National Park System Long-Term Lease Investment Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "hr-5584-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "LIFT AI Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "hr-6207-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Chip EQUIP Act, as amended",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "hr-7273-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "NASA Reauthorization Act of 2026, as amended",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-16T06:30:50.355Z",
-      "stale": false
-    },
-    "hr-7613-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "ROTOR Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-16T06:30:50.355Z",
-      "stale": false
-    },
-    "hr-8730-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Connected Vehicle Security Act of 2026",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-17T02:59:28.924Z",
-      "stale": false
-    },
-    "hr-9237-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Major Richard Star Take Care of America’s Veterans Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-16T06:30:50.355Z",
-      "stale": false
-    },
-    "s-1092-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "WIPPES Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-1135-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-1353-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Foreign Intelligence Accountability Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-17T02:59:28.924Z",
-      "stale": false
-    },
-    "s-1510-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Civil Rights Cold Case Records Collection Reauthorization Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-1744-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "PORCUPINE Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-08",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-1759-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Supersonic Aviation Modernization Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-1939-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "BARK Act of 2025",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-2273-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Wyoming Education Trust Modernization Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-2437-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-252-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "GOOD Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-2666-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Foreign Robocall Elimination Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-2933-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\"",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-3175-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "CIPZIP Act of 2025",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-3219-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Albuquerque Indian School Act of 2026",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-09",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-3321-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "FAIR Leave Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-3798-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Safe Access to Cash Act of 2026",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-380-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Rural Obstetrics Readiness Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-11",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-4009-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-08",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-14T05:16:49.568Z",
-      "stale": false
-    },
-    "s-4668-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Protect College Sports Act of 2026",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered pursuant to a rule",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-10",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "rule",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-08T01:53:20.158Z",
-      "stale": false
-    },
-    "s-5985-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "Export Import Bank Reauthorization of 2027",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-16T22:03:35.440Z",
-      "stale": false
-    },
-    "s-6019-119": {
-      "tier0": {
-        "source": "billsthisweek",
-        "chamber": "house",
-        "quote": "James T. Woods Community Safety Act",
-        "quote_lang": "en",
-        "quote_kind": "floor_text",
-        "announcement": "Items that may be considered under suspension of the rules",
-        "url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-        "published": "2026-12-16",
-        "covers": "2026-12-14",
-        "covers_label": null,
-        "track": "suspension",
-        "certainty": "consideration"
-      },
-      "fetched_at": "2026-12-21T01:43:59.427Z",
-      "first_seen": "2026-12-17T02:59:28.924Z",
+      "fetched_at": "2026-12-21T05:25:02.598Z",
+      "first_seen": "2026-12-21T05:25:02.598Z",
       "stale": false
     }
   },
