@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-21T22:02:14.703Z"
+    "generated_at": "2026-12-21T22:18:24.395Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -2913,16 +2913,52 @@
           "updates:+1"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_4b9b1bf5",
+        "generated_at": "2026-12-21T22:18:44.257Z",
+        "as_of_day": "2026-12-21",
+        "text": {
+          "en": "On December 20, 2026, the Senate voted on S. 4784. Cloture on the motion to proceed was rejected by a recorded vote of 56 to 42 (Roll no. 340), with 2 senators not voting. Cloture is the step that ends debate so the chamber can move forward. By party, 51 Republicans and 4 Democrats voted yes. Earlier the same day, Senator Thune moved to reconsider an earlier vote (Record Vote No. 195) on cloture on the motion to proceed, and the Senate agreed to that motion by voice vote. Upon reconsideration, the Senate recorded cloture on the motion to proceed as not invoked. H.R. 8800 is listed as \"Passed one chamber\", and S. 4784 is listed as \"Floor activity\".",
+          "es": "El 20 de diciembre de 2026, el Senado votó sobre el proyecto S. 4784. El cierre del debate (cloture) sobre la moción de proceder fue rechazado por votación nominal de 56 a 42 (votación núm. 340), con 2 senadores sin votar. El cierre del debate es el paso que termina la discusión para que la cámara pueda avanzar. Por partido, 51 republicanos y 4 demócratas votaron a favor. Antes, ese mismo día, el senador Thune presentó una moción para reconsiderar una votación anterior (votación núm. 195) sobre el cierre del debate de la moción de proceder, y el Senado aprobó esa moción por votación de viva voz. Tras la reconsideración, el Senado registró que el cierre del debate sobre la moción de proceder no fue invocado. H.R. 8800 figura como \"Aprobado por una cámara\", y S. 4784 figura como \"Actividad en el pleno\"."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "hr-8800-119": "passed_chamber",
+            "s-4784-119": "floor_vote"
+          },
+          "vehicle_status_keys": {
+            "hr-8800-119": "passed_chamber",
+            "s-4784-119": "floor_activity"
+          },
+          "update_ids": [
+            "u_0e1bf356",
+            "u_70008c75",
+            "u_44d368a1"
+          ],
+          "roll_calls": [
+            "s-119-2-340"
+          ],
+          "roll_calls_on_record": [
+            "h-119-2-277",
+            "h-119-2-278",
+            "s-119-2-195",
+            "s-119-2-340"
+          ],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4784"
+          ]
+        },
+        "changed_because": [
+          "updates:+2"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-20",
-      "count": 2
-    },
-    "summary_refusals": {
-      "count": 1,
-      "day": "2026-12-20",
-      "reason": "es: the English and the Spanish state different numbers — only in the English: none; only in the Spanish: 51"
+      "day": "2026-12-21",
+      "count": 1
     }
   },
   "stock-trading-by-members-of-congress": {
@@ -3228,8 +3264,13 @@
       }
     ],
     "summary_attempts": {
-      "day": "2026-11-29",
+      "day": "2026-12-21",
       "count": 1
+    },
+    "summary_refusals": {
+      "count": 1,
+      "day": "2026-12-21",
+      "reason": "en: absence claim \"no roll call vote\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; es: absence claim \"no muestra ninguna votación\" over a record that is not empty — the grounding holds a vote or action in this window, so \"not…"
     }
   },
   "permitting-reviews-for-energy-and-building-projects": {

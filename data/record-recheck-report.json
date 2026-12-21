@@ -1,6 +1,21 @@
 {
   "schema": 1,
   "rows": {
+    "annual-defense-policy/u_70008c75": {
+      "first_seen": "2026-12-21",
+      "verdict": "would-withdraw",
+      "vehicle": "s-4784-119",
+      "day": "2026-12-20",
+      "stored": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+      "record": [
+        {
+          "day": "2026-12-20",
+          "text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote."
+        }
+      ],
+      "note": "the record no longer holds it; that day it lists",
+      "why": "on no date of the bill's list"
+    },
     "paying-college-athletes/u_46513457": {
       "first_seen": "2026-12-19",
       "verdict": "would-withdraw",
@@ -10,23 +25,23 @@
       "record": [
         {
           "day": "2026-12-17",
-          "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate."
+          "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate. (CR S6629-6630)"
         },
         {
           "day": "2026-12-17",
-          "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate."
+          "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate. (CR S6629)"
         },
         {
           "day": "2026-12-17",
-          "text": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate."
+          "text": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate. (CR S6629)"
         },
         {
           "day": "2026-12-17",
-          "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate."
+          "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate. (CR S6629)"
         },
         {
           "day": "2026-12-17",
-          "text": "Measure laid before Senate by unanimous consent."
+          "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6629-6630)"
         }
       ],
       "note": "the record no longer holds it; that day it lists",
