@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-21T05:26:07.293Z"
+    "generated_at": "2026-12-21T22:02:14.703Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -3004,6 +3004,33 @@
   },
   "event-contracts-on-war-and-assassination": {
     "updates": [
+      {
+        "id": "u_c516f426",
+        "class": "scheduled",
+        "vehicle": "s-4035-119",
+        "day": "2026-12-21",
+        "occurred_at": "2026-12-21",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-21T22:02:14.703Z",
+        "text": {
+          "en": "Congress scheduled S. 4035, the Death Bets Act, for consideration on December 21, 2026.",
+          "es": "El Congreso programó S. 4035, la Ley de Apuestas sobre Muerte, para votación el 21 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "tier0_feed",
+          "refs": [
+            "https://www.congress.gov/rss/house-floor-today.xml",
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
+          ]
+        },
+        "record": {
+          "action_text": "S.4035 — DEATH BETS Act (12/21/2026)",
+          "action_code": null,
+          "action_type": "House Floor Today",
+          "source_system": "Congress.gov house-floor-today RSS"
+        },
+        "ai": true
+      },
       {
         "id": "u_a3273fad",
         "class": "scheduled",
