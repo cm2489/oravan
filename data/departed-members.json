@@ -132,6 +132,19 @@
     "left_file": "2026-11-13"
   },
   {
+    "bioguide": "H001104",
+    "name": "Jon Husted",
+    "first": "Jon",
+    "last": "Husted",
+    "type": "sen",
+    "state": "OH",
+    "district": null,
+    "party": "Republican",
+    "served_until": "2026-12-15",
+    "served_until_source": null,
+    "left_file": "2026-12-21"
+  },
+  {
     "bioguide": "L000578",
     "name": "Doug LaMalfa",
     "first": "Doug",
