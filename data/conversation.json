@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-22T03:41:32.311Z",
+    "fetched_at": "2026-12-22T03:53:24.680Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-22T03:41:32.311Z"
+        "checked_at": "2026-12-22T03:53:24.680Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-20",
         "week_label": "Most-Viewed Bills - Week of December 20, 2026",
         "entries": 9,
-        "checked_at": "2026-12-22T03:41:32.311Z"
+        "checked_at": "2026-12-22T03:53:24.680Z"
       },
       "leans": {
         "center": {
@@ -2534,6 +2534,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "democratandchronicle.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUNzUzVDR2tnSXp2ckNhRDI4Y2g1RFg1d2xFYy1yRWlKbXVGTG9DRjJMSjdwRlFkZ1E0OW40QUxQSDgwOHUyNHp0Q0d1NDIxRnlOWkRmUkZISnBGYXhvcnFMRFNtX19kTjlTZFRtc1Y2YnhzUVd3aFZDSmpTU2M2NXJWUUNHV0lBYzctRDk1SXJHVS1LRUxMYjJEUFB1dmltQWlLRklB?oc=5"
+        },
+        {
           "domain": "westsidecurrent.com",
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
@@ -2796,6 +2802,18 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "newsobserver.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0k3aXZ4RFdraXdZZUhBcmdvTnh3bUl4bl9XbzlmS1k3M0pLdHZVVlRrLXgwVnlLcWZqU2Fzc0Fmc1BXRVBEa1Y5WV94a1RNX0xFZWozMjlNMTFfZ3VBMFg4bHM0SV8xbTlMQnFUb0M2XzJjaklZN3RuSmhPR0Y3Y9IBgAFBVV95cUxOZGJldGd3WW9kMkg3Tm01cnA4WDJEX2NSb1F1WWpLZ1oxeWFodThCcE1FcXItN1BSMkN2MGdiU2xleVFCaWV1MzdVSV9aVkRqdms2Z0pWSTJFWnROeXpCOFN2VGFyQWRycTRkWDVjZWY1N3VEUGdLZm0zQkxSa0xTSw?oc=5"
+        },
+        {
+          "domain": "sports.yahoo.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVVBSVJDaVZNR29PMG9BRzFhcEVXcGNqd3BOUmVZaFVyR21kbE82cG4xRnJ1TllwNGwzLV90NloxZzdpUEhnQnhsTmd1WkpFd2taUjhxNC1qWVlkVFJqZkp5bEs2VGJRZ20wX3ZQX25PSGpPZDlRQTk0cXhMOEhNczEwOTRuWDhoWElXVHJ2QU1VYUtPenVLUHZHWURmWnlnc09MV1RTaUVfOU44TUo2VDJKbHFsS2JzaThLN2M1T3NiYU9JdnJyZUFrVVZ1bzdwRXhUbUpZN2M5dFJNU2pMU1lQQUJTSUJramJRbC1Qdjg?oc=5"
+        },
+        {
           "domain": "wcax.com",
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
@@ -2932,18 +2950,6 @@
           "firstSeen": "2026-12-20",
           "lastSeen": "2026-12-20",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0RhNFdzRXI3b3hfaEVTeGFYQy1PNjhfNlg4T1NfRVVUeUk1T1lkdGVyY09GcWNETDNEUnVNYkZ3Q3pJOXdQcDM4X00zN3BKaE9KU1Y0S09SbTBFR081eFc2WW00N2Q4MkgwLURkWWxUN2ptc09FZHVyVTltbWZvT1lYMzZ6b2psZ0EwZFp4ODQwYmYxOV8xbzh6U3JmMjQ0bDhVRk5JaUFlaUtkYkw4a0dn?oc=5"
-        },
-        {
-          "domain": "crainsdetroit.com",
-          "firstSeen": "2026-12-20",
-          "lastSeen": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0d4WlBPR0JEWnRkeElqdmRQeWw0WW80X3FycUNEamZkaE9XTkktcHQyRWd3SnhrREwxNTA3OEJ5dnExWGpGN2ExUTRIdlo2akVHbFdDRVMxOERTQjFZYXF6Sk41aFIzYzU3bVNubXMzelZLb2N2UWNqSm5yZEwtZWtSZTY1ODZz?oc=5"
-        },
-        {
-          "domain": "dallassportsjournal.com",
-          "firstSeen": "2026-12-20",
-          "lastSeen": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGhaR3RxY211QzB6bHJhU1NoMGZyeE5EcFowcGh3enRyYjBEb3lUTjVSUm81OS01RVVYTEJrSXhUVlNab0x2ZFdTRFpjT2VvZlRiTGsxT0EzbGlsSjR2QlBVYUpKVDctX3BhZnlseUh4dFZkQnF0enMyQnN5eGZPaXpTcTA5dw?oc=5"
         }
       ],
       "mostViewed": {
