@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-21T22:18:24.395Z"
+    "generated_at": "2026-12-22T11:29:15.830Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -3041,29 +3041,29 @@
   "event-contracts-on-war-and-assassination": {
     "updates": [
       {
-        "id": "u_c516f426",
-        "class": "scheduled",
+        "id": "u_7054cff8",
+        "class": "floor_action",
         "vehicle": "s-4035-119",
         "day": "2026-12-21",
         "occurred_at": "2026-12-21",
         "occurred_precision": "day",
-        "recorded_at": "2026-12-21T22:02:14.703Z",
+        "recorded_at": "2026-12-22T11:29:15.830Z",
         "text": {
-          "en": "Congress scheduled S. 4035, the Death Bets Act, for consideration on December 21, 2026.",
-          "es": "El Congreso programó S. 4035, la Ley de Apuestas sobre Muerte, para votación el 21 de diciembre de 2026."
+          "en": "The House passed S. 4035 on December 21, 2026, by voice vote under suspension of the rules.",
+          "es": "La Cámara de Representantes aprobó S. 4035 el 21 de diciembre de 2026 por votación de viva voz bajo suspensión de las reglas."
         },
         "source": {
-          "kind": "tier0_feed",
+          "kind": "congress_actions",
           "refs": [
-            "https://www.congress.gov/rss/house-floor-today.xml",
             "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
           ]
         },
         "record": {
-          "action_text": "S.4035 — DEATH BETS Act (12/21/2026)",
-          "action_code": null,
-          "action_type": "House Floor Today",
-          "source_system": "Congress.gov house-floor-today RSS"
+          "action_text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+          "action_code": "8000",
+          "action_type": "Floor",
+          "source_system": "Library of Congress",
+          "day_position": 3
         },
         "ai": true
       },
