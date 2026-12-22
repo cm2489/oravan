@@ -73,8 +73,8 @@
       "review_by": "2027-01-03",
       "vehicles": {
         "s-4668-119": {
-          "fingerprint": "recordStep|||2026-12-20",
-          "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
+          "fingerprint": "recordStep|||2026-12-21",
+          "text": "Message on Senate action sent to the House."
         }
       }
     },
@@ -108,8 +108,8 @@
       "review_by": "2026-12-24",
       "vehicles": {
         "s-4035-119": {
-          "fingerprint": "heldAtDesk|house||2026-11-20",
-          "text": "Held at the desk."
+          "fingerprint": "recordStep|||2026-12-21",
+          "text": "Motion to reconsider laid on the table Agreed to without objection."
         }
       }
     },
