@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-22T20:15:21.770Z",
+    "fetched_at": "2026-12-22T20:57:43.004Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-22T20:15:21.770Z"
+        "checked_at": "2026-12-22T20:57:43.004Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-20",
         "week_label": "Most-Viewed Bills - Week of December 20, 2026",
         "entries": 9,
-        "checked_at": "2026-12-22T20:15:21.770Z"
+        "checked_at": "2026-12-22T20:57:43.004Z"
       },
       "leans": {
         "center": {
@@ -3375,6 +3375,13 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMy1EbTl1ZUNxZ3V4OFdybGdtaU9YbVFWUm41ZmlCRDM5TG1STXJsQUg1SGp6RnlaaUU1ak50Q29oaUJUeTFsQW5pT0dIRHhScFlyOXh3NmRKdnFlenRQY0ZKbHdfbFVZdEUzMmZNR1N6TkVnWmpiY3JlOXFmaXY3ZFpVNnFrMEdTbEpoem9TcnVVQjE1czZISFhCV25ZQVhLb1RRT3BGTXZVWWhjM1kyVFhwUEZkdnhRa043UQ?oc=5"
         },
         {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaHZrYk04MkttY0Q5LVZlcWJrSHhDcTliZUFVVmhndjRjVkpvTGFIcHBKZ2ZnQXdJRU5rSmIyb2Z3UlpxTkpSSEx2TmZlQVZaWFEtVjlnQVZxUHRqbVNSbkpfVGt2YWd2OGhPZjRsaHPSAXZBVV95cUxPa0dVcFljR1RXc3B0UTAzeUxZTGNta2h5N19JQzMySlV1MGx2UkdHaTRYUlJTN1dZYzNUNW9vSzZMX2NjaFc0Slk1VUY2UFlGb1poVU5ydzZGdnZYREJfaTJSdmE4R1lWRng3clRTcE1paDhKeEhR?oc=5"
+        },
+        {
           "domain": "latimes.com",
           "lean": "left",
           "firstSeen": "2026-12-22",
@@ -3527,6 +3534,12 @@
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb2JVbjl4MTd2QmV3bVV4YzZLekpBa0Q0TFhoQTJTYjlQNTUtSjNsQy1COW1Qd1hzV3lpM2swM21Zd2pEN2IyQ2F0bF9uMWRZYldnNWhSUzJrVkdDSlBJbWEyWDNROTR1R3g0REM5MEUxUGN6eTJiMGRrY3NVZl91QkwtS2d1UzJjUm9VNksxV3R3ZklnbzVFNjJ1SXc0cS1VZWxaZzVNbXdPbl9CdGhpSmRwQnd5VVoyVUxjdWc4ZjU5dXZGZVpTaHFpeVpkOEV3T2x4ZA?oc=5"
+        },
+        {
+          "domain": "witn.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXRjSjNwMHc4NDhWeWVwMlNLUkRmU29Jbi02RVd4OGJoVUxnSEk2UGp6bHBzQ3hRLXpRc0tvX2tDTlJfam1JNXQ2Vy0tYWM1Rm1iSFFYSzdMVmp5ZmhERE9MQU1vb3RlRVM0N1BaVjFwYzJPaFAxcG14VldUX3VDS0p5OTl3SVBsRE5FSXVJQVpXbkg4TEtDT0VJMjNnQ2pEX2hqZV9n0gG6AUFVX3lxTFBiZktBcjJEWFBiakRYWHlSYnRxOUxmT0FEOGlhelFGWnhHSmo2N2x4Tk1EaDlCUUYzempWcXpkb0oyOFFHOTUzQUhMN0IwcU9TQ0V5UW1WWmxoN2UwVWwxeF9ET1pDeUFfRFB6UFF3eTh3WHZHOTVNcHRSRV81dFltZlJoX29SbEltUEdGWURFNElHa2VYUU52SHF4V0YwQlMta3VfSmI3QkFBSnRhY09RVFQtdXdXbG9Qdw?oc=5"
         },
         {
           "domain": "wlfi.com",
