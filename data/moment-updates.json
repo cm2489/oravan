@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-22T11:29:15.830Z"
+    "generated_at": "2026-12-22T20:46:00.567Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -3261,16 +3261,41 @@
           "reanchor:8d"
         ],
         "model": "record-only"
+      },
+      {
+        "id": "s_f159a3fc",
+        "generated_at": "2026-12-22T20:46:18.653Z",
+        "as_of_day": "2026-12-22",
+        "text": {
+          "en": "On December 21, 2026, the House passed S. 4035, the DEATH BETS Act, by voice vote, on a motion to suspend the rules and pass the bill. The bill had been scheduled on December 18, 2026. S. 4035 now stands as \"Passed both chambers.\"",
+          "es": "El 21 de diciembre de 2026, la Cámara de Representantes aprobó el S. 4035, la ley DEATH BETS, por votación a viva voz, mediante una moción para suspender las reglas y aprobar el proyecto. El proyecto había sido programado el 18 de diciembre de 2026. El S. 4035 figura ahora como \"Aprobado por ambas cámaras\"."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4035-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "s-4035-119": "passed_both"
+          },
+          "update_ids": [
+            "u_7054cff8",
+            "u_a3273fad"
+          ],
+          "roll_calls": [],
+          "roll_calls_on_record": [],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
+          ]
+        },
+        "changed_because": [
+          "updates:+2"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "count": 1
-    },
-    "summary_refusals": {
-      "count": 1,
-      "day": "2026-12-21",
-      "reason": "en: absence claim \"no roll call vote\" over a record that is not empty — the grounding holds a vote or action in this window, so \"nothing happened\" is false; es: absence claim \"no muestra ninguna votación\" over a record that is not empty — the grounding holds a vote or action in this window, so \"not…"
     }
   },
   "permitting-reviews-for-energy-and-building-projects": {
