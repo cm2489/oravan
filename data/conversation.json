@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-22T11:27:35.379Z",
+    "fetched_at": "2026-12-22T19:14:35.776Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-22T11:27:35.379Z"
+        "checked_at": "2026-12-22T19:14:35.776Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-20",
         "week_label": "Most-Viewed Bills - Week of December 20, 2026",
         "entries": 9,
-        "checked_at": "2026-12-22T11:27:35.379Z"
+        "checked_at": "2026-12-22T19:14:35.776Z"
       },
       "leans": {
         "center": {
@@ -309,6 +309,13 @@
     "hr-11244-119": {
       "outlets7d": [
         {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-22",
+          "url": "https://thehill.com/policy/defense/6297228-house-republicans-congress-recess-ndaa/"
+        },
+        {
           "domain": "cbsnews.com",
           "lean": "left",
           "firstSeen": "2026-12-21",
@@ -328,13 +335,6 @@
           "firstSeen": "2026-12-20",
           "lastSeen": "2026-12-20",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5"
-        },
-        {
-          "domain": "thehill.com",
-          "lean": "center",
-          "firstSeen": "2026-12-14",
-          "lastSeen": "2026-12-20",
-          "url": "https://thehill.com/homenews/senate/6293189-five-democrats-vote-gop-ndaa/"
         },
         {
           "domain": "bloomberg.com",
@@ -1057,6 +1057,18 @@
       ],
       "mostViewed": null
     },
+    "hr-2493-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "nativenewsonline.net",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQTdsbnBVYnhYM0pEVjhMS0hseFIwUmFiZzItS2xkaUlVbXhHNlVseDdHR29TNnhEbGR6bFg2ajAzcl9DR0FSV3laYmdkUzNxdGxSQ3dlZ2k0QjM5Q2Z2ZTg3ZzdnVGF6aFl3Ri1kdmQ3UTd2OVJLZ0ZWUUIzdXZPaHIyM3hYSzlkcFhmSDU0LTNqU0xyVUd6VzFKNTZzOUR0MTc4NEpTNnE5OFVJMzcxdUVwc2F1NzJQMEw4ZVdBLXdGbFZhZTl5V2U3R1djclBCU2FvSU5POA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-2709-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1198,6 +1210,19 @@
       ],
       "mostViewed": null
     },
+    "hr-4849-119": {
+      "outlets7d": [
+        {
+          "domain": "reason.com",
+          "lean": "right",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://reason.com/2026/12/22/child-care-subsidies-for-all/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "hr-4911-119": {
       "outlets7d": [
         {
@@ -1307,6 +1332,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "aldailynews.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU16S1pkNGxKRHQyNXQ3NGpjZ3hhN2pXdjltX0F0bVVOb3FpQWVxS3A0aThYd3E1X1lFYXRnNWJVYkRIblpUcVdxbVR6WWpIWjE4UGExdG9xakpJMmlnTlIxajNZS29qeFNFMXN5ajFhNEk5X1NYN2lkbWt0dHM0ck1ZOUYxVy1IVHBLWlJyRXE5V1J4eXp5MDV0ZFM?oc=5"
+        },
+        {
           "domain": "al.com",
           "firstSeen": "2026-12-19",
           "lastSeen": "2026-12-19",
@@ -1362,6 +1393,13 @@
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+        },
+        {
+          "domain": "wsj.com",
+          "lean": "center",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0REX1AyNWNPUDlCUzJYNU5TTm1wZ1VWWTIxaWpNeVB6R1NTWUF3WUNaTExXek9TeTVvZDBySVpMejBscXZPQTEwa1dNb3ZhYXBoT1QtVTJXendvRTZrY0o4aTc1NnY5d04tWXZQNXpaLTR1V1lJN0tHeEFKdUdQNA?oc=5"
         },
         {
           "domain": "nytimes.com",
@@ -1454,6 +1492,18 @@
           "firstSeen": "2026-12-15",
           "lastSeen": "2026-12-15",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wWEVHaFN2enhoR1Y0aWVfc3RIRnM5OEp6N29sS2FHRkFLZ3IxQ1hUeW9kdjRycFVRTEVvYmFXU2txRGpLMWdCUU5BZkhlQXRmZ29tNzJNU3lfWW9RR2ltU3NPOUhocjNxQzFab3Z5Mjc1bGY0?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-6832-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "packagingdive.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUl9ZVkZELVNBcnkzM0p1aVlLRzBJcUV2bl95UGF0aEpVZzNMVS1VdVl4ZHB0ZEdrNGlJUjVxNW5LTEFKOUt3TC1ZWkVFbG0tMGwtcXd2VTAwaXNDYUxkMXUxQWo4X3l5VWNobHpDcXIzUWlMMTNUOFgxUFJiMDdEVWd1ejVsSm1TM1Rv?oc=5"
         }
       ],
       "mostViewed": null
@@ -1806,6 +1856,19 @@
         "lastSeen": "2026-12-22",
         "lastWeek": "2026-12-20"
       }
+    },
+    "hr-8581-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
     },
     "hr-8658-119": {
       "outlets7d": [],
@@ -2516,6 +2579,13 @@
     "s-4035-119": {
       "outlets7d": [
         {
+          "domain": "bbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qTXMzODEyWFlTZk9yV1YtV0lTWmNuXzBCXzBYTEltLW8wZmFnUC05VWhZeGMweXdIeW9TdlY5bUtkZFgtQnlfQ2JsMnhOOWdxS2I5NkhNLW5TcTQ?oc=5"
+        },
+        {
           "domain": "cnbc.com",
           "lean": "center",
           "firstSeen": "2026-12-21",
@@ -2646,6 +2716,24 @@
       ],
       "mostViewed": null
     },
+    "s-432-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "combatantisemitism.org",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcHRPTEpCaVNfcEdYeTZDYm9EQkFlQWNWcFQ0TnF5WDVtcTJQMUxOUTdURUNmXzlzbEcxaDV5cFEtTFdET1JHRm5nWUlOVk5Zdm1CaG9XdUZZalRPSjlPcE5rOWZ5azJHamg4a0ZzU2h0Q0FWUzJyTWJjR0twME9sRENieXg0Mnp6Q2R0VWZ6TXotNDM3NzVncWZjY1FrNnBHdzA0T085QmI1eDk2dnRuQlgxNEpTU1dkcG96OEFib1UwTGxraFZoTG5VRjRXUEc5THFpRWgwMUhHRUgxR24yOVRhZGxTMHJnbkRoelhwcEg4XzZlaldqdDZoaVVvel93Q0d5UVFTOVFhS2RXM1d3?oc=5"
+        },
+        {
+          "domain": "nny360.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObmtZTUpISlp0WXE0QmZuS1FSOXpYVW5pUUlKZnJhdG1EQzdsMl9Sc3kzUnkxTF9FUEFhU1BsYkw1d2xOd0lDWDJ3RFZwNmU1TmdCdEpJU1lJblNGR0ZrWlRCMXNCZUQ4TVRyVkdSR1Q3LVMxRjF6WTJaazE5N1FLa0U1NkUtV1czVTBHUE5TWlVKWTF5ZzVrNHQzbjJRT0RBMUVHVjJ0aGVGQllmQVNUcXdNWmJlcUlGSkt0eHVKQlFvTFB4RVhXSFVpWDdsRmNhajRsdUNFUnM5TXFjRmNNX3U2djRRbVdaN1BvZ2NsQTNqNWIzWjhiaWpzTDRiQUNXVUxYQ2w2RTlodVV3TFpxRnBuYw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-4460-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -2684,6 +2772,13 @@
     },
     "s-4668-119": {
       "outlets7d": [
+        {
+          "domain": "reason.com",
+          "lean": "right",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://reason.com/2026/12/22/does-the-passage-of-the-protect-college-sports-act-mark-the-end-of-the-chaotic-sports-era/"
+        },
         {
           "domain": "apnews.com",
           "lean": "center",
@@ -2838,6 +2933,12 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0k3aXZ4RFdraXdZZUhBcmdvTnh3bUl4bl9XbzlmS1k3M0pLdHZVVlRrLXgwVnlLcWZqU2Fzc0Fmc1BXRVBEa1Y5WV94a1RNX0xFZWozMjlNMTFfZ3VBMFg4bHM0SV8xbTlMQnFUb0M2XzJjaklZN3RuSmhPR0Y3Y9IBgAFBVV95cUxOZGJldGd3WW9kMkg3Tm01cnA4WDJEX2NSb1F1WWpLZ1oxeWFodThCcE1FcXItN1BSMkN2MGdiU2xleVFCaWV1MzdVSV9aVkRqdms2Z0pWSTJFWnROeXpCOFN2VGFyQWRycTRkWDVjZWY1N3VEUGdLZm0zQkxSa0xTSw?oc=5"
         },
         {
+          "domain": "spectrumnews1.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ0JaaDBIM2dhSkZNNEY1eXZNZTdiSXBaTl9JSVNjZXh0cmJnWWRES2xEOVJ0R0UzRDRqZlAzc1ZBNVpkY3ExUUtQN3pYdWJadmZFQWtPTUhQaHZQNUZHT2I4aDM2a25Ub0xmQWttRHRDZ2paRUhyU2JmdEtBMFc1WU9VVE5MUlIwRGI5OUFadXZwQlhkR0k4enZ2ZkRkdlk?oc=5"
+        },
+        {
           "domain": "sports.yahoo.com",
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
@@ -2962,12 +3063,6 @@
           "firstSeen": "2026-12-20",
           "lastSeen": "2026-12-20",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNXFDUzgzb0JSckRiTFhyLVZIUDk1SVNyNUZielFGRE4zZy05ekxNcUZRbGV2aVlOanNDUE5qQzI1RVZmc3Z5bnZZeWdPckdCZGRHWTk2THotTlZqOGppeEhSeUVQeXNsa0dpUDlhaDR5YWtCZTEtb0JRUkFxTHpQN3lua0FXTG43N0c4TVlyNzZwRnFBM3pLbWxNemJ5WTI1T3pESXBpX0YxVk0?oc=5"
-        },
-        {
-          "domain": "aa.com.tr",
-          "firstSeen": "2026-12-20",
-          "lastSeen": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHBGbE1qamdLeGlPWC0zWUhlYVN5NXVCYjBRc3Zod1dvb1htS3pKTGp0cEZKYjVkWmFyNVBsdjZXSGFKVzVIOFRCejNMQjItVkhaQlR0U2FjX2pSNzhVTUJWR1RGMW15TGNDRDJrRGtPNF9Oa1dwTHVBNlB1c0xwbW9hZzFnclRmc3J4bVpiQWd2VmZDWlE?oc=5"
         }
       ],
       "mostViewed": {
@@ -3029,10 +3124,46 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEFwMDdKbGRnTjUzUndwLUFfWjFhMzVibmNWRE8xMHRYR09mMDQ1UERFaEwwcnNCem1vTElXNDJmLUlKTHFwLTEta3Z6TU15Y3N6bFlXQWlfYXpzT0ZCdmJnV1lYX0tIajVrNEN2YldZV2xjR3V3WWFSTlRadFJrWU5DdEFEaFNsOTl5c21R?oc=5"
         },
         {
+          "domain": "latintimes.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2dKMHlmNG52QlVVdkVNck1TSE5teVU2Smg2TTV6cTFCdUlIRmpYZXE4M3YxZi1XWG41WnZpYXdJNHpJQnV5enlDRjdJLXVlWmhWZEF1UjZLXy14VXlHMHFxTXRrZ2gtZ2t5TXl2Vy1taUdJUDFzQnROSnBGVktvZU9QdjFiR2FR?oc=5"
+        },
+        {
           "domain": "legis1.com",
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-21",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15X0FXMmlmVGdPSzRCR0pRMTBUTlM4S0JlSmt6SndrSjRxOTBlOTRXOWluQ1ZBTVZHQ0NPQXJWTHc4em9QMVJXMGw3d2h3ZDAtWlpFNkpsSGNNNGdKc2g5eXhoLVFiMTJMQTViTVVXRWZVTHlDbzFN?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-4802-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "islandfreepress.org",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVI4Z0lVM2xTZ3ViOVp5eTVWTDJYVmlXWkhfdXlCbGNaTzB3Q29FZ2hyWjRLbFR3ZlZRRnk1RVljd2U5eDZaV2xWQjc3MEFfR1NNb1djckJjbkNlalBFeDhHa3F3UTdoMXhpMGZROUZxMm5BN0ktamhHLVN3aGJ0U2stUjNTYTVfSUY0UWYzWGlzTFRFRTNSbU9FZnd2enYwREJmT05NZE9oZTNrZ0o4Z2NnaFpWWmhnQkFmdGo2ZFU1YVVieXZMTXZDazJJMW1DZmRr?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-4949-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "americanagnetwork.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFVoclB6NWV6ZzdNVDJHMGlUZGZyYUNZdzE3Zi1tUS1tSHhWLTdNWmpEQW9KOGhNSjJzWnU3TUVvR0o0Y3JoRWl5R2NwZy1Vb2t6RmV3MEZ0c2ZRejRkeWM0R2dNMTBCXzAzeHMtTUJ2UFhhMi1IOENVWHdCLXFldk1BUm9PVm1iNEVYV0pTbjJySG1Gc2FNNWk4NGswWUJUbUFLUVVYQQ?oc=5"
+        },
+        {
+          "domain": "workboat.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd0JpRWNuOXBfTHZTV3MzZkNpNVo4MTZkclFab09PajQxWVpwRi0zRlZzNFBCaFRhSldaOEpndkMtMG5TSXViTXRid2sxVE41OFdkRURaVWxnRFBibnhJalFNamRPY0xwRnlZT09QeXJfTjI2eVkxVXVpdm5CMjJwYkNSRHNyZw?oc=5"
         }
       ],
       "mostViewed": null
@@ -3168,6 +3299,20 @@
     "s-6088-119": {
       "outlets7d": [
         {
+          "domain": "businessinsider.com",
+          "lean": "center",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjdaYWFNcHNNT3FnVmRFUl85WWl5MDFkTVNLankxdEJmMzE0N2N0X3p0RW1EVWhVZnYzZURQaHR2bEJzRDlXNFo4M3VEeUYzTnI2eE5aTzRrOV9BT0hMSjYwSjhsYk5KZVhUVUFRQVRsRGcxMENtMm9xZzFFWjlpLW5idDRFQTBOMnVFRElUdVEteHRkLVE?oc=5"
+        },
+        {
+          "domain": "cbsnews.com",
+          "lean": "left",
+          "firstSeen": "2026-12-21",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMy1EbTl1ZUNxZ3V4OFdybGdtaU9YbVFWUm41ZmlCRDM5TG1STXJsQUg1SGp6RnlaaUU1ak50Q29oaUJUeTFsQW5pT0dIRHhScFlyOXh3NmRKdnFlenRQY0ZKbHdfbFVZdEUzMmZNR1N6TkVnWmpiY3JlOXFmaXY3ZFpVNnFrMEdTbEpoem9TcnVVQjE1czZISFhCV25ZQVhLb1RRT3BGTXZVWWhjM1kyVFhwUEZkdnhRa043UQ?oc=5"
+        },
+        {
           "domain": "nytimes.com",
           "lean": "left",
           "firstSeen": "2026-12-22",
@@ -3196,13 +3341,6 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5"
         },
         {
-          "domain": "cbsnews.com",
-          "lean": "left",
-          "firstSeen": "2026-12-21",
-          "lastSeen": "2026-12-21",
-          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
-        },
-        {
           "domain": "nbcnews.com",
           "lean": "left",
           "firstSeen": "2026-12-21",
@@ -3219,6 +3357,18 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "barrons.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5"
+        },
+        {
+          "domain": "centraloregondaily.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSDFwWGREOXhYV2psV2JKTFdQWXRxWS1YQjV2MnhCSVhaODVqOVc2bVFzUzhwVjlOMzMzSWpOd05ycUV6X3otNV9DMDQ5Nm5SYzViaW02NGhPSGJ0YVUxT2xXRm5BTDM1WW1MZW5PMS13RWZoSG9CTE82VGh5TWRuSTE0SXdwNWtGRjE4SVZRSlVGRVRUREFPbmtmanlyTnN2RHlZcUFjWjBGMTBuTHdTX1ZTdU85eTNsMFh2M3k1NDNlUWpiRjFodnM2Ql9RTnBvVjR1ejVjUjhXTW13RkFieWw3Ykx3ZUNuZG5mdTN1YXZ5UQ?oc=5"
+        },
+        {
           "domain": "chartmill.com",
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
@@ -3229,6 +3379,12 @@
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFFfTW1mLTZhVkdOcHBuQkg2R2ZuQm56ZDFtY0ljRm5IRUhScnozYTNmeWRVb3JhOTBlMTlaWGRHMW80c0lRX3hVX2xyWXl6bVZ0bHVkSzRiNU9IRm1vSnFmSmY5R3QweHc2VUJqYkRqWXpuRmMyQm9uQWhHX2Uwb29vTll4TjZUVjcyN1VZODBOaUF0Y1d5TlJkUlc?oc=5"
+        },
+        {
+          "domain": "france24.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0xpa0ZMSUVpdDdRNk1sQS1MZ3JjdlU1dlZ4WjNicEhyeHIxMkE0dWhhU1YyV1ZqeVJVM05Wc0VIaTdtTzJYU0pNZ1d0YU93X1RtQm93cEpTSml4TGJoaXBsQzZoZm92UTRzTnNkcTdEOC1la3g1a2VMZlI1NnBQc3VCUXl4NWdVZGtHUndieXIzME9La2k3Q3JyTzF3VkQxWVVzYVlHR1ZfV3huakpjV0NtSQ?oc=5"
         },
         {
           "domain": "news.sky.com",
@@ -3265,6 +3421,12 @@
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jVDllTUhGMlViSHVMbUNNY0gzYU5lVGZ2X085U1hrbU4xQmpyYkpqM3ByM2s2T0dHTkFyUzY1RUxNUGFVU0lEbFBRNWNrZXotQl8tLXl2V3lyck1vaWdaTmlIOA?oc=5"
+        },
+        {
+          "domain": "yahoo.com",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON091TDFnMldIZFJiNndMUmN1M0VpUzRvMTl1eU1yNGZFZWlTMmhiVlRMaWtoSUM2MFp5RC1XYTBCaVM0YkhpamhqaTVSemFGUkF4TEdXazJSc2R2VTUxWGVZUGE4eElTa3hrRGc0a1AySzFRbUJRblcxWU1lQlMxaWYwZDNfa1FMQXlOYno0UndsRkNWcGdObkNB?oc=5"
         },
         {
           "domain": "ms.now",
@@ -3332,6 +3494,19 @@
           "firstSeen": "2026-12-16",
           "lastSeen": "2026-12-16",
           "url": "https://thehill.com/homenews/senate/6283501-senate-faces-tight-legislative-deadline/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "sjres-185-119": {
+      "outlets7d": [
+        {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
         }
       ],
       "unratedOutlets7d": [],
