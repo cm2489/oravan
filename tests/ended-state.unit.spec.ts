@@ -428,7 +428,14 @@ test('item 5: the MCP envelope says ended, offers no act_url, scores 0, and keep
     expect(active.total_matches).toBe(0);
     const all = mcp.searchBills({ limit: 50 }, 'en');
     expect(all.results.every((r) => r.urgency_score === 0)).toBe(true);
-    expect(all.results.some((r) => r.decision_state === 'ended')).toBe(true);
+    // With every score 0 the order is last action only, so the first 50 can
+    // all be bills both chambers passed (pending the president's decision,
+    // never ended) - as at the end of a session (2026-12-23). Read the ended
+    // value from a filter that does not depend on order: every committee
+    // bill of the ended Congress says ended.
+    const inCommittee = mcp.searchBills({ status: 'committee', limit: 50 }, 'en');
+    expect(inCommittee.results.length).toBeGreaterThan(0);
+    expect(inCommittee.results.every((r) => r.decision_state === 'ended')).toBe(true);
   });
   // The control: today the same committee bill is pending with an act_url.
   const committee = getAllBills().find((b) => b.status === 'committee' && b.ai_headline)!;
