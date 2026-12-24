@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-24T02:31:25.449Z",
+    "fetched_at": "2026-12-24T03:04:18.411Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-24T02:31:25.449Z"
+        "checked_at": "2026-12-24T03:04:18.411Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-20",
         "week_label": "Most-Viewed Bills - Week of December 20, 2026",
         "entries": 9,
-        "checked_at": "2026-12-24T02:31:25.449Z"
+        "checked_at": "2026-12-24T03:04:18.411Z"
       },
       "leans": {
         "center": {
@@ -3042,7 +3042,7 @@
           "domain": "newsweek.com",
           "lean": "left",
           "firstSeen": "2026-12-23",
-          "lastSeen": "2026-12-23",
+          "lastSeen": "2026-12-24",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0ltYzljQXZQbG8tNVRtQjJaRlZZMmFDZkk5aWp2MkxTQ3A3bTZfRzhILXVkYzN3c1pPLW5JRTQ5T1ZJVDFxM0FGby1BYzhYdzBxLVB2S3NheDBPYXJuY1hqS3NWOGFCWjc5X0lPVUdlWnUzSmN0NUtaNFFiUnBjb3JUQVptR0VZZ1JBNWZLbkpIVElFMUhaamN2YktsZi1RQm5TVzBCUklnYUU?oc=5"
         },
         {
@@ -3131,6 +3131,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "washingtonsun.com",
+          "firstSeen": "2026-12-24",
+          "lastSeen": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHRDdlo3VFNTUUxCZ1FKSndTSXpkeVY4NjJGMzZLT1JQY1RxRS03Z1pvYm5FRGF1X0UtdDhjMFZtNTBXejd5MzlIR1p4LXJUNzZRNTZSazR1UnJuRHIxYzJpa3lSazFMZUEtdE92MmNVRGdPRTRoOVBPZHpIOHdlSlB2bmJJUkczdS1lbzVHbnhNOHo5OTEybGFhR3Y3TGMxanpCSEFnemNhbktQODdZUEtHWU1YWW8?oc=5"
+        },
         {
           "domain": "yahoo.com",
           "firstSeen": "2026-12-24",
@@ -3274,12 +3280,6 @@
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0xpa0ZMSUVpdDdRNk1sQS1MZ3JjdlU1dlZ4WjNicEhyeHIxMkE0dWhhU1YyV1ZqeVJVM05Wc0VIaTdtTzJYU0pNZ1d0YU93X1RtQm93cEpTSml4TGJoaXBsQzZoZm92UTRzTnNkcTdEOC1la3g1a2VMZlI1NnBQc3VCUXl4NWdVZGtHUndieXIzME9La2k3Q3JyTzF3VkQxWVVzYVlHR1ZfV3huakpjV0NtSQ?oc=5"
-        },
-        {
-          "domain": "modernghana.com",
-          "firstSeen": "2026-12-22",
-          "lastSeen": "2026-12-22",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YdXpaRGxVMHlfaTc5NFhZTUNUMU1jcndQZzJMSlp2blZ1V3hRYWhPQnpMM3NiTTlPZl9CVnZhS2JCOWZqMUlJSG5iM2tzUm8tN2xzaldDeUM4bmE3ZzI40gFcQVVfeXFMTjlTeVFQbTRYcUhRci1laGR0cW9rX1dRVWFraUZpMUxWMkVnZXNVLVZMRFk3S0hER3hHT19XUFp5X3JWTF9Hc0pCd0hfTTdzXzFMX0cwZEdJMktNSjQ?oc=5"
         }
       ],
       "mostViewed": null
