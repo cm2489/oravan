@@ -4,7 +4,8 @@
     "note": "Big Questions status lines as last flagged by scripts/moment-watch.mjs --mode=status. Deleting it re-baselines (no status diff, review dates re-flagged)."
   },
   "pastReview": [
-    "government-funding-deadline"
+    "government-funding-deadline",
+    "stock-trading-by-members-of-congress"
   ],
   "questions": {
     "iran-war-powers": {
@@ -108,8 +109,8 @@
       "review_by": "2026-12-24",
       "vehicles": {
         "s-4035-119": {
-          "fingerprint": "recordStep|||2026-12-21",
-          "text": "Motion to reconsider laid on the table Agreed to without objection."
+          "fingerprint": "presented|||2026-12-22",
+          "text": "Presented to President."
         }
       }
     },
