@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-24T10:11:37.350Z"
+    "generated_at": "2026-12-24T20:10:03.766Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -3318,10 +3318,41 @@
           "updates:+2"
         ],
         "model": "claude-sonnet-5-5"
+      },
+      {
+        "id": "s_2eece03d",
+        "generated_at": "2026-12-24T20:10:22.678Z",
+        "as_of_day": "2026-12-24",
+        "text": {
+          "en": "The House passed S. 4035, the DEATH BETS Act, by voice vote on December 21, 2026, on a motion to suspend the rules and pass the bill. The bill was presented to the president on December 22, 2026. It had been scheduled for House action on December 18, 2026.",
+          "es": "La Cámara de Representantes aprobó el S. 4035, la ley DEATH BETS Act, por votación a viva voz el 21 de diciembre de 2026, mediante una moción para suspender las reglas y aprobar el proyecto. El proyecto fue presentado al presidente el 22 de diciembre de 2026. Había sido programado para la acción de la Cámara el 18 de diciembre de 2026."
+        },
+        "grounded_in": {
+          "vehicle_statuses": {
+            "s-4035-119": "passed_chamber"
+          },
+          "vehicle_status_keys": {
+            "s-4035-119": "passed_both"
+          },
+          "update_ids": [
+            "u_f044c34a",
+            "u_7054cff8",
+            "u_a3273fad"
+          ],
+          "roll_calls": [],
+          "roll_calls_on_record": [],
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
+          ]
+        },
+        "changed_because": [
+          "updates:+1"
+        ],
+        "model": "claude-sonnet-5-5"
       }
     ],
     "summary_attempts": {
-      "day": "2026-12-22",
+      "day": "2026-12-24",
       "count": 1
     }
   },
