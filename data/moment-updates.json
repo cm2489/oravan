@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": 1,
-    "generated_at": "2026-12-22T20:46:00.567Z"
+    "generated_at": "2026-12-24T10:11:37.350Z"
   },
   "government-funding-deadline": {
     "updates": [
@@ -3040,6 +3040,33 @@
   },
   "event-contracts-on-war-and-assassination": {
     "updates": [
+      {
+        "id": "u_f044c34a",
+        "class": "floor_action",
+        "vehicle": "s-4035-119",
+        "day": "2026-12-22",
+        "occurred_at": "2026-12-22",
+        "occurred_precision": "day",
+        "recorded_at": "2026-12-24T10:11:37.350Z",
+        "text": {
+          "en": "S. 4035 was presented to the president on December 22, 2026.",
+          "es": "S. 4035 fue presentado al presidente el 22 de diciembre de 2026."
+        },
+        "source": {
+          "kind": "congress_actions",
+          "refs": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
+          ]
+        },
+        "record": {
+          "action_text": "Presented to President.",
+          "action_code": "E20000",
+          "action_type": "Floor",
+          "source_system": "House floor actions",
+          "day_position": 1
+        },
+        "ai": true
+      },
       {
         "id": "u_7054cff8",
         "class": "floor_action",
