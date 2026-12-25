@@ -4,7 +4,10 @@
     "note": "Big Questions status lines as last flagged by scripts/moment-watch.mjs --mode=status. Deleting it re-baselines (no status diff, review dates re-flagged)."
   },
   "pastReview": [
+    "event-contracts-on-war-and-assassination",
+    "franchisor-joint-employer-standard",
     "government-funding-deadline",
+    "permitting-reviews-for-energy-and-building-projects",
     "stock-trading-by-members-of-congress"
   ],
   "questions": {
