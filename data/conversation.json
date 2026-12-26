@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-26T09:47:37.863Z",
+    "fetched_at": "2026-12-26T16:18:50.004Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-26T09:47:37.863Z"
+        "checked_at": "2026-12-26T16:18:50.004Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-20",
         "week_label": "Most-Viewed Bills - Week of December 20, 2026",
         "entries": 9,
-        "checked_at": "2026-12-26T09:47:37.863Z"
+        "checked_at": "2026-12-26T16:18:50.004Z"
       },
       "leans": {
         "center": {
@@ -1032,6 +1032,12 @@
           "firstSeen": "2026-12-26",
           "lastSeen": "2026-12-26",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVG5BQkplWlJjU3VsRUxTSEFSOThZNGJuZ3RYQnEyNlBsODNkUG9UQXI4ci1NQzAxNGNsbHZNdkdpYmR4ZV85Z2V5OGE0b2NPV1RHY0ZqU0ZUSzV6Sjhrck1kMzcyU0lvTl9EeG1YRUFfNXg0WEI5Q05tYWx5WGhhSnVFVGFkX01RMU16dFdiZUtiWXU0T0ozY2gxd2sxRjlHajlWSmo2V0YteTFLUjlIMDA3YkdCVGJTbVczck0tNlV4cGxTTUE3LU15UmpKSGt3X05F?oc=5"
+        },
+        {
+          "domain": "floridapolitics.com",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3NlbUhhMU5NMmR0NWVaX0VKTVVMSGZTRDIxMlV2cFAtZE92TnU1aUlodTQ0T2c5a2FiR2tUcXU4Q0ZQeGZJNlB1Y1RNVHJJREFocDhDak16b2taU0p3M2YwSGt5RDBVSnA2U2RfSC1zX085ZG9KMnIxRWRpc1N6a1pDQjJEZnA1dmFNVWdfZkltMm1BcFBUM2xvc0I2YlJKbWUxSTdmeVZRdThmQ1R1ZDg5aHNIVEI1T2wtNGM2clBWdndjRllVVE1NZU9MZFJ4V0tybHQ4YVZSNTJh?oc=5"
         }
       ],
       "mostViewed": null
@@ -1328,7 +1334,14 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "diplomacyandlaw.com",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UEZmdjY4NG9meGxUUGdlcmpZbWJxWVlMVkVwUXZDWEwyRFpZWkdlYXB0N0pPWDRtbFdiSWQ3cklhQnBsazhVbFVEWVRtcmY5MjRqOEVnSkxkdnRlR2JaZGs5dw?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-6509-119": {
@@ -1403,6 +1416,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "kfgo.com",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zU0RUY1BVU3F6eFZfcTdLaFFYM2hDS1BmeExMRV96NFhhWDBtODkxY3A4OHRhOHNYZHVFcTFlb2owT0p3MTZYNzFDWVA?oc=5"
+        },
+        {
           "domain": "kxxv.com",
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
@@ -1468,6 +1487,12 @@
     "hr-7567-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "iowacapitaldispatch.com",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnZ1V0lJejBzUi1LcThjWUlLaGxQelhBSnJ1YjlyaGE3RDVTRGE4MzZLV3Y4cEhlYTMwSUtNXzhRQjNRSUhTUXc4RGhkNEtvREFjNjl4d1I4MFlmclkxbDgzdDN4M0tFNjdoaVd2VzItNlBlVU9FYjBSTXBzQnNJNGpDSGhoTVNLWlJjV1d5M0VDTE5VUlJESWFqRWJkNFZfMUtuelk0b1YyVHJuSkxjdmVfVkRhTFpzTzFNa2VvNm4wUQ?oc=5"
+        },
         {
           "domain": "thecourier.com",
           "firstSeen": "2026-12-26",
@@ -2192,6 +2217,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "thestar.com.my",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRmVIOV92WnZQVTJnZDFPN2p1YVBsaHN6SGNtNEdkTVBNNXJ6N1U4UHlKX1JTYWpISmUzTU5pZ09Na1p3WDhlNHFNaTNlNVVuWU51MTVUQ080YkNEdWNtZ0pXSEFITllySXJsOHFscXpRdVBBM1ZvMGhDbTFacEE1TzBoeW90TEFydFdLc3NIazVFLTE2VVpxaGtNOWxjTVUxLXl6TVNfQ1kxU1pBNGcxR1l2enB1TXlmR3FxVFJKZV83Nzd0bGZjbDVZNlpJdw?oc=5"
+        },
         {
           "domain": "cnet.com",
           "firstSeen": "2026-12-24",
@@ -3057,6 +3088,12 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQam1fSnh3LXJJRDBEZU1fVTFhZWk1N1FuVVBGTHU2U1paZTRId0dQdVFCazZKNmkxN0FoV2M0aXVISk5pY3B1ZGRsVWV2LUx2SEROZEJFNGk2SGxJMUtDaDVHV0ZQc1hGVFdLS1ZmQlBqazVMMk13LW5HWlY2dW9Db2ln?oc=5"
         },
         {
+          "domain": "nacionale.com",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGtFdDQ2c2tNczVhM193NkpZTEZIY3kyTDRCQm9IWG1xLXAzRmJQTGpzSjA2NmhoQlJxZzNVanNoWEo4ZUNOdC1CQjBmRjZWbVpPTWYtUXFJd1hqTUxsZzRRWkUxYWVBd05OM3NNSDU1RjhaYVdaaGRVYTQweEoxbDNvM2xWbWhMMWdhLTVoOGMxUk9feUNOOWp1Tm5SeXROdlUxd3ZCbVZfX3d5ZmpPSjA5X1hubDA?oc=5"
+        },
+        {
           "domain": "shiftdelete.net",
           "firstSeen": "2026-12-26",
           "lastSeen": "2026-12-26",
@@ -3187,12 +3224,6 @@
           "firstSeen": "2026-12-24",
           "lastSeen": "2026-12-24",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSlJOTl9xM0VxcWdVcHRQN21DSV9XZmhHOG9SdTVfU3dnYnpqX0NOVmlVUWYxQ1A4YTRHVkcyNVBRVTd4VVpJa29oV0JSclNBUDBHdGZuaGNkYTlqVmNRMHEwOC1VcjRxVVFhNTVxc2czbE9XRzJmVDd5NWtRODBheXhjUVN5ejZpR19WVDdEWXJqWl81aTdTY1pNS29KV3d4bXJ5aFN1RQ?oc=5"
-        },
-        {
-          "domain": "modernghana.com",
-          "firstSeen": "2026-12-24",
-          "lastSeen": "2026-12-24",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JbWI3anYyalo1SURWSDRvV0dtUXkzTDJOb0FJWDZJSGt2ZTRJZ2lEdEhnS28zSFZZdDZaTVphbms2THUtQkNJV3lUNC1LdmNWem9KVVY4OE1Idy1jVW9B0gFcQVVfeXFMT3VDcFk1SDUxMms5LXQzNlh0d2NMOENjcUpET3VNS1VmdXhhQjdnd2d1NkdZLXk0d05KWkhXRFdBcmFDS21oSHAyX0M0NDJ4X0szVXRsZ1RKR0szUWM?oc=5"
         }
       ],
       "mostViewed": null
@@ -3232,6 +3263,19 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkNrOGN2MGo2WEF0bV9hZWc1RG5pNmNHZXNPRkhTYUlQT1hUSzVKeWt6ZTJna3ZBTWR1amFZV2wxSENicnMydlAtRVhGNlFnUHVDUEhIV08wNnBRZ251NHdpdlg1VExoSng5OGtXZVdvcVByazkwUEwweHFWaGlub0F1cGh1V0g3N1BF?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "sjres-124-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "sjres-185-119": {
