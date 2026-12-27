@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-27T18:38:05.616Z",
+    "fetched_at": "2026-12-27T19:41:24.899Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-27T18:38:05.616Z"
+        "checked_at": "2026-12-27T19:41:24.899Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-20",
         "week_label": "Most-Viewed Bills - Week of December 20, 2026",
         "entries": 9,
-        "checked_at": "2026-12-27T18:38:05.616Z"
+        "checked_at": "2026-12-27T19:41:24.899Z"
       },
       "leans": {
         "center": {
@@ -1303,10 +1303,22 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "21alivenews.com",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM3dYbHIwTXRzejJGVkJERUI0a09YMFpkRUJ5ZmxNd0RMU0NYS0JUX0dMUmZ4d1FRZlBBX1hnN1JUMXNTVGd5TFJzZVZOOVdaemhJZjNnQ3dfUEluV1FNdHpFRDQ3R2dDMEdnQ1JpalRkZjQtY1RXVHc2NGZNOE8xVUZEWDc1RUhmZ00wZGFacWg2WkFxN3E1dGRKU1RPT3RpYkxB?oc=5"
+        },
+        {
           "domain": "daytondailynews.com",
           "firstSeen": "2026-12-27",
           "lastSeen": "2026-12-27",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLU1GZnh2di1WLUxuUW91aXIyMXV3LUs4eV9rTGhmSUdscklzTDNQdlVOTWVhM2ppZFR1TGVaZGhkYld1Uy10Tzlzb05lUF90VThKMHBhRXZ0Q1BjRkQ3TGxLenU3NEJGZm84TnVFdjhvUjBnZmltc2poOUw1SFZzMU1uel9QMlV1Z1I1SWlSTGpnX3FP?oc=5"
+        },
+        {
+          "domain": "kiowacountypress.net",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFd0cmdtSkpITXgzZ20xLUI5TXNtX3hkbzh5TFI1R2h5eFVZRlBTMTg4cXMyNzBQSDZQX1A1NmtLeFl2UC04WFV0ajlyb3piR2QwWGEyNEhvUm02bGZXZG1RekxtVXNfSVlpMnNzQVJDR3hmbV95TlVWRXdWY1c5U0J4b1BDeGVmcy1qYXNUQU52Q19fMzd2aThMZFdvZGV4dkg4Ng?oc=5"
         },
         {
           "domain": "iowacapitaldispatch.com",
