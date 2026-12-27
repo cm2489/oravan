@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-27T07:06:57.190Z",
+    "fetched_at": "2026-12-27T14:30:45.247Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-27T07:06:57.190Z"
+        "checked_at": "2026-12-27T14:30:45.247Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-20",
         "week_label": "Most-Viewed Bills - Week of December 20, 2026",
         "entries": 9,
-        "checked_at": "2026-12-27T07:06:57.190Z"
+        "checked_at": "2026-12-27T14:30:45.247Z"
       },
       "leans": {
         "center": {
@@ -881,6 +881,18 @@
       ],
       "mostViewed": null
     },
+    "hr-5853-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "windowsforum.com",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM1hoNWVTVDBQUWJFM25yVFU3clFDdEFtVGpsbHV5NEtEbzFZbVU0eDBieGVfMmJNN3laM0VodEp3UUFxSXo1WmZxMm9vdGhzWU5WOGdUaFhtRklobVl1M3g1LTVSQVk3ZHpwYVNMZ2YxYkkyVjRyNU5VdTNSWjJfdkdkM1lNNkhXd1lTcVRqdnJSSXlnb3IxTEFCVEJWY0dFb1YzX2h6Qjl3OVY3a3EzUzI4MA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-5929-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1291,6 +1303,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "daytondailynews.com",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLU1GZnh2di1WLUxuUW91aXIyMXV3LUs4eV9rTGhmSUdscklzTDNQdlVOTWVhM2ppZFR1TGVaZGhkYld1Uy10Tzlzb05lUF90VThKMHBhRXZ0Q1BjRkQ3TGxLenU3NEJGZm84TnVFdjhvUjBnZmltc2poOUw1SFZzMU1uel9QMlV1Z1I1SWlSTGpnX3FP?oc=5"
+        },
+        {
           "domain": "iowacapitaldispatch.com",
           "firstSeen": "2026-12-26",
           "lastSeen": "2026-12-26",
@@ -1473,6 +1491,18 @@
         "lastSeen": "2026-12-20",
         "lastWeek": "2026-12-13"
       }
+    },
+    "hr-9089-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "aol.com",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN3VJY1J4NzE3Rm1wZlNFbGRIelNxbGxsYldoOGllWUhFYnJWQVo1LV81YkhIbHdIYW83ZTVOaFg4M0xoUTdKZ1JIRndjUjBjYVFWMXdCbWFZYS1PN3dRRTg2cDA4cktNeHFYVUdmc25QazA2eXo1MTJlT2NiLXIzMjFaM0pQQQ?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-9237-119": {
       "outlets7d": [],
@@ -1875,6 +1905,19 @@
           "firstSeen": "2026-12-21",
           "lastSeen": "2026-12-21",
           "url": "https://thehill.com/homenews/senate/senate-mark-zandi-donald-trump-eeoc/"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "s-3752-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://thehill.com/homenews/senate/6301705-senate-save-act-failure/"
         }
       ],
       "unratedOutlets7d": [],
@@ -3021,6 +3064,18 @@
       ],
       "mostViewed": null
     },
+    "sconres-40-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "newsinfo.inquirer.net",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd3NuOHVTZl9IVXVkdGpQUG16SHN6Uld5RTBKeGhFV1JDRGVsVHRMWG1NZjRNUnVxcUs3X3V4MUVQTUhfbVBPSGkwczY2eFJ1SWp2R2ZXd3M2ck50Y0p4SVBGTVJHWUZiS0JSTkFoSVdkOG5nYXFIWHZqMllVUzF2TGNUaV9SYUtIb3ZaNTNRZng3TWw0SnBjUGZJRHZXY0puNjlVaFp1eGNvUdIBrwFBVV95cUxPa050TWx4WFItMm5aRC1lNlJ6Y21mMFlvYmpQLW9FeFpVRnhLNlFkNjFDMmJMbkRsRW11OG5fSUdyMjlWSlJvS09hZ0tmcExXd1ZvZll1MmpvZDZQTXFyVlpFWUhtcTJmcGRhenduMkJ6UUQxd2Iyc2RtY2hKdmJHa2ZEWXJ5cENETkMzU3ozQVBlTkJ1c2ZKYk4xblhzZ1ZzNWdyMTBDMWNoRXMtNHhj?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "sjres-124-119": {
       "outlets7d": [
         {
@@ -3031,6 +3086,13 @@
           "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
         },
         {
+          "domain": "newsmax.com",
+          "lean": "right",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUzVZYkx2ekg0RTVISENTTjUzeEcxNmhxZkFZN0FNTW8za3NyYzN0MUxZZDJrUUcxdTd3dlM5cWQ4RUlqZUZuMWphM2NHSGpuUE5IOEd2SWFlN1JaSzNndVJHclBjeG9Nb28yclRkd3hvd2xETFd6M05DLUdVajl0UU4wZUxvWWFuV2NB?oc=5"
+        },
+        {
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-26",
@@ -3038,7 +3100,14 @@
           "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "openthemagazine.com",
+          "firstSeen": "2026-12-27",
+          "lastSeen": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzZlM3RHN0tzcHVvRFpObmpZOHFmUG5YYTFnOXlzMVF5RlZ3NC1hamxPdndlcm9EV0VpcE5KTExzSVYzdUZtM1RYblhjM3FLNzRicnJaMXpycXJiemhidi1YLW5WTC1hTXV0cDlSSWpQTEtwNjZ5RXV3RDlMc0wwdVNHekxlUzhOalRJNzdzQmZacWEwbUVQbGNuQWd0RDd0WmRObFJXTHkyMjB1Y3dGVUQ3UlhuTXJGY3lQOWRn?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "sjres-185-119": {
