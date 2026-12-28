@@ -182,8 +182,17 @@ function writeTempFile(content) {
   return file;
 }
 
+/**
+ * Node's default maxBuffer is 1 MiB. `gh issue view 81 --json comments`
+ * returns every digest comment ever posted (~12 KB each, one a day), and on
+ * 2026-12-27 that passed 1 MiB: the run crashed with `spawnSync gh ENOBUFS`
+ * after opening a spike issue and before posting the day's digest or
+ * rewriting #242. 64 MiB matches scripts/pipeline-health.mjs's run().
+ */
+const GH_MAX_BUFFER = 64 * 1024 * 1024;
+
 function gh(args) {
-  return execFileSync('gh', args, { encoding: 'utf8' });
+  return execFileSync('gh', args, { encoding: 'utf8', maxBuffer: GH_MAX_BUFFER });
 }
 
 /**
