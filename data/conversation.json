@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-28T06:08:36.245Z",
+    "fetched_at": "2026-12-28T17:41:57.129Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-28T06:08:36.245Z"
+        "checked_at": "2026-12-28T17:41:57.129Z"
       },
       "most_viewed": {
         "status": "ok",
-        "week": "2026-12-20",
-        "week_label": "Most-Viewed Bills - Week of December 20, 2026",
-        "entries": 9,
-        "checked_at": "2026-12-28T06:08:36.245Z"
+        "week": "2026-12-27",
+        "week_label": "Most-Viewed Bills - Week of December 27, 2026",
+        "entries": 10,
+        "checked_at": "2026-12-28T17:41:57.129Z"
       },
       "leans": {
         "center": {
@@ -333,10 +333,20 @@
         }
       ],
       "mostViewed": {
-        "weeksOnList": 1,
-        "lastRank": 9,
+        "weeksOnList": 2,
+        "lastRank": 8,
         "lastSeen": "2026-12-28",
-        "lastWeek": "2026-12-20"
+        "lastWeek": "2026-12-27"
+      }
+    },
+    "hr-11321-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [],
+      "mostViewed": {
+        "weeksOnList": 1,
+        "lastRank": 6,
+        "lastSeen": "2026-12-28",
+        "lastWeek": "2026-12-27"
       }
     },
     "hr-1403-119": {
@@ -361,6 +371,18 @@
         "lastSeen": "2026-12-28",
         "lastWeek": "2026-12-20"
       }
+    },
+    "hr-1612-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "kvom.com",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udjUwTG5WVzZ0R2NVWm80OVJwX3pvTGNPZEJmb1JQUU42S1d3dEtYYjMtYzU2V1VtRWdUQTZDV0w2TzZXaEFYUjQwMXFwTmlvV01sQ2hmZzI4T2V4dVYyRUtGV0VVVUM5THM2WEhPZkdzaDkx?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-1628-119": {
       "outlets7d": [],
@@ -640,20 +662,20 @@
       "outlets7d": [],
       "unratedOutlets7d": [],
       "mostViewed": {
-        "weeksOnList": 3,
-        "lastRank": 8,
-        "lastSeen": "2026-12-20",
-        "lastWeek": "2026-12-13"
+        "weeksOnList": 1,
+        "lastRank": 10,
+        "lastSeen": "2026-12-28",
+        "lastWeek": "2026-12-27"
       }
     },
     "hr-4405-119": {
       "outlets7d": [],
       "unratedOutlets7d": [],
       "mostViewed": {
-        "weeksOnList": 1,
-        "lastRank": 6,
+        "weeksOnList": 2,
+        "lastRank": 9,
         "lastSeen": "2026-12-28",
-        "lastWeek": "2026-12-20"
+        "lastWeek": "2026-12-27"
       }
     },
     "hr-4849-119": {
@@ -685,10 +707,10 @@
       "outlets7d": [],
       "unratedOutlets7d": [],
       "mostViewed": {
-        "weeksOnList": 2,
-        "lastRank": 8,
-        "lastSeen": "2026-12-13",
-        "lastWeek": "2026-12-06"
+        "weeksOnList": 1,
+        "lastRank": 7,
+        "lastSeen": "2026-12-28",
+        "lastWeek": "2026-12-27"
       }
     },
     "hr-5458-119": {
@@ -882,6 +904,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "unn.ua",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVlQzTGhBVVBUSldvcHRlcE5fUjBIcHpaQWJVMWhDUnZUbUlZQzBuXzZGd0V1UWZzVFRCSDRfVHdXc2RvOEhTVUIzSkZ3X2ZiTlVkNk1OZmdKSnBfb0J3b2pydEZnaHVhbEk0eTkxSTdFbGtJR3gtWmVPOHdDTlVCNWIwWHRZVkNCVTBNWkh3OW5MZDjSAZIBQVVfeXFMTV9yWnV3elpnMFptRmZfS09vQ3JTMzg0ek83TTUyQTRNQmlpV0t1OWhyQy1xUHcxZDVBVTZMc21GR0NzT1kwbjhmbTVhSG5KeHEwRzZOYUVSS2ZWVXNWeHROZS1LV0V5WV9lZmZKSnZZaGZNX281U1IzRTEwaFF5T0ZRbjJCRF9zSDVOTmtQbDllWEE?oc=5"
+        },
+        {
           "domain": "gasiantimes.com",
           "firstSeen": "2026-12-27",
           "lastSeen": "2026-12-27",
@@ -1024,12 +1052,6 @@
           "firstSeen": "2026-12-24",
           "lastSeen": "2026-12-24",
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQ1EzZldZYzdORkxpNlRaZUtuTzVOREpCZ0UxUHZpc2pJU2NSSm9tenBLTHJGZW51Yi1QSTZRUkVmekMyYkFWZDI2NlRUV1g2SWRoQVNOM29Hcms2bnhhZjg0OFY2SnB6bHlURVZwQzhKa3dHZUFITnBqYTFHMTBJNDFfVV82djgyY2IxMVBrM2s5RlJ2Y2g4MHpwUVpuS0JPaWRyS1luanNWODRRc3hZZ2UtQ0RZcjVfRHQ1TjB6Umtac08waFp2ZmdMWmM0V1RQOG4xZUpYcUhtY2VJZnZrckdpOXMtTnFUQjFFN1BZLUJ0aTBmenNxWGI4YktQYWRGOWhoeTBYUWI1ME5EUGp2a1dOQQ?oc=5"
-        },
-        {
-          "domain": "kezi.com",
-          "firstSeen": "2026-12-24",
-          "lastSeen": "2026-12-24",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZkdtVkxvSjdEUlNfaTBVcDNONTVHcWl1XzZxdFV1RF9mdHpsNV91aGxFeEJaeWpHWF9HOXBiVktoMnMwMm1xcFl4TmVmaVdXcW1MUWdpOTlWWndnUVFyV2tIeE84LVBtRkpwVDhobWRDcS05UVVuc0gwSlJwN3ZvYlJHQXhPTy0tQlI3dXRRdGpUMHF3RVA0cFAtd3dlU3ZtT2h4U1kxRVVsVmNhS0ZybE4waDRlWTkzMHhabC10TmNIMUxUWnpnVlh4NkNOY1l5ZkR5aXlKd01MWk1fT0V6Z3pR?oc=5"
         }
       ],
       "mostViewed": null
@@ -1058,10 +1080,10 @@
       "outlets7d": [],
       "unratedOutlets7d": [],
       "mostViewed": {
-        "weeksOnList": 20,
+        "weeksOnList": 21,
         "lastRank": 5,
         "lastSeen": "2026-12-28",
-        "lastWeek": "2026-12-20"
+        "lastWeek": "2026-12-27"
       }
     },
     "hr-6685-119": {
@@ -1171,6 +1193,12 @@
           "firstSeen": "2026-12-28",
           "lastSeen": "2026-12-28",
           "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSno2bFlLd3BHblpZMXIyV0lPWGQ3NW9td3MwSkdocHBVT1h1ZE1yM3RYOVR4OG1Mc0lBVmxmOWpRNkRtVXVfNXMwU2NPczZiRzNjREg1NERueWs5WDh3SFg0V2RHWTJaSk5KUGJsSGd5eWxYSm1uRFB2LUQtLUpDT001RFZEUG1XQUsyU191M01xYU4tOU4tUlh2REpRT05iM3FtUURJOXhrS0pERkdIdUdEdTQ4aEw4RWV5cUlDNTJXWnVFUk9fSnJfTjFOZEtXTEJFS1JfU21XWXVNY25kQng1RVRGS0U4MVA0anZtd3JFN09pRUF5SnNoUHVOU3NKekc5U3FMbkVSbFNTXzd5aldsUzVfbDJ6SF9VSnJR?oc=5"
+        },
+        {
+          "domain": "wpkyonline.com",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWDF0TWpJN0piQWNaRXZYaHdWNjBxS010LXVORk1vNTZoeU9OMmNaYUNuekRPWGpsSmllOTlESTlKT0lfajM0N2IyaWZBWFRqNWtpeGRPQ2hJNERvYkgwTzlYYlZ6SWZNUjVTN1NVSi1UalJJX3lsVDlGYzF1aDBxb0lpbC1NcE51VXhmX3hjT2d2NVgtR05FT25adzFDOWpDS1RodE96eEFNMEJHc2Fz?oc=5"
         },
         {
           "domain": "21alivenews.com",
@@ -1406,10 +1434,10 @@
       "outlets7d": [],
       "unratedOutlets7d": [],
       "mostViewed": {
-        "weeksOnList": 6,
+        "weeksOnList": 7,
         "lastRank": 3,
         "lastSeen": "2026-12-28",
-        "lastWeek": "2026-12-20"
+        "lastWeek": "2026-12-27"
       }
     },
     "hr-9250-119": {
@@ -1440,10 +1468,10 @@
       "outlets7d": [],
       "unratedOutlets7d": [],
       "mostViewed": {
-        "weeksOnList": 1,
-        "lastRank": 1,
+        "weeksOnList": 2,
+        "lastRank": 4,
         "lastSeen": "2026-12-28",
-        "lastWeek": "2026-12-20"
+        "lastWeek": "2026-12-27"
       }
     },
     "hr-979-119": {
@@ -2083,6 +2111,18 @@
       ],
       "mostViewed": null
     },
+    "s-4189-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "washingtonsun.com",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IejU2d1lHWm9tQzRqRjdjTHhfOXFfZERJUU50d2c3anFpUzN1OTlFNmFyMF9DTG96c2dJSFJFUTc3cVZybnpldmYxVFZFTmtDakQxSTN1XzZNLUlCbVdzN3dPbXpBQWFYMmlxVl9vR2hhQlJTcjRj?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-432-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -2186,6 +2226,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "thefulcrum.us",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40YUw3MGVlV3I2OXJINjNTM0p3d3BUcVhTdzhDOV9JY09YTHVlcUhqQm1md2VHQXFueTBFdGlZTkhzalNFWEU3NzlkRXhFN0d6Zlltem1mUkxyTThCbk9CbWZZSVpEUWlkblp1NVp0SnVWajBsTmhLaQ?oc=5"
+        },
         {
           "domain": "detroitnews.com",
           "firstSeen": "2026-12-27",
@@ -2329,23 +2375,24 @@
           "firstSeen": "2026-12-21",
           "lastSeen": "2026-12-21",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVXMxZkI1Q2hFVTRKQm9yQXU5SG1rZzNSZkR0dFBNRlh0azZZXzJoZlV6bVdGajFRRG5KRmpTWFlyTm4tMnUzZUFtM01BXzdTenE1N1BSdlJTNVQ0QUd3QWVXbDkzWV9OWE0tSU9HbWJZMlRPRDFkV3VpbXctSEhYUVhMMXhCVEN1Z0dJN3ljbjhUakRLUzRoTHN6UC1GTkc2cW53aldvVEs4dnI3dkhhYnNXaWJneDU0OWwyUGpJZml5cDEweGRxcC1keC1HQW1EbHFXQ0pwLWV3SG1IYlg0?oc=5"
-        },
-        {
-          "domain": "heraldnet.com",
-          "firstSeen": "2026-12-21",
-          "lastSeen": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWk9aa0FxZU1rQ0pQdjFaendabDFzVXlzVUZWV1c0TDh6TGw5OU5UajRKTWhIVE1DM0JmSEQ4ZVFnSGc0dHV3cm5ocUhSTnIxUDM4U3lIUFVHWVJ4VjZubFZkQ2w3OVZ5RFZ6d3RZN3lqMUpEQlMyWEstOUxrTFh5TUxKa1NjUjQ?oc=5"
         }
       ],
       "mostViewed": {
-        "weeksOnList": 2,
-        "lastRank": 4,
+        "weeksOnList": 3,
+        "lastRank": 2,
         "lastSeen": "2026-12-28",
-        "lastWeek": "2026-12-20"
+        "lastWeek": "2026-12-27"
       }
     },
     "s-4709-119": {
       "outlets7d": [
+        {
+          "domain": "cnbc.com",
+          "lean": "center",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
         {
           "domain": "reuters.com",
           "lean": "center",
@@ -2362,6 +2409,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "dig.watch",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pYU54bm5ic3kzRzRtNEZfS1BzTGhjY3VMbHYza295a3ZRN2RvRHNTNzNrN3AzeUZBT0hSRUFwSTh4ZG9wd1VLbDBJUUEyN0Z1MjhVVTh6QnpaTlJKc3JSN2dKMGpLYWo2cWtiRFlhd18wT0Fj?oc=5"
+        },
         {
           "domain": "signalscv.com",
           "firstSeen": "2026-12-23",
@@ -2565,6 +2618,19 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHdteHRvUWdLME55dklYVzM3SDhkNzk0VkRiYUJIWl9MSC1majByRnU2SU9TYk55RE44NEthbHJMLXFPLUcxVl9uMlpGU0N4bVc3WElnRjhmS21BbjFQZnNsRXcwNVVvTGhMeU5CU1FtS2l6NXZ3VW9jZEVvaS11U1VsWEJ4NTZLUDFvdW5xRlRSOXRNYXBhTVg4SDRZZFpDOHBGZ1JB?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "s-5848-119": {
+      "outlets7d": [
+        {
+          "domain": "npr.org",
+          "lean": "center",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "s-6088-119": {
@@ -2848,7 +2914,12 @@
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc196aHRnS0xkTm9oaGtBVWNVU1R5OGRONTcteXI3ZG5xMlMtTkNOVXNSanotYVlXckh3dG9JNE5CTE5ONm9ncjhDMXJLUm1wTHFTUnJUMTdCczF6cEdEMWtKYXpmWXJ4Y25XM1hKcG1HVmNUc3h1bGU2TTJWWFdkX054U1ZpelB2cE82eDJrYkljbFFIQTVqdTlETkhGbEhLdWIzU2RUdXBvZ0FjbkZHYnBRX0VaakQ0WkhoaDJWOGNILXAyMml1SU5RNEJwcHZ1RDFGQWRESHNRX2dkR0lZc0pSMGhBbS05?oc=5"
         }
       ],
-      "mostViewed": null
+      "mostViewed": {
+        "weeksOnList": 1,
+        "lastRank": 1,
+        "lastSeen": "2026-12-28",
+        "lastWeek": "2026-12-27"
+      }
     },
     "s-613-119": {
       "outlets7d": [],
@@ -2897,18 +2968,18 @@
           "url": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba/"
         },
         {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-28",
+          "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
+        },
+        {
           "domain": "newsmax.com",
           "lean": "right",
           "firstSeen": "2026-12-27",
           "lastSeen": "2026-12-27",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUzVZYkx2ekg0RTVISENTTjUzeEcxNmhxZkFZN0FNTW8za3NyYzN0MUxZZDJrUUcxdTd3dlM5cWQ4RUlqZUZuMWphM2NHSGpuUE5IOEd2SWFlN1JaSzNndVJHclBjeG9Nb28yclRkd3hvd2xETFd6M05DLUdVajl0UU4wZUxvWWFuV2NB?oc=5"
-        },
-        {
-          "domain": "thehill.com",
-          "lean": "center",
-          "firstSeen": "2026-12-26",
-          "lastSeen": "2026-12-26",
-          "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/"
         }
       ],
       "unratedOutlets7d": [
