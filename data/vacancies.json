@@ -1,5 +1,15 @@
 [
   {
+    "state": "CA",
+    "district": 34,
+    "since": "2026-12-28"
+  },
+  {
+    "state": "CO",
+    "district": 4,
+    "since": "2026-12-28"
+  },
+  {
     "state": "FL",
     "district": 20,
     "since": "2026-07-05"

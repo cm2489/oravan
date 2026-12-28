@@ -13,6 +13,19 @@
     "left_file": "2026-12-07"
   },
   {
+    "bioguide": "B000825",
+    "name": "Lauren Boebert",
+    "first": "Lauren",
+    "last": "Boebert",
+    "type": "rep",
+    "state": "CO",
+    "district": 4,
+    "party": "Republican",
+    "served_until": "2026-12-21",
+    "served_until_source": null,
+    "left_file": "2026-12-28"
+  },
+  {
     "bioguide": "C001078",
     "name": "Gerald E. Connolly",
     "first": "Gerald",
@@ -79,6 +92,19 @@
       "read": "2026-11-13"
     },
     "left_file": "2026-11-13"
+  },
+  {
+    "bioguide": "G000585",
+    "name": "Jimmy Gomez",
+    "first": "Jimmy",
+    "last": "Gomez",
+    "type": "rep",
+    "state": "CA",
+    "district": 34,
+    "party": "Democrat",
+    "served_until": "2026-12-03",
+    "served_until_source": null,
+    "left_file": "2026-12-28"
   },
   {
     "bioguide": "G000590",
