@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-29T21:00:20.408Z",
+    "fetched_at": "2026-12-29T21:54:35.957Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-29T21:00:20.408Z"
+        "checked_at": "2026-12-29T21:54:35.957Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-29T21:00:20.408Z"
+        "checked_at": "2026-12-29T21:54:35.957Z"
       },
       "leans": {
         "center": {
@@ -168,7 +168,14 @@
           "url": "https://www.foxnews.com/politics/dem-senator-unveils-supreme-court-overhaul-could-force-3-conservative-justices-off-bench"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "prescottenews.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRm5YeW1lYU55U1p0enVHLXVUUm05NldTbXBhMXNHUlZYSFc0WFdxMUhuRmpHMEtPbV9BWnNfaHd1TTJPcV9TU0JBLUFLaFl5ZkhXekYtQXkwQVVYcFpueFNCcDFzZHE2eEdyTHc1Y0thNUdrNGNpamVkdU9TaWN1NFMxa2xXYzNmZ0pEWWtfVWJ3VjZ3T0RsY2IwektVLU5NRUc5aS03WjU5NDVBM3ZENkFITHZEaWxBcnE3bGR0WUlnOUE?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "hr-1056-119": {
@@ -1101,6 +1108,18 @@
       ],
       "mostViewed": null
     },
+    "hr-7004-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "blavity.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZktzb0tPR1g3UDlXdzdUSEVtSW8yLTJsdE45VEVEWmhqMm5VMVVmS1ZMOTUweFZoZ0VmOVRmeGx6OTNfR28zWnlNZWJYLTdyODRqZ1FWRWRaeEJkVUNOZXF2b0NEUGNhc2d0Si05Y2V3UTREX1NqRXZMXzdTVjNfOGx3UVBJRFROdHFCUG1rTmVDUQ?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-7148-119": {
       "outlets7d": [
         {
@@ -1979,6 +1998,18 @@
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObmtZTUpISlp0WXE0QmZuS1FSOXpYVW5pUUlKZnJhdG1EQzdsMl9Sc3kzUnkxTF9FUEFhU1BsYkw1d2xOd0lDWDJ3RFZwNmU1TmdCdEpJU1lJblNGR0ZrWlRCMXNCZUQ4TVRyVkdSR1Q3LVMxRjF6WTJaazE5N1FLa0U1NkUtV1czVTBHUE5TWlVKWTF5ZzVrNHQzbjJRT0RBMUVHVjJ0aGVGQllmQVNUcXdNWmJlcUlGSkt0eHVKQlFvTFB4RVhXSFVpWDdsRmNhajRsdUNFUnM5TXFjRmNNX3U2djRRbVdaN1BvZ2NsQTNqNWIzWjhiaWpzTDRiQUNXVUxYQ2w2RTlodVV3TFpxRnBuYw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-4335-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "thecentersquare.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0dkNVNUS1NTRTZDNVJ1RHZtZlRNWVY0MVZxQ243UG1FVFNLam9rdUtYMmc0b3lVNzlxQUtmRk1LUlhBSnFGMTJwcjVDOWRXeVFxX3MwSWpqanBRbFJoZHRUanAxcGQ3NnhFVmpKaTlhMS16LW94X0VEbFU3WldGdjNmdVZpVWdoRHJCQjJSWGdDWXBX0gGaAUFVX3lxTE5SUVJSb0d6SjR1M0lzNmplbF9ROXBKN0tRTy01QTFsYzZwalBOYTdGU2ZGZVoxMjliMkxzMFZIdm9FSFFJUjk3UEpQbXlCRExIbEtwaWNBV2ltdXduLVFXcVZHSkNHV3BpR1k3LTFZM2RRdWJhNy1WN2gyTG5VMTZ5TFUxaF9YNUtLTm1tLUxqc1FGa1FfM09LWEE?oc=5"
         }
       ],
       "mostViewed": null
