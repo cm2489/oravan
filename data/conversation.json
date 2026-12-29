@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-29T01:48:17.648Z",
+    "fetched_at": "2026-12-29T04:33:42.925Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-29T01:48:17.648Z"
+        "checked_at": "2026-12-29T04:33:42.925Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-29T01:48:17.648Z"
+        "checked_at": "2026-12-29T04:33:42.925Z"
       },
       "leans": {
         "center": {
@@ -549,6 +549,18 @@
           "firstSeen": "2026-12-22",
           "lastSeen": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQTdsbnBVYnhYM0pEVjhMS0hseFIwUmFiZzItS2xkaUlVbXhHNlVseDdHR29TNnhEbGR6bFg2ajAzcl9DR0FSV3laYmdkUzNxdGxSQ3dlZ2k0QjM5Q2Z2ZTg3ZzdnVGF6aFl3Ri1kdmQ3UTd2OVJLZ0ZWUUIzdXZPaHIyM3hYSzlkcFhmSDU0LTNqU0xyVUd6VzFKNTZzOUR0MTc4NEpTNnE5OFVJMzcxdUVwc2F1NzJQMEw4ZVdBLXdGbFZhZTl5V2U3R1djclBCU2FvSU5POA?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-2550-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "thewellnews.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMzVDNlkxeC11OU1CZXE1RDQ0ZE5XdUV0WXctUDYtb0FvbU5wTEJOUjJnb0ZJa1lOQWFwZ0N4WVktMmwtaXY4c2ZUMWxKQ1JOQVVVZFB3eTZBSlFoY3ZiUjFsbXlDNmh0UjBCSml3N0FZVkJqbUZRM3FBSnVZRUdTMjJld1cwcURwUmtsWkI3cXJYWmpFZERvVmpXdkJPMy13Zm9DZEtwQmdKSTBBT2JPbERKR0hqWC1nOUdNMFJXWFlqTWc?oc=5"
         }
       ],
       "mostViewed": null
@@ -1329,7 +1341,15 @@
       "mostViewed": null
     },
     "hr-9237-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "pbs.org",
+          "lean": "center",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbTNOSlRGNzI4NVRrcHA2NElRUC1kR2Y3QU1YMUE2cXBYX2hrYUxSM2h6czhWNHh3bHpyN1NYVk9sRHlPU0tQSDg4Wlk2bl9nY0tSUi1vQmNnNTdOOWEwbFl3RVp3d3o5Sm5iRTd5ZVh6dHJ2X2hoVFd2d0ZvQUlPSTJDTWdER01OVjNZWGpoMGUxN1NJd3dXWThyNVhFUzZLM2tMMFhXMWN4WU1BaDFhSw?oc=5"
+        }
+      ],
       "unratedOutlets7d": [],
       "mostViewed": {
         "weeksOnList": 7,
@@ -1574,6 +1594,19 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRm9EZEVhQUd2bG5TVUFzM3F2N1pCSDRGdDFvZVl0QldNcjh6bFN0cTVwUVlCR2dLY0VwRGZPU0otYVRHOVNieEM1MjFzZTYzLWh4R1VPNndZMkVKZlo2RVNoOUk2VWZPdHZfbDd1VTRyNWNyaDM5WHVBdjlvVmROaDZlTS1iM2hybUNTSlNUeU9rdE9DVVlJSVhra2ZUalV2Q0g1SVV3WmRDTlI4cHBXU3VBdnJXeXpiSFhURjRxcERNWjFLMjZKSzZR?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "s-2960-119": {
+      "outlets7d": [
+        {
+          "domain": "forbes.com",
+          "lean": "center",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX1lrZDFDMl9KSVhyQVBwQzFvUXdFWC1oS2ItMDE3TFgyR3RCMFVVZVRjV3UzeEJTWmxSX05xb0h3NWd0cmJsQWt5ZjhDdHRuX2dqaWp0UEFFcENzaXp5SUpwZ3A0NDNYN2NuOGl2Q0xiUFQ5RXNSTzFTLVoyRzNyQXczbURGRE04b1hxUExkLUNxOTJ4dVdDdVhRRlFEYWxHcHFFMTByZUd5ZWFxWmtPVmFRWmFsSVhWeTU0YUxR?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "s-315-119": {
@@ -2388,6 +2421,12 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWQ1a3VIaUU3RFJCUEo5LWNHNDBYTG41SGdYUmlYaFNETEt1YmpoR09STkhET2l3QUpiUFVfZFRwMzVPRmx6N2I0UTk3VUctZEZnRFJfS1JHeXRvamZ5QnZ4SDdzcFpEODdjVWNKTnVUV0htWl9UOWxjNGdQUXZ0bHdOYkxpdHMwOUtMdmVScDNwemZGbFpzSzRra20tWlRQRFNEUDk1WGFoY3pybkE0?oc=5"
         },
         {
+          "domain": "ktxs.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObG4waWlKZy00TVNJaHktNE1KbVpDckdzZ3lRTnRMRlZhQ0tManY0dEVXcjZHTzdxcDE1RzlRSmRCeUdDeHBtczVKTnRYRnRSLVNJLWMta3NsNTRac0RrRWVxd1UxUGFkYmF0X0pNR0tLMUlwZkZLSWxuZ1RjVGNvRXJlZ0ZEZEdjX2hueXRSMmIwSEdzUlN1Ym9Ra05JejlBQWJ2dklqeDF3dlBjR2dWTWxERWF6emMzRmxJaUp6NjVQTy03Tktld2dYc1RvSzdiVGN5UA?oc=5"
+        },
+        {
           "domain": "bluewin.ch",
           "firstSeen": "2026-12-28",
           "lastSeen": "2026-12-28",
@@ -2518,12 +2557,6 @@
           "firstSeen": "2026-12-27",
           "lastSeen": "2026-12-27",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTjBock1QcVU2SHFpNzdZcDlTV3RRS0tkRHZ3eUN4MDNwUjFXQTgyYl9SdlE5cHpuZlAxbEdZa044SzhuYnozNlNzTVJpUUJKdm85RXVqeHlaQXhFRGIxODhqc0otWVNLSExtRS15TnFNdGtkUkxraVpRWE9BbFBQMzNwNzlFdmNOQUZ1b1cteGxSSDB0eldHUENVa0J2NnRCS2hNS3kzN2g2ZTJMaVFhZzJfWWx4V3k2Ty1oajkwUDR1NkluRHpKdVRLTQ?oc=5"
-        },
-        {
-          "domain": "t.co",
-          "firstSeen": "2026-12-27",
-          "lastSeen": "2026-12-27",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqMENYMHE4OERhODhBODdYbS1qdkhEM3hVSDZWejM5c054U0JIelAxQjAtRnhWUzdwbzBn?oc=5"
         }
       ],
       "mostViewed": {
@@ -2595,6 +2628,18 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "mercercountyoutlook.net",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd0ZSa2h5T3ozenhobFMtS0lRQkw1R19IMDlwdnd1ZXNzQnphMklXOWRKWFhoOVIwSkt4MXBsbzlISnhJeC1jTzVIMUxKdUpfVGZKQkxtbXJVNGE5eWVyQVpycUFMZ1NPUGhyakFrX1BtUWlDcEtpOE4tbVBsRlNZLTFLN0hBUnZKX2RFSWJ5a2tNTEszZHpxN1VBVXBlMzlpQUZvaGlYY2d2WEZjRGtsNlcxdlA0aVVOaHNEYmpTMkpVa28wQVBhcEhxQ25IS2tFek9QY2hhd2ZRRFg3RnBwa2NsTEY4VFdHQVRsWEFQVzZCYWk0dG9ueTFB?oc=5"
+        },
+        {
+          "domain": "tradingview.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVdoSno3TTFqYmZMb0tDS0s5ZERpS3M0NE5KdGFwOW5pNlFWSjZETHp1cXN6ZXJoYk5lNi1tSHJIa2lCeEg1UkRNNFBJbWlzLWJiTTZTVlgwYzFIVWxMTmRtbXlhTUNDUkJMTnAxWmthTnNpenM1VWxZSG5TQW5Fb0hFSzFtZVlkVzZRbmhGYWNvUEUySmhiTldtOWFMcGUyN3E2dDhxakJZVmIwMmJHdWxVQjdUVmFxYWxqcF84NXVpdThtcFkySHNIMTF3VGFFZGl2U3V4QXpJRmZN?oc=5"
+        },
         {
           "domain": "aroundprague.cz",
           "firstSeen": "2026-12-27",
