@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-29T00:01:21.982Z",
+    "fetched_at": "2026-12-29T01:48:17.648Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-29T00:01:21.982Z"
+        "checked_at": "2026-12-29T01:48:17.648Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-29T00:01:21.982Z"
+        "checked_at": "2026-12-29T01:48:17.648Z"
       },
       "leans": {
         "center": {
@@ -171,6 +171,18 @@
       "unratedOutlets7d": [],
       "mostViewed": null
     },
+    "hr-1056-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "tippinsights.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVl1TFV0ZzdlWm9Uc3ZZZkcyU0hob3lIV0JMdTAyMjl6YzZnYzRtSTYtNEZfUnVWQ2gwYjRDdW02RzFjRV85Sy1RZmQzcFBJTU9McEZ0bzVYWk5fbWFWeExidERPWjhwaWpKNDFfbklhV3JHcTVvbVI3R0ZtbW1Od1lyVkJLaVNLNVBIcjNQRlFHV0V6b2dXcEM3QUJMd1BzUlZaZWxIYWZpa1AtY2c?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-1118-119": {
       "outlets7d": [
         {
@@ -195,6 +207,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "wzmq19.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXpqa3NDeVVRX1dtU1VEay1vUTgtandVV1k5TVcyV1dIRDk1Z29DNzRWOUdVbDRySWZTWFMzWEhybFFFWm1RTGg2NlJibFB1ZnlyYlR0WDFIYkJmcUwwNHNZR2lOQ0JGaEo4Y2d0S3VJUWFDYkM5U1R2dDRaWExfdHZxclZwYjBUZHd4YkJ3Snh5X1RJQ3RTdERIQ3hObE1uVGF6bmdR?oc=5"
+        },
         {
           "domain": "weny.com",
           "firstSeen": "2026-12-28",
@@ -1546,6 +1564,18 @@
       ],
       "mostViewed": null
     },
+    "s-2586-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "seafoodnews.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRm9EZEVhQUd2bG5TVUFzM3F2N1pCSDRGdDFvZVl0QldNcjh6bFN0cTVwUVlCR2dLY0VwRGZPU0otYVRHOVNieEM1MjFzZTYzLWh4R1VPNndZMkVKZlo2RVNoOUk2VWZPdHZfbDd1VTRyNWNyaDM5WHVBdjlvVmROaDZlTS1iM2hybUNTSlNUeU9rdE9DVVlJSVhra2ZUalV2Q0g1SVV3WmRDTlI4cHBXU3VBdnJXeXpiSFhURjRxcERNWjFLMjZKSzZR?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "s-315-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -2033,6 +2063,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "thecentersquare.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2lZc2Yzbl92WU1JeE85NjZ6eG9KaXFYdkZfYW5zd1A3Mll0WEl1UG16YmI0NWdUd1BvNUVkYWI3UHFUcXFRMHc5N2F6TUNyTEdKcnJ6MXNUTEJVOVlkdWlzemluX0hGUmlLNmNSdGRpUGtjUmVVVmFjbUpBdm0tTkE0SFlKcklnRHAtRXlxdEpMZ0lDQmEwWnJB0gGaAUFVX3lxTE9vaVlzZjNuX3ZZTUl4Tzk2Nnp4b0ppcVh2Rl9hbnN3UDcyWXRYSXVQbXpiYjQ1Z1R3UG81RWRhYjdQcVRxcVEwdzk3YXpNQ3JMR0pycnoxc1RMQlU5WWR1aXN6aW5fSEZSaUs2Y1J0ZGlQa2NSZVVWYWNtSkF2bS1OQTRIWUpySWdEcC1FeXF0SkxnSUNCYTBackE?oc=5"
+        },
+        {
           "domain": "dailyfly.com",
           "firstSeen": "2026-12-28",
           "lastSeen": "2026-12-28",
@@ -2211,6 +2247,13 @@
     },
     "s-6088-119": {
       "outlets7d": [
+        {
+          "domain": "thepostmillennial.com",
+          "lean": "right",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFBzOEM4RlR5aFZ4RW53aU02Q2dQOUx5U0JYQ1hmeWtfNVBRbnJaSjVsWFB6RlZYdGw3T3JyOEVSUDdvdHlrVVk3M1RrVC1yTXZhdTBaejc5WDdqbENaeXB0LVBmUnlBRmp2cFhGMWladDdobUpfY1oyeVNjUVBIT1lQR1F4a0RFQU5Ca2tSa3l2dHo4b3VnWGI5QVBtQmRUd01jaS1ad2lDbXBWSnVZY1h6ZGQwekk?oc=5"
+        },
         {
           "domain": "thedailybeast.com",
           "lean": "left",
