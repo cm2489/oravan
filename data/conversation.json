@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-29T21:54:35.957Z",
+    "fetched_at": "2026-12-29T23:30:14.421Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-29T21:54:35.957Z"
+        "checked_at": "2026-12-29T23:30:14.421Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-29T21:54:35.957Z"
+        "checked_at": "2026-12-29T23:30:14.421Z"
       },
       "leans": {
         "center": {
@@ -174,6 +174,12 @@
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRm5YeW1lYU55U1p0enVHLXVUUm05NldTbXBhMXNHUlZYSFc0WFdxMUhuRmpHMEtPbV9BWnNfaHd1TTJPcV9TU0JBLUFLaFl5ZkhXekYtQXkwQVVYcFpueFNCcDFzZHE2eEdyTHc1Y0thNUdrNGNpamVkdU9TaWN1NFMxa2xXYzNmZ0pEWWtfVWJ3VjZ3T0RsY2IwektVLU5NRUc5aS03WjU5NDVBM3ZENkFITHZEaWxBcnE3bGR0WUlnOUE?oc=5"
+        },
+        {
+          "domain": "tippinsights.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHByWXlTQTAtR3ZpVHlHeTFsLTdybnlxUV9tcEJUNGN2UElOZG9VWHB1M0RHaXNiRDFCcDZTNTQ1OE1WR0g3bDRDeFhOdl8wVmZNWlc4emx0LTJBYmZJS2xVRUs4WnZhMWljbTJwM0VreGRabjZGUzFxdFo3WERJcDBWOUVPNjV6amQ4WUYxc05LNVZxRjlPQw?oc=5"
         }
       ],
       "mostViewed": null
@@ -1126,8 +1132,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-22",
-          "lastSeen": "2026-12-22",
-          "url": "https://thehill.com/newsletters/healthcare/6295846-bipartisan-health-package-goes-to-trump/"
+          "lastSeen": "2026-12-29",
+          "url": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/"
         }
       ],
       "unratedOutlets7d": [],
@@ -1445,6 +1451,18 @@
           "firstSeen": "2026-12-23",
           "lastSeen": "2026-12-23",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcFNIS1EyUV9RLVdYTnczVUhEMFVaMTRYdG9meHhVanYweE4tSFVPbmptb3ViQ2RsS01QbXFvMzJWV09TZTVlRk10UEVwLVg3T3dUOFRKdlh3djB1RmNDS3diUTdwNEFxSGNZLW5KVlVyYVpqUWJsNW0zSjg4NXZaalFveEd3UQ?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-9489-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "independentvoice.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkZJYVFfVmxKYzdOS0prNTkzUDJMTzdHZGtwd1VHaHhKd0k5YlVoN0lBNmRpODc1RU5HcUt3dkpVWXRkNFNuM29FTExsWU04VEZwbF85OGl6NWJrQW01NDNCM2Q1ZWlvQlBESnhiOGxpejI1ZEotTHY0VGdjVWZHNjZ5UlppQUMxZ3BZQzhFdVFyaDNPWTU4M3YyOVh5VlpacHZUV3BsdHFUMVQ0RTNJUTNiWDFiTGlmT29fTA?oc=5"
         }
       ],
       "mostViewed": null
@@ -2230,6 +2248,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "heartlandernews.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV3BLa2N1WUdrWUt3SEQ2MVZmWG54Sjl0MnNfM0duOWhGNXo4eDNqLXhSbWpjUjVtZGZDdllRUzRuNDlwUFJ6blJDZ0NxVWtYSVRzUWZmUTNjaVVYa3JjR3hNS3hwcnZTSDNZU0o0T1VabVg0VDk4WlBrWnUtWGRtcUJDdFRQUkU?oc=5"
+        },
+        {
           "domain": "thecentersquare.com",
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
@@ -2769,6 +2793,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "democracynow.org",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaGdDLVVEa3FRYlpGVW1SeC1rTFVHZHlHal9pMm5VNFUtX1ltLWgyV1F2VzZ2dlo0b3I1OHRTU1dhOWZmMVE2dHZ3MHU3YlhSWHNJWUMyV05LWHRqbXg2OTZNdDU0c3NJUjJMZndZVW9aRkh3UTBQbnFzaXBZVnJlSG4tTmlkT0JJZTczcFhOVlNVT1dNM1V1OXVqQ1dqdkxrbkZWVTNPbFR4QndKTTNlMmtOZjAzRWZ2WmptX0tSMllaOTF5NThTOVQ0NVNjSGNHcjlXYWJVRjdRWDBoTGpF?oc=5"
+        },
+        {
           "domain": "mercercountyoutlook.net",
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
@@ -2779,6 +2809,12 @@
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVdoSno3TTFqYmZMb0tDS0s5ZERpS3M0NE5KdGFwOW5pNlFWSjZETHp1cXN6ZXJoYk5lNi1tSHJIa2lCeEg1UkRNNFBJbWlzLWJiTTZTVlgwYzFIVWxMTmRtbXlhTUNDUkJMTnAxWmthTnNpenM1VWxZSG5TQW5Fb0hFSzFtZVlkVzZRbmhGYWNvUEUySmhiTldtOWFMcGUyN3E2dDhxakJZVmIwMmJHdWxVQjdUVmFxYWxqcF84NXVpdThtcFkySHNIMTF3VGFFZGl2U3V4QXpJRmZN?oc=5"
+        },
+        {
+          "domain": "yahoo.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlhsV3Izd2ZyNmxPWlphbjVfV1dnQlBDR3AtX2ZJaWVBb2Q1UmhCaFZJelozRl93T1lJZ0R4Vm1hM01DNlU5b3k3UW0wRGk3N1MzTUNaUG9Ha3czZTkwdjREZ1RNcDYyNS1NekFJWlptVUZ2YmVZV3NTdlZDaDVjckNyN3dHNng2MzdsZGRZT29wNW9VOHYtOEVxc1JnQQ?oc=5"
         },
         {
           "domain": "aroundprague.cz",
