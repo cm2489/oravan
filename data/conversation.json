@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-30T03:04:25.484Z",
+    "fetched_at": "2026-12-30T06:07:27.594Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-30T03:04:25.484Z"
+        "checked_at": "2026-12-30T06:07:27.594Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-30T03:04:25.484Z"
+        "checked_at": "2026-12-30T06:07:27.594Z"
       },
       "leans": {
         "center": {
@@ -483,6 +483,18 @@
           "firstSeen": "2026-12-23",
           "lastSeen": "2026-12-23",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbHluQVJCRmZaU1dRc1lBQUF0LTV4b2lFSWFsa1d5Y2lHZFZCT203ZXhpVkhLR3UzQlJjYnlfLXRDdmJzVERDU2dTbEg1cmpBSWpCc0hSOXZZc2h3SzZUWU1FdVZHTFpJTEJMcW1tVXM3WEJTTHg0Ty1UMWs4OXV6Nkl1TS1XX0FITDNldmx5bl9VUlh2UjdqU2FTVW9zcW9LeGZaSkNnOElGQ3gzWkh3UVM5el8taW1GSk9XMFp5OXVBU2tiOFpDZVlDMGJkZ3JmdGhnUExzMDBrcXo3LWVGNExUZmtvTDBRaWYxS3NlaHFYRzB5a1dyM0ZxZThjZw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-2137-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "riverreporter.com",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXNhYURhSXB6TTl1S2c0VlBfdnpDem1RQmltZVBEUFM3ejZ6N3g2OW9HUUlRdUozMGJYYjRUTFFzdlRSUXpoWl9yT0tMcjdVX096MXB1R2lfTjJQcGtRMXJlcy13MHJjaDJHMWFxa0UybnBVTWdmU0NnUVBmX3pkQTRDUXZyNHZHMG50c2J6ODZuTllQN2M5X0VwcDdoc3pmR3lxOG9WQ2RWUkxJUGE0VmRjaWRSWFJtOGdyMHU1TGg?oc=5"
         }
       ],
       "mostViewed": null
@@ -1303,6 +1315,18 @@
         "lastWeek": "2026-12-13"
       }
     },
+    "hr-8824-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "newsmobile.in",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeW0xWk1iNjlTT1hHV0N5T1F1dTVkYndDMGFUYnN5Qm1pWGdvVnVfdEVfUWE3OFZyS0hjS1dJbEd3SGdHblRSOGVqOWVRRGRuV29ybkluYi1ab1lRc0VEUnRCNnRyOVU3Wmk4VVd5eVVXMlNBMTJ5aEtESnRoQ1lxYUJqX0dfNmFKZjJPTG4zOTZYUkd5YTVFdzVFS1VOQm91REgwRDQ5RHFaMWhO?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-9089-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1831,6 +1855,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "espn.com",
+          "firstSeen": "2026-12-24",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNThaQnNPZlNOT0Z0U0tzMjhZX3RTdkxLZGYxeGJ3Ym9pSGxKT3EtTnRnQmQwejVWc2dEeDZZQ2Q1Nko2M2hlQkU2THN3VlQ4d01NLUlMNTNwN0hCLW11T1JYTmE3RWdselFkV2NYck1xX2w5Zm9EQXhPTnZERzVvdmhTMWpWcDdNa0gxMXhVLTVKVlNBTHZzcHRxRW4yYXMzNFE?oc=5"
+        },
+        {
           "domain": "sports.mynorthwest.com",
           "firstSeen": "2026-12-30",
           "lastSeen": "2026-12-30",
@@ -1859,12 +1889,6 @@
           "firstSeen": "2026-12-27",
           "lastSeen": "2026-12-27",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT1pQS1lsMll4d3J0eVJpSHFGRE1kMC1GbHJkRjlLNzlWMnoybVpNNkJrTUxVUVl6RlFISldvcS1qWkh5dWp5QnJxUkcyYmNleDdEcWxIRkJmaExYTF9ScEVQaVhVeTg2SGk4ODhqUW9hZjNsODB6SUFnMkFDZUd1VVRHRWlQems?oc=5"
-        },
-        {
-          "domain": "espn.com",
-          "firstSeen": "2026-12-24",
-          "lastSeen": "2026-12-24",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2NDb2pvdWZ6U2tYSHlPQklFR3lJQ19KY05UcW9ndWNhQVpUckVnMFNkSFRFbWNWUjZHWWYwMW1xSTY3anp2RjNKeHA1clp6RmFNVXptcTFXTlJuc2JlX3hMNXJNR1R0Z1ZSRTNEM1d0Q0FMS04xcWE0LXh2cjhTZV93czU1STVJWFZ2Mk93bVZpWloy?oc=5"
         },
         {
           "domain": "flagpole.com",
