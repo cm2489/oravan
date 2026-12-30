@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-30T06:07:27.594Z",
+    "fetched_at": "2026-12-30T14:16:32.272Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-30T06:07:27.594Z"
+        "checked_at": "2026-12-30T14:16:32.272Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-30T06:07:27.594Z"
+        "checked_at": "2026-12-30T14:16:32.272Z"
       },
       "leans": {
         "center": {
@@ -293,6 +293,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "lassennews.com",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzJjaHcyb3AzM3FyTmFzNC1KVWhTMlhDdm5uekJWZ1plTlJic2I2ZTBNT0tKMWV3NkZFaTdWQTkwaFpocVR5ZHZvQ3B4ZlB4bTN5dm5fNnhCbU16aXRCRnduLVloelExb2oyZXM5NVBRWlEyeV81b3hJXzlhT2gwMV83NWc3UUxlQnl4SXRyUExDWU92eEw4a29BMjIwS1NGUVBQb0ZUb0lDWGM?oc=5"
+        },
         {
           "domain": "usda.gov",
           "firstSeen": "2026-12-29",
@@ -597,6 +603,19 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUjVLb1JFY1doN2pLODdXc1p6Mm9VRkZIYXNORlpRV2hweVJIQTk4WG5pVGg2U01KRE4zcGZkU1htWEdtalhSc0FjRlpOVWJrMEVESG9sY19UWjdyLUhkQlNfb1MyVWtEU2RHVEJ3NG51Qy1DczZDQzNaWUdHbVFkb2o5MUVJbmxpME9SN2l6T2QzZzNoZW45NVFJQ05MRUR4SlN2THhHMmJ3NmlNd3FIT09Mb2FNNHJTbWd5ZElZWVdjWlVJN3YwQmNoU09Pcjg?oc=5"
         }
       ],
+      "mostViewed": null
+    },
+    "hr-3633-119": {
+      "outlets7d": [
+        {
+          "domain": "nationalinterest.org",
+          "lean": "center",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnJOZHlmTDVYWnBGbDlBOHB2aER5YzBocE1TdVVBem9vbzNkcVJGSDNfZzlETWNlNkdwa3FWekpCdUF1cXJtVFd6TzUydjBNc2NIMDVqZEVQOUhCTE9FUHRkUGdEcnhSUlhOZFJOV0ZadElzUzR2RG52VWxnYndyNUdSdzJCYWY4MjQzVmthYThNZWttQlg2a1hlV3lGRlFaWC1hdzd5LWFPUQ?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
       "mostViewed": null
     },
     "hr-4072-119": {
@@ -1403,6 +1422,19 @@
       ],
       "mostViewed": null
     },
+    "hr-979-119": {
+      "outlets7d": [
+        {
+          "domain": "theblaze.com",
+          "lean": "right",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZ3pfNzVUMUlaaVpKd2FOMFVmSTgyM09JZ2puc2Jlemt4T0pVYjhzTUNpZUhnZHh6enRvQUhJVnNFMEJPeTY1OVVsS1BMaHBQY1NoSDZvd1ZVb1EzNmx3Qi1BT1J5aklBTlRhX3BZVVVWTm5FQ3dZSGJfaHA0RFk?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "s-1262-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1699,6 +1731,18 @@
         }
       ],
       "unratedOutlets7d": [],
+      "mostViewed": null
+    },
+    "s-380-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "alreporter.com",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmVRbkFWd0dRdzFSVVhqNXNVeVhfT0xsMGtTTFdGOEZoMktFMHhocktFTkZ1aUw3b1BpZU5NcG5KV0lIMXllbEJZdXpHTnVXanhjckNyU0w1U3otWFlyZ1FkaFRqd2dEQ0ppUFRWU2Y1eC1lTzB4VmItcGEtbmFyN2Etc2I?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "s-3923-119": {
@@ -2436,8 +2480,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-26",
-          "lastSeen": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONTJfb3VCa2RtaVhXNUNLUTlKVm5iYTlTRTdyYVJUWGhMcWV2M0E1UjdhckFFMllvUVYtOC14b3YtejJOVTBiNlVJNU9PY2llcThtNzRBekZNYW8tRGlHQm9hTVlmZWV4SnZYNFdPQlFWMXdiU21fMmZLTXRVYXJZMjExY9IBiAFBVV95cUxQVkxFSWdPdkx1TE41S0VhRE5wM002RzdyXzhiV1ZOMHUtMldSRDV1MWc1S2duM29qLVIwaUFqa01zZy1iUlBVeXpzNENSeGFHWnBPM21nRC1JMW1uVV94c2k2QTUzaFRiaXpyQmZQRFJSa3dzazNnTDFGcnZwOE91eHhPTW9nQVNn?oc=5"
+          "lastSeen": "2026-12-30",
+          "url": "https://thehill.com/newsletters/the-gavel/6306860-cuban-resolution-war-powers-trump-airstrikes/"
         },
         {
           "domain": "cbsnews.com",
