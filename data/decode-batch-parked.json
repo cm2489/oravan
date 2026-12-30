@@ -1,24 +1,4 @@
 {
   "schema": "decode-batch-parked/v1",
-  "batches": [
-    {
-      "id": "msgbatch_01C9BZFnsJSUuH7inCR4s7dF",
-      "round": "summaries",
-      "parkedAt": "2026-12-29T21:21:40.982Z",
-      "jobs": [
-        {
-          "slug": "hr-2984-119",
-          "promptSha": "2d0e10f6c8995257"
-        },
-        {
-          "slug": "hjres-72-119",
-          "promptSha": "4cac6ae84321fb89"
-        },
-        {
-          "slug": "s-1657-119",
-          "promptSha": "3dfa316f64edf546"
-        }
-      ]
-    }
-  ]
+  "batches": []
 }
