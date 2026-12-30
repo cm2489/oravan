@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-30T21:02:13.179Z",
+    "fetched_at": "2026-12-30T21:17:32.105Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-30T21:02:13.179Z"
+        "checked_at": "2026-12-30T21:17:32.105Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-30T21:02:13.179Z"
+        "checked_at": "2026-12-30T21:17:32.105Z"
       },
       "leans": {
         "center": {
@@ -444,6 +444,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "modernghana.com",
+          "firstSeen": "2026-12-29",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WUDBDU1VLQmV4S0FmM3BtajZ6THdSOU1OcFVMUkdOM3pRTEhNVUJFbGJTVlUxX2k5aDNUa0dHb2xpRjVtX2ZEOFNIRk9FRU1abTI3b0pQY3JEZlZJWjk4dUpvZXg5X1HSAVxBVV95cUxPLTJYZWdVYXVTQW9xUkpxVjh0TWl0aHlrNTQ0aXRPN01rcmZVRVE5cVZIQnJuTG9RYnU2bzluQ1VRRElJRV9ISnN4a1FBUm9remo0ZlNrTHFJSmZ3Qw?oc=5"
+        },
+        {
           "domain": "aol.co.uk",
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
@@ -454,12 +460,6 @@
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWk1URUtIMTFBYkJfell1LXpVZkkyMHFmY2U3akwxZHJBeEpRcDRWMHRVYWxJbG9SbHRMUUpZQ1Z6T2M5T1RCdG9ST3o0WE1Ba05jblM2RzJWOHB3cGZqVjJFWE51UEY0YTB2NzBnR1EwX0lpN1dyYXB6ZUxZQklFRzB6WjA1eEZpLUt3?oc=5"
-        },
-        {
-          "domain": "modernghana.com",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwbV9sWlk5RUNXLU50am03blJMcHdYOG1WSHE2ZVVnT093WUNEQ085dTVqc3czSWdWLXhGWDdtVzcySFJGYTRKNkUwRW9mdkNyQUNGVXR0bWcyLTlYT2g00gFcQVVfeXFMTk5pU0ZCd2I5YW9JRm90LU95Sk1meTNCeWhyRnl6aDZtZ19lMVZCNVRfUUtLTUttb0Fvc3U0U3lfWTlvMHlFeXNONTlEUGlLMHY0cUFHQ3NUNGNYU3E?oc=5"
         },
         {
           "domain": "krgv.com",
@@ -2403,6 +2403,12 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMG93enFHT2lrSmhLUnQtQW5xYVN5aFBVN3dfd01va05qZDJOczAxaTdCdmNTRTl1aU9xdlB4cGdDVkVjTWcybC1FLUc0N1VTaVAwbXY2enNtclVDT0M2aDlFQTdaQWZETndqelpRQmtKR3BoWmFSbXFFcF8wZWM5X3FOVkpPUHFGU0ZudEZnMzZ4b0FDclJVNVJFQmxyT3kzZ1Z2b0JBTXpETmoxbV9oU0I2eG5rUQ?oc=5"
         },
         {
+          "domain": "legis1.com",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DWmVNTzNvdklnc09tZ3hwN0xPNmgtUDdzZ1BJRXFfUlUycFNUYzA5TnNLc1I5clBsWjlNTzIxcFNKTUE3dXJ1UFVOZ1Q1ZVVQRnVYNUUzV0JRSXM0NDhlU081Y1JrUUlRb0hqejdFcXkyNVY1TWFFYUVoVnJjQQ?oc=5"
+        },
+        {
           "domain": "en.vijesti.me",
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
@@ -2539,12 +2545,6 @@
           "firstSeen": "2026-12-27",
           "lastSeen": "2026-12-27",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fTjUwUHIzWHMzdU1ocFhJOWQ3MWVHME56bUJrQ1pJVE1DS2FmNXI1NjJRWkQ0SG9vSGtvX3NyWmtyd1VyTUFkUG9ZZDkwMlRjNDloRm1tR1ZvTTA?oc=5"
-        },
-        {
-          "domain": "news.kalshi.com",
-          "firstSeen": "2026-12-27",
-          "lastSeen": "2026-12-27",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FdXF5VEdfZzhxM3JJVDF6aktDalBFdmt5a0ExQTBISEtTYk5Rd3EwOG1SYUwzUk5peUJHY0F3bkExaU9lcnk5cS1jZS1xaVJad0EzQklNUmZPT3k5ZFNZMTFZUG9rdDVva2plYg?oc=5"
         }
       ],
       "mostViewed": {
