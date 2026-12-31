@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-31T03:09:46.614Z",
+    "fetched_at": "2026-12-31T10:40:39.807Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-31T03:09:46.614Z"
+        "checked_at": "2026-12-31T10:40:39.807Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-31T03:09:46.614Z"
+        "checked_at": "2026-12-31T10:40:39.807Z"
       },
       "leans": {
         "center": {
@@ -242,6 +242,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "woai.iheart.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ1ZLYnByaHdoOVBfNXFEUzhQM3BrbHF6NEpSS3l2MThGbjdGc192RmlIYXlOSl9pUTJldmdIZHUzWHJJYkVXWDBKV1lJVG1ZcU4xU3ZUUnFBZGh1VnRjU0pvNGRra1EzYnphV2lZYTZ6bG5yQUtLeW80bW5BdWlPdmhxWFRzWXEwM0xwQXZzaTVhTGxWbTdtVmV1RlVJLV83TmxzcnM3c3hsYnRGWUJjZVRodFpJWkdwMVY2WVE2UDEwNEljN0NvTHYzYW5jd2c1bk1EaU5kd3pVUVltZ1JPWQ?oc=5"
+        },
+        {
           "domain": "lassennews.com",
           "firstSeen": "2026-12-30",
           "lastSeen": "2026-12-30",
@@ -355,6 +361,13 @@
     },
     "hr-185-119": {
       "outlets7d": [
+        {
+          "domain": "foxnews.com",
+          "lean": "right",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect"
+        },
         {
           "domain": "newrepublic.com",
           "lean": "left",
@@ -641,6 +654,18 @@
           "firstSeen": "2026-12-26",
           "lastSeen": "2026-12-26",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3NlbUhhMU5NMmR0NWVaX0VKTVVMSGZTRDIxMlV2cFAtZE92TnU1aUlodTQ0T2c5a2FiR2tUcXU4Q0ZQeGZJNlB1Y1RNVHJJREFocDhDak16b2taU0p3M2YwSGt5RDBVSnA2U2RfSC1zX085ZG9KMnIxRWRpc1N6a1pDQjJEZnA1dmFNVWdfZkltMm1BcFBUM2xvc0I2YlJKbWUxSTdmeVZRdThmQ1R1ZDg5aHNIVEI1T2wtNGM2clBWdndjRllVVE1NZU9MZFJ4V0tybHQ4YVZSNTJh?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-5729-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "sunews.net",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlYeGJyTUpQSUltT3daTzF1dXI5X05sU2VDS2dNT2NUYWdXaS1aY1pDY1VnRTlZSUZFa0VvVHJPTW82Z1J4Y2VNbGVZdGoxc1dsaDQ4NlotSTdKSkI3MXVBN250WDlsaU11NXFTR3RDcFkxTEhXeHJCN0lhS0I5TE9qaTFkb1VYajJ1V1ZVcDJqWGVVOVA3MElZSEZISTNCbUQ0MGh0bXF3VWVX?oc=5"
         }
       ],
       "mostViewed": null
@@ -1098,6 +1123,12 @@
           "firstSeen": "2026-12-31",
           "lastSeen": "2026-12-31",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVJUQlpQT2RCVVkwenB1Sy0zaTE0WnRMb1VFQUtEdGpIOXdDamRWZFBfTlBPaFFWcExqdHQ5RlZkNmYzaVk1ZlF6cnpHcHFRQUUtQmw3WVA0OFFfMlNOOUk4QV85R0g1MVlhVVRQNldUenF3a1Z3eXE0Ql9LWm1qUi1pZ1VkTkZGUVR1dnpQWndhRFl6Q194SUd6emxsX3VfWkxkamtISmxvWEt2cUIxVU5R?oc=5"
+        },
+        {
+          "domain": "greeleytribune.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3p0d3FCdGVxSVVZUV81X3Bxdm5qdE5nMFBfWlZLLVZxczYzdzQtdVh6bXU4SGJHYTE4OVdTZDhLYjAwcVdINldkbDVPSnFMQXJYMjV4ODBQYzZVTUd2X09RelRwUGJCZDhLWGI5ejhUMVpaTFJtMEVMT0hLTTVRODNtTFc4amdxelpicU1Pa1Z4WFE?oc=5"
         }
       ],
       "mostViewed": null
@@ -1489,6 +1520,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "coloradosun.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1BoLThUX0hIQTMzbnpfOXh3NnZQLWh2eThUUjF3eHNiVXFaT2dMek5wYkpyTUgwM2l1dXZCVUxUcnNoZUMxR3ZPd05wRzhfVDJ4Zllxc2hPdDF5a1pScTNiNngxR0s4WF9CNVpTNXJEMmRNQlBmM2ROZWVheUVXTlBTSQ?oc=5"
+        },
+        {
           "domain": "denver7.com",
           "firstSeen": "2026-12-31",
           "lastSeen": "2026-12-31",
@@ -1704,6 +1741,12 @@
     "s-4668-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "post-gazette.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYnVxRXJaNlBGWE5ySFJCc0E1em04MUdZU0V1R2x2SUxsVTF0SDFrVkVhSHFoakUwaWZ3VGNBbVFiRFVRRjFvSnFiZWZPU0FobmZXaDJLUWppUTBhZXY4cUdpWUQtd1ZxQy1sU3Y4Y2stLV9RTUdOZGgwRElSSU5pOURXaWZqYXFJRU9pdy1pdXF6U3ZDcHdzMlZMeldEdWZaQlNRLUljY2xBUzlsMFV2TDByX0FLMlVRd1N4Wnk1UFNYd2pOVlFrbzJBaXhXTEU?oc=5"
+        },
         {
           "domain": "thecentersquare.com",
           "firstSeen": "2026-12-31",
