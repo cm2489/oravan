@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-31T18:40:12.738Z",
+    "fetched_at": "2026-12-31T20:49:50.697Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-31T18:40:12.738Z"
+        "checked_at": "2026-12-31T20:49:50.697Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-31T18:40:12.738Z"
+        "checked_at": "2026-12-31T20:49:50.697Z"
       },
       "leans": {
         "center": {
@@ -494,6 +494,12 @@
     "hr-2317-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "rgj.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGdpN1E3dndRcS1MWmVEX0lSU1E4UFFMQ1Z0QmkyZmZnMGJxdE5QZ24tNlFvd01ObjdGNTdJMXl2WXcxTUxIUVlzcTUtdHIwcTllSk5YaDVVb3gtNzZDVnlaQmtBWmtQVzNhUUwzMTk2eWJJX0RKYUdwc3FNQ0NhOWZZQWl4VjcxOHo3bElRQ2JuQ1B5cDFCeWx3bk5ldGd3MXBacWxqTVJkQUVGS0NLSUtDYmhSekE0N0pfVjJ4N05EUQ?oc=5"
+        },
         {
           "domain": "thenevadaindependent.com",
           "firstSeen": "2026-12-31",
@@ -1753,8 +1759,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-30",
-          "lastSeen": "2026-12-30",
-          "url": "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/"
+          "lastSeen": "2026-12-31",
+          "url": "https://thehill.com/homenews/senate/6310622-blumenthal-polymarket-cuba-strikes/"
         }
       ],
       "unratedOutlets7d": [
