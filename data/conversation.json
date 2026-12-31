@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-31T10:40:39.807Z",
+    "fetched_at": "2026-12-31T18:40:12.738Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-31T10:40:39.807Z"
+        "checked_at": "2026-12-31T18:40:12.738Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-31T10:40:39.807Z"
+        "checked_at": "2026-12-31T18:40:12.738Z"
       },
       "leans": {
         "center": {
@@ -169,6 +169,26 @@
       ],
       "mostViewed": null
     },
+    "hjres-88-119": {
+      "outlets7d": [
+        {
+          "domain": "thehill.com",
+          "lean": "center",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
+        }
+      ],
+      "unratedOutlets7d": [
+        {
+          "domain": "en.tempo.co",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTG9lWV9zdGxyZjJwNHUwRWNCVGNuV1p6S2dJWVBCYjI2V2Q1eGMweTBxdFNzSDMwZnBGeWZTM0E0R29USjZRYkU3WktVTE9QNW52OHdPRFp3T2NmWHhmZHZ4SkdSUkNmMTcyUDhudFdodzJES1dCcUZQQ3BnY1E5RGJkSXZ3eEIyN0FTTw?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
     "hr-1056-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -305,6 +325,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "mlq.ai",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnNOTlJPbTN2d3RYck1ZX3pEWWxlS2ZLM2pleElPbC1vZ2VDcFJwS0lPZlVPcFlWUlNWNFl2b084OUtqbGVZMGsyOGtqTUw1OXpEY05fNVVHSEFSM2JCMVFvWlgyWDF0OWh0Zl96NXlBWk0zZjBUMUxMdmxicG9sa3N6d2daMG50TTNrNm5Ea0Z4WWlCNUp4SWVaOFE?oc=5"
+        },
+        {
           "domain": "legis1.com",
           "firstSeen": "2026-12-30",
           "lastSeen": "2026-12-30",
@@ -379,8 +405,8 @@
           "domain": "thehill.com",
           "lean": "center",
           "firstSeen": "2026-12-15",
-          "lastSeen": "2026-12-25",
-          "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+          "lastSeen": "2026-12-31",
+          "url": "https://thehill.com/homenews/senate/6309453-john-hickenlooper-senate-democrats-epstein-files-trump-administration-cuba-strikes/"
         },
         {
           "domain": "nationalreview.com",
@@ -391,6 +417,12 @@
         }
       ],
       "unratedOutlets7d": [
+        {
+          "domain": "mahometdaily.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQW5TZ25IZlljR0lYdVFOaG1XaW1nV2RVcXdfb21Fa0kxNmduTlJwNFBZa3lFZ0FqbUxNdF9MeWhsZkhCNzZWXzJkYWw2NE5TRE5tUkVRelNOMDJiM01xSHlBcGpzLTNSeDRfQ3RpOTFjUmg1YnpmQ0E5bEFjVDZabDhyaEJhR2xrT0l4UEhzT2c1OHVEYUh4c21Mdmk3YUVlZ0NBVQ?oc=5"
+        },
         {
           "domain": "modernghana.com",
           "firstSeen": "2026-12-29",
@@ -438,6 +470,12 @@
     "hr-2290-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "thenevadaglobe.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbTUxZEo0a1NtRGtnVThFaHo1WDFqcmVGNEk2NnJaTHA3Vy1rdHFtRFVOZl94d2cxSjJRaG5wd1BwLUVVamNHNjhybFI1c09lRzZFYnRxMFQyNkxxT0lFblFZZnpjS2hSUHN1SmVWQ3JtRFh4U1R3aENWRW9rQTk5WGdaVjUtUFc1YU5VaWdZQXptWm9fWEdHNFJDcHlBVG5MYkdhNmFMdFBDX3JsWW1uWGZtYnR5T05iLXdCbnNQV0E0QUdUN01odUVHSjJTUk5aRmZZQUdUMW5vVHhEdWJsTUxoSDAyZk1Kcnloa1kzTQ?oc=5"
+        },
         {
           "domain": "ibtimes.co.uk",
           "firstSeen": "2026-12-28",
@@ -531,6 +569,32 @@
           "firstSeen": "2026-12-30",
           "lastSeen": "2026-12-30",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnJOZHlmTDVYWnBGbDlBOHB2aER5YzBocE1TdVVBem9vbzNkcVJGSDNfZzlETWNlNkdwa3FWekpCdUF1cXJtVFd6TzUydjBNc2NIMDVqZEVQOUhCTE9FUHRkUGdEcnhSUlhOZFJOV0ZadElzUzR2RG52VWxnYndyNUdSdzJCYWY4MjQzVmthYThNZWttQlg2a1hlV3lGRlFaWC1hdzd5LWFPUQ?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [
+        {
+          "domain": "decrypt.co",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2V0WmhPWWM2TzluNDJvVW1Ia0dMVjYxaVhlR2RPYXRiVGVVWVp1aDdDc3FvWnFidS1xOTYzWHpmNXk1RVJaUlRudHJKUlZFNHhzV0JjYWFuNWZfMm1tbUZsMjFxdTdYMTktQ1VuRl9BX3IxTlRSNnlmYUhIVTZZZVBuMEJ1a2NvcjBnTWJpaw?oc=5"
+        },
+        {
+          "domain": "tokenpost.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wTDVRNXY5eUNPbUx5WkJtMWJ2WDlTV21fdzFrTy1PM3hiZFVMYkN3eWdyZGJ2S2wyaWpCOFlVeGZveEJ5VmpZN29aeEc0NG9wVTRUN0M1cjFtVFE?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-3898-119": {
+      "outlets7d": [
+        {
+          "domain": "newrepublic.com",
+          "lean": "left",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDNVQVAwaTgxYUZFLW9YWXdaNHBrbUdHZUJhOE5JdV9ZMjdIMS1hTUh3YW9LTDRLYm9EbkVFWmJtT0hzUkk4SEhIVnBJMHQ1Z1VRS3VVY2M0bkxRak94NnJHQlJTaGlQZE9CcVJvbmthNXN4d2NNM2dYUTN4RXBpQlY1SzhTQ0dOeFE?oc=5"
         }
       ],
       "unratedOutlets7d": [],
@@ -654,6 +718,18 @@
           "firstSeen": "2026-12-26",
           "lastSeen": "2026-12-26",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3NlbUhhMU5NMmR0NWVaX0VKTVVMSGZTRDIxMlV2cFAtZE92TnU1aUlodTQ0T2c5a2FiR2tUcXU4Q0ZQeGZJNlB1Y1RNVHJJREFocDhDak16b2taU0p3M2YwSGt5RDBVSnA2U2RfSC1zX085ZG9KMnIxRWRpc1N6a1pDQjJEZnA1dmFNVWdfZkltMm1BcFBUM2xvc0I2YlJKbWUxSTdmeVZRdThmQ1R1ZDg5aHNIVEI1T2wtNGM2clBWdndjRllVVE1NZU9MZFJ4V0tybHQ4YVZSNTJh?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-5682-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "latintimes.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTIzUXZtb1JxUGFGMUoxYU5rTVhsUmY1ZmpUdnIxc3ZqR3F6cklEWVJ2NWJrbzRUdXVfWWVXRHo2ZWg0Q2p5a1NmZXphNnA2X0IyeGxvdHdGWEY0OEdWb1ZCMHoxX0hlbVBISzBjU1B6ZzI5dTR0QldtLXRWc3JHbmpCQ1FtUDluMkh1TGFn?oc=5"
         }
       ],
       "mostViewed": null
@@ -1021,6 +1097,18 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "agriculture.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaGNfTFAtS2lCaGRfV3pXNjRLR1J0WXBQeV9BZlczcTJQUWlic2tYTFdWTmlIWkxYenZHT2tSTzNTVUFISjlxbGNRdXBtRVlzSmFLWlJZNjkxZ0laa0NRczl0MHNpUV80Q3ZUWXpBWjlUMlNfQUdybjlJZWtvdmllNE16NlNUU1MzekplSkp6YkxEY2gyV3Y1elRHZUY3RlZfaGMtUEJBUVZnUVJ2MERV?oc=5"
+        },
+        {
+          "domain": "dtnpf.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR19VMkhZbU1FZVNkS1p5d3JKZ0lGTFNlSFJWYXMtQU9KUFBaQzVWXzdvYXBZYWZZV2NudWVHMkhGelVXcDZWWktqVVBId0VmZHljdWhTYmxSUVlKUHdoVnc1czRmdDZYa1F3Y0ZjNlNzQW4zR0taYmViSVdaWENGSXNGNWZZN2R1Z3BSVGI0RU1hOWs4Um1lWFlWLXpSMUp5cW1R?oc=5"
+        },
+        {
           "domain": "mahoningmatters.com",
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
@@ -1123,6 +1211,12 @@
           "firstSeen": "2026-12-31",
           "lastSeen": "2026-12-31",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVJUQlpQT2RCVVkwenB1Sy0zaTE0WnRMb1VFQUtEdGpIOXdDamRWZFBfTlBPaFFWcExqdHQ5RlZkNmYzaVk1ZlF6cnpHcHFRQUUtQmw3WVA0OFFfMlNOOUk4QV85R0g1MVlhVVRQNldUenF3a1Z3eXE0Ql9LWm1qUi1pZ1VkTkZGUVR1dnpQWndhRFl6Q194SUd6emxsX3VfWkxkamtISmxvWEt2cUIxVU5R?oc=5"
+        },
+        {
+          "domain": "denverpost.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3ZXN1RocDdVaU4wUDBMdll3TkN1N3VFTGo5UTRLWGhaMFZOcGVVa3NpVTFCaldIMUllZFNzLVhERzV3cVBpeTU1NVBOeXJIUmE0VjVHU2VRZTFYMUU4X3NVV2kzdGpiU25CV25SdDRWT0dlam5wMHpWekRIVTFFV1dZMklNRFFkcnNQSXV3?oc=5"
         },
         {
           "domain": "greeleytribune.com",
@@ -1608,6 +1702,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "legis1.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XVFdwVEhoXzdmcWNmdThCVlhTcV82RkMzU085czhzakppN2tSZzNuNnZhMFhSMkc4NkRIckpPLWtXTGJ0NGpDejd6MlBhWWxldDN0VEI2VEcxdjZXWG1BX3RoU3JBUXhZclctZS1KdTVFbnJudnI3a3Zhdw?oc=5"
+        },
+        {
           "domain": "alreporter.com",
           "firstSeen": "2026-12-30",
           "lastSeen": "2026-12-30",
@@ -1642,6 +1742,13 @@
     },
     "s-4035-119": {
       "outlets7d": [
+        {
+          "domain": "reason.com",
+          "lean": "right",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "url": "https://reason.com/2026/12/31/trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned/"
+        },
         {
           "domain": "thehill.com",
           "lean": "center",
