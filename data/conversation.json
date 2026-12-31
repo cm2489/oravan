@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2026-12-31T02:34:47.661Z",
+    "fetched_at": "2026-12-31T03:09:46.614Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2026-12-31T02:34:47.661Z"
+        "checked_at": "2026-12-31T03:09:46.614Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2026-12-31T02:34:47.661Z"
+        "checked_at": "2026-12-31T03:09:46.614Z"
       },
       "leans": {
         "center": {
@@ -2229,6 +2229,12 @@
       ],
       "unratedOutlets7d": [
         {
+          "domain": "kctv5.com",
+          "firstSeen": "2026-12-30",
+          "lastSeen": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEQzWnVuV0Fvc3lhMFhVMFFVQXg1MS1ueThBNEpaMHJ3QVJ6a1RyOEM4a2dOMkhEc0NJSFZRdlNhb2Z2VHM1S1hDRWplbDN3UVRrOEtJLWcyRnkzanpzbzZWck1zblE0ZlQ3RzhaY2dHaVZLcDVqcDJuZ3VOdS1ZcXhISndEeDhrZjVPQXVLNnXSAaQBQVVfeXFMTk44ZWVTclg3SUVVZ1pRdDh0NnozR202ZkZ2SUtocGFOdWFXaXhTVFpFT3l0T29YTk9ZT2NKQ0RrSnhjRXVKazFpMVJQbXFmODhweDV4Ym9ocUNZZUY3Rjl1bG01dU50YnotY3dlZmlvd3pFVFhfeThxNUh4eFRXemY3bzNmZnhrenBxaHZYNk9COVVRNF9vZXF4WUJBUnFVZUtfTWI?oc=5"
+        },
+        {
           "domain": "news.antiwar.com",
           "firstSeen": "2026-12-31",
           "lastSeen": "2026-12-31",
@@ -2239,12 +2245,6 @@
           "firstSeen": "2026-12-30",
           "lastSeen": "2026-12-30",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaHlzeHhlYi1UUmdyZkkwZ1ZSbEhuYzVKM0ZZcTI5QkUyekpGdEUzMlRUS2d2Tl9yNWM3bllmTXhxcGluSndKYm9NbDBLUUFSdnZ6RU03bWc2amhYM2NiMndUQnRLX0U4UmhDYWg1VU9BanEzWDJsaEh4NGpHS1VLS05pQ3AxZENwd3ROMU5sM0MzVmIya054anJ2QWNWQnVMU1VBajltXzYtUDF5QVhMWG95Tm8zZ2NaOGNN?oc=5"
-        },
-        {
-          "domain": "kctv5.com",
-          "firstSeen": "2026-12-30",
-          "lastSeen": "2026-12-30",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEQzWnVuV0Fvc3lhMFhVMFFVQXg1MS1ueThBNEpaMHJ3QVJ6a1RyOEM4a2dOMkhEc0NJSFZRdlNhb2Z2VHM1S1hDRWplbDN3UVRrOEtJLWcyRnkzanpzbzZWck1zblE0ZlQ3RzhaY2dHaVZLcDVqcDJuZ3VOdS1ZcXhISndEeDhrZjVPQXVLNnXSAaQBQVVfeXFMTk44ZWVTclg3SUVVZ1pRdDh0NnozR202ZkZ2SUtocGFOdWFXaXhTVFpFT3l0T29YTk9ZT2NKQ0RrSnhjRXVKazFpMVJQbXFmODhweDV4Ym9ocUNZZUY3Rjl1bG01dU50YnotY3dlZmlvd3pFVFhfeThxNUh4eFRXemY3bzNmZnhrenBxaHZYNk9COVVRNF9vZXF4WUJBUnFVZUtfTWI?oc=5"
         },
         {
           "domain": "democracynow.org",
