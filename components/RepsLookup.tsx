@@ -200,7 +200,7 @@ export function RepsLookup({ initial, legacy, preview, switchboard, continuation
     <ZipForm autoFocus={autoFocus} formAction={formAction} onSaved={(zip) => void lookup({ zip }, 'replace')} />
   );
   const prompt = (
-    <div className="max-w-xl rounded-control border-[1.5px] border-line-strong bg-paper p-6">
+    <div className="max-w-xl min-w-0 rounded-control border-[1.5px] border-line-strong bg-paper p-6 lg:max-w-none">
       <p className="mb-4 text-lg font-bold">{t('noZip')}</p>
       {/* No autofocus when an erase on this page brought the prompt back:
           the reader's focus stays on the erase's own confirmation. */}
@@ -213,15 +213,23 @@ export function RepsLookup({ initial, legacy, preview, switchboard, continuation
       /* A SAVED ZIP ANSWERS THIS PROMPT ON ITS OWN (owner, Q8 "a",
          2026-09-28): SavedZipLookup reads it in the browser and looks it up.
          `?change=1` is the "Change ZIP code" link's way in, so there the
-         prompt stays put and the saved ZIP only pre-fills it. */
-      <div className="mt-8">
-        {asking ? (
-          prompt
-        ) : (
-          <SavedZipLookup arrival={currentEntry} onLookup={(entry) => lookup(entry, 'replace', true)}>
-            {prompt}
-          </SavedZipLookup>
-        )}
+         prompt stays put and the saved ZIP only pre-fills it.
+         From 64rem (layout pass 2026-11-28, round 4): one three-column
+         grid on the ghost cards' own columns and gap, so the prompt spans
+         the first two cards, the preview's note stands over the third, and
+         the ghosts run all three under them (the preview's own classes,
+         app/[locale]/reps/page.tsx): every edge in the first row is a card
+         edge. DOM order: prompt, note, ghosts, as on a phone. */
+      <div className="mt-8 lg:grid lg:grid-cols-3 lg:gap-x-4">
+        <div className="min-w-0 lg:col-span-2">
+          {asking ? (
+            prompt
+          ) : (
+            <SavedZipLookup arrival={currentEntry} onLookup={(entry) => lookup(entry, 'replace', true)}>
+              {prompt}
+            </SavedZipLookup>
+          )}
+        </div>
         {preview}
       </div>
     );
@@ -301,13 +309,15 @@ export function RepsLookup({ initial, legacy, preview, switchboard, continuation
       {districts.map((d) => {
         const noSenators = d.reps.every((r) => r.type !== 'sen');
         return (
-          <section key={`${d.state}-${d.district}`} className="mt-12" aria-label={`${d.state} ${d.district}`}>
+          <section key={`${d.state}-${d.district}`} className="mt-8" aria-label={`${d.state} ${d.district}`}>
             <h2 className="text-h2 font-extrabold">
               {d.district === 0
                 ? t('atLargeHeading', { state: d.state })
                 : t('districtHeading', { state: d.state, district: d.district })}
             </h2>
             {noSenators && <p className={`mt-4 max-w-read ${NOTE}`}>{t('delegateNote', { state: d.state })}</p>}
+            {/* Three across from 48rem, across the page's full width;
+                one on a phone (as before the layout pass of 2026-11-28). */}
             <div className="mt-4 grid gap-4 md:grid-cols-3">
               {d.reps.map((r) => (
                 <RepCard key={r.bioguide} rep={r} />
