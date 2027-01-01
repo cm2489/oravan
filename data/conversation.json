@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2027-01-01T17:18:34.451Z",
+    "fetched_at": "2027-01-01T21:02:49.064Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2027-01-01T17:18:34.451Z"
+        "checked_at": "2027-01-01T21:02:49.064Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2027-01-01T17:18:34.451Z"
+        "checked_at": "2027-01-01T21:02:49.064Z"
       },
       "leans": {
         "center": {
@@ -745,7 +745,15 @@
       "mostViewed": null
     },
     "hr-5682-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "latimes.com",
+          "lean": "left",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFlLRDhtS2ZvVTBSNXE4akgwZjdMOHBFaW1oaHoyVXRjZnoxMFd1R0x5M3ZzcF9lWkpWNTZrcnZJdEhhemFiOUZBLTRjVlRoc0hfeXhISldXNEJBLVJkZ1RDdFNyS19FNjh6dUh4MHJURkNqTUlzaWR6WVQ0cnZlMHhxZldMOWdtaXNuVlZiZ1hENFIxLXVPUjRmeVZMZXdFMzNrendRWHRHM0pSQ1FNc0VYelROQQ?oc=5"
+        }
+      ],
       "unratedOutlets7d": [
         {
           "domain": "latintimes.com",
@@ -1452,6 +1460,19 @@
       ],
       "mostViewed": null
     },
+    "s-1462-119": {
+      "outlets7d": [
+        {
+          "domain": "pbs.org",
+          "lean": "center",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1hQRzhTUENrd1Y0amxPVjA1RWlBLXZSOExGY1ZBdUFiVXB0ZHV3NGRYVXNRV2pvWnNoRlhlbEJBSTNPX19qU05ZX0ZnVlBUZkh0bksyMFlFU3BFd01xSzYtTWNzNExNdmJrc2pVc0lVS1lsTlYtUnU5WkEwbjA3NnR5U25ETXRmMWNVOFB5MU5nSVB2dVJYbTB2eXVzV1hxU0F1bDhMaDdWbnBjVFp3YjkzNA?oc=5"
+        }
+      ],
+      "unratedOutlets7d": [],
+      "mostViewed": null
+    },
     "s-1744-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
@@ -1570,6 +1591,12 @@
     "s-296-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "coyotegulch.blog",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcmNFcHFBUGt6eFZGRU5kampXNTNudWpxRXJ1dFZ1WXB4V191ZkFkaVBvZ3FrTWJJTkNLS1QzMkRyVnlLTDNNcjhDVGJUc0lWLW51c2c5b25tTllIS1dKOGxQVkdybkJBMDZoRElHbEtwZ251SEp3M1BycTI3MlBFQ3FPWERQaDFEV08tZ1RuelVuTTVvXzB5TWVVMjR6YWYxRzhnc0lwU0lTVGdFeTBRR3ZHNzZ3Z1lUcTBRT3lWWDVENHFLOUpXSGVBN2lhYnp6aVVRUmxoWC05dmhQU1gxcVM0WTc1MUZkVjNtdzVBWk80ak14TGpXYXVaamhYbXRzSVdudDV0RQ?oc=5"
+        },
         {
           "domain": "coloradosun.com",
           "firstSeen": "2026-12-31",
@@ -2013,6 +2040,12 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLVhCd2dsM2V0WDRaSVFnRFdaY3FfWHJ3d0pQUHFNU1FURWo5Y284Y0ZWSGJONmItUkNEdlNQdHk4cjVBWVlURmlmUTBzQzJyNWtMNDVWZHR4X1ZSWVUzeEdfWmhUaExTUG9abTc4Tm5JVFJpTlYyaEZaTjNmMmdwd1Z2VDUxVlZ3VU5BZi1yeHFhNXdiVjdGb3JhUndFNG5pZ3FybWJlMzJSUUtBcmZPaGd0NEpXcC1IUjVHX1lfaHZwcUNvbUwyUWdR?oc=5"
         },
         {
+          "domain": "clashreport.com",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS0xjSTZiLXUyRGszMU5aZDJxSTNYSmJvOTdyVGZkVHZ3VXJSem1MZXRUNnMwaUZHTU91RWZManF3SGh6SDJrUWFVY2h5YVhhNmJRN2hiUXJRd29DU1dTcTd3NjBudEVnV3NLU0FXRnhjWG93NkR2MUZ1ZUdhTzhQZHBWTWN0MVZJVDJua2Y5bUk3T21Sa3JaMklmZXJKWDRhYnlQRHdlOW83ODA5dEJFUnZrTU5zb0ptRTJxT05RYUJiZw?oc=5"
+        },
+        {
           "domain": "floridianpress.com",
           "firstSeen": "2026-12-30",
           "lastSeen": "2026-12-30",
@@ -2149,12 +2182,6 @@
           "firstSeen": "2026-12-27",
           "lastSeen": "2026-12-27",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzYyYWVlUWlwUUc1NW9PSURqcXdsMFd1c3ViMDhUSjRfRW1nNUw2cXBYUEh2akphamIxZXhhNHk0dUZJWGoyTEROU1lQTlhseDdjRWZaY0I4cUdxeG9Bbng3LXFhTXI0eWRiV1laZVpNcXJ5SkFJQllQWHFKM0E4aWVSbGdfS2JadWVHNGYwWQ?oc=5"
-        },
-        {
-          "domain": "indiagazette.com",
-          "firstSeen": "2026-12-27",
-          "lastSeen": "2026-12-27",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTGpBcF9YNndtX3duN08zYjhSSWRfeXVrWmNJajlZa1ctYWwxMGVtNDR0bXFwZXhtWWJJTk9oLTRMNDZZMUowTE9VSl9UeW90N2pTbFZ4bk1OR1hDMXZ6Ti1FSEhCY0RGZEFOcE5oTUt2UW83OEtEOGRKSlR0cjZWMGwtM1ZSbkQwTUVTbFl1M09wVUkxWnZWcU96YS13NW1BYXpz?oc=5"
         }
       ],
       "mostViewed": {
