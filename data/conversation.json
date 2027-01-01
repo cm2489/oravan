@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2027-01-01T21:36:39.880Z",
+    "fetched_at": "2027-01-01T23:31:19.876Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2027-01-01T21:36:39.880Z"
+        "checked_at": "2027-01-01T23:31:19.876Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2027-01-01T21:36:39.880Z"
+        "checked_at": "2027-01-01T23:31:19.876Z"
       },
       "leans": {
         "center": {
@@ -388,6 +388,18 @@
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PdV9RRnY2YTNfRkUzNV9QNWFtRldlb3NiNU5zbFM3WE1Ec3RuUjFLZExmWWVhZzl2SjBwZFM2Q3d4QnZ4SGxBWXRrQnZiY09DZlF2N2E4dVJ0SVlMVVNjYl9vSGxHbmZzalZBY3JZSWliR0trOEpqajBB?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-1834-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "rollcall.com",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://rollcall.com/2027/01/01/house-rules-package-reflects-democrats-priorities-on-oversight-legislation-conduct"
         }
       ],
       "mostViewed": null
@@ -1603,6 +1615,18 @@
           "firstSeen": "2026-12-29",
           "lastSeen": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRm9EZEVhQUd2bG5TVUFzM3F2N1pCSDRGdDFvZVl0QldNcjh6bFN0cTVwUVlCR2dLY0VwRGZPU0otYVRHOVNieEM1MjFzZTYzLWh4R1VPNndZMkVKZlo2RVNoOUk2VWZPdHZfbDd1VTRyNWNyaDM5WHVBdjlvVmROaDZlTS1iM2hybUNTSlNUeU9rdE9DVVlJSVhra2ZUalV2Q0g1SVV3WmRDTlI4cHBXU3VBdnJXeXpiSFhURjRxcERNWjFLMjZKSzZR?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "s-2765-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "facebook.com",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb1BVdFEzcUFPMjJTWl9SSjkxbHZiWGRQcjdxLVBZaDk0akdDdndMS1JBNUZTZnJJbFN3dm5JRXY3RXNwLTAyOW14cGZOak81Z080ZjI1WHJIMU5ELXczYkw1a2JlSlFxak5NYjRNOTBYQVVLakN5NDgzLUZmZG1mTC1JeXREaUN1UE45bEY1UDRsSGhyMEViZy01N2tCc1pUTWtNODkwX0hNWjE0empibGR3SV9OMnZ0WnVVUklSeUctRUZLN0VZY29GcXI4S1V0Slh5RU9tQkRuRzM4SVE?oc=5"
         }
       ],
       "mostViewed": null
