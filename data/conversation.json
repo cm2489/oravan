@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2027-01-01T21:02:49.064Z",
+    "fetched_at": "2027-01-01T21:36:39.880Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2027-01-01T21:02:49.064Z"
+        "checked_at": "2027-01-01T21:36:39.880Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2027-01-01T21:02:49.064Z"
+        "checked_at": "2027-01-01T21:36:39.880Z"
       },
       "leans": {
         "center": {
@@ -454,6 +454,18 @@
         "lastSeen": "2026-12-28",
         "lastWeek": "2026-12-20"
       }
+    },
+    "hr-1913-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "m.economictimes.com",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1RoYnBsX2RUZlRnR2ZyaHMtaC1rNTFmdGpLYXcwR2hacHVmOEF1TWMyTEtRS2hDRW9oNEx3aXVlbENacXoxd0ljSFVlSE5UUE5lVnFvTEJaVW0zR2ZCTVQ3bTZFVEJJMFBoa09EazdCTWJvUWZtdmcyZkVEMzZXRmhsX2JtRFhFdHlPbHVBRVd6R0tHd1czcHZFUENfa0RLMHVnXzlzb2tHLWtYRHFyMGxQZjRPbnNIYnFUempYVk81THN1cFJ1UlpfVWFaRE9ucGfSAdcBQVVfeXFMT0stTFpUcy1EalZXN2pPd0hfc1FNZlhHdWp0Sks2aEcxUDFzV2tyVUFaUDlTMlh0OEpiS05BTjBiWGRCdERsTThsaW4yRlRXWC1oOHF4TkRkeVdCYlZwVFlVanNTOUpVZGVqT0FzQjl0TV9zU3RmeExXaV9xN2JyMnV3cHphbWNXbUV3YWdtNUFzLVhnbmhFcTlaOVFPUXRUNHZ2VW5qbUhFMkVObGFvN1N4OV9TbmVJQnREWmstY1ZiRWRRWGQ3RzV4S3UtSE5vc3RjclZYdnc?oc=5"
+        }
+      ],
+      "mostViewed": null
     },
     "hr-2137-119": {
       "outlets7d": [],
@@ -1470,7 +1482,14 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1hQRzhTUENrd1Y0amxPVjA1RWlBLXZSOExGY1ZBdUFiVXB0ZHV3NGRYVXNRV2pvWnNoRlhlbEJBSTNPX19qU05ZX0ZnVlBUZkh0bksyMFlFU3BFd01xSzYtTWNzNExNdmJrc2pVc0lVS1lsTlYtUnU5WkEwbjA3NnR5U25ETXRmMWNVOFB5MU5nSVB2dVJYbTB2eXVzV1hxU0F1bDhMaDdWbnBjVFp3YjkzNA?oc=5"
         }
       ],
-      "unratedOutlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "whec.com",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWhmRGtMNEVHbXdVVlJiWWRZZGpMQVJPZDFKZnNObV91X2huT1piQTZvdTllTXhRamwxdjNGOUhtY1VtbXM2bW9iS21YZlpPbzZvbC0tTW1pbENLdEY1cWZCdjgtTXphU2l1cmN6ZC1BTzNyRHU0UWN6T24xMFZERUZXYi1SamNFclJyOUZyWjNnQU5tMHhyTlhrSlZBRjVqZmlTZmh6NzgwSmd2SVlwcA?oc=5"
+        }
+      ],
       "mostViewed": null
     },
     "s-1744-119": {
