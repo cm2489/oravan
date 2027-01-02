@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schema": "floor-signals/v1",
-    "fetched_at": "2027-01-02T02:58:32.036Z",
+    "fetched_at": "2027-01-02T13:32:04.841Z",
     "sources": {
       "daily-digest": {
         "status": "error",
         "detail": "no Formatted Text URL in the Daily Digest section of 2026-12-28; fallback: no \"Next Meeting of the SENATE\" granule in CREC-2026-12-28",
-        "checked_at": "2027-01-02T02:58:32.036Z",
+        "checked_at": "2027-01-02T13:32:04.841Z",
         "url": null,
         "published": null,
         "covers": null,
@@ -16,7 +16,7 @@
       "billsthisweek": {
         "status": "ok",
         "detail": "6 scheduled measure(s)",
-        "checked_at": "2027-01-02T02:58:32.036Z",
+        "checked_at": "2027-01-02T13:32:04.841Z",
         "url": "https://docs.house.gov/billsthisweek/20261228/20261228.xml",
         "published": "2026-12-28",
         "covers": "2026-12-28",
@@ -51,7 +51,7 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2027-01-02T02:58:32.036Z",
+      "fetched_at": "2027-01-02T13:32:04.841Z",
       "first_seen": "2027-01-01T23:31:11.886Z",
       "stale": false
     },
@@ -70,7 +70,7 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2027-01-02T02:58:32.036Z",
+      "fetched_at": "2027-01-02T13:32:04.841Z",
       "first_seen": "2027-01-01T23:31:11.886Z",
       "stale": false
     },
@@ -89,7 +89,7 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2027-01-02T02:58:32.036Z",
+      "fetched_at": "2027-01-02T13:32:04.841Z",
       "first_seen": "2027-01-01T23:31:11.886Z",
       "stale": false
     },
@@ -108,7 +108,7 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2027-01-02T02:58:32.036Z",
+      "fetched_at": "2027-01-02T13:32:04.841Z",
       "first_seen": "2027-01-01T23:31:11.886Z",
       "stale": false
     },
@@ -127,7 +127,7 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2027-01-02T02:58:32.036Z",
+      "fetched_at": "2027-01-02T13:32:04.841Z",
       "first_seen": "2027-01-01T23:31:11.886Z",
       "stale": false
     },
@@ -146,7 +146,7 @@
         "track": "rule",
         "certainty": "consideration"
       },
-      "fetched_at": "2027-01-02T02:58:32.036Z",
+      "fetched_at": "2027-01-02T13:32:04.841Z",
       "first_seen": "2027-01-01T23:31:11.886Z",
       "stale": false
     }
