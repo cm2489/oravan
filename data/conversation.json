@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "conversation/v2",
-    "fetched_at": "2027-01-02T02:58:36.503Z",
+    "fetched_at": "2027-01-02T05:57:50.188Z",
     "window_days": 7,
     "links_since": "2026-09-26",
     "bias_table": "97:91cd1536",
@@ -10,14 +10,14 @@
         "status": "ok",
         "feeds_total": 11,
         "feeds_silent": 0,
-        "checked_at": "2027-01-02T02:58:36.503Z"
+        "checked_at": "2027-01-02T05:57:50.188Z"
       },
       "most_viewed": {
         "status": "ok",
         "week": "2026-12-27",
         "week_label": "Most-Viewed Bills - Week of December 27, 2026",
         "entries": 10,
-        "checked_at": "2027-01-02T02:58:36.503Z"
+        "checked_at": "2027-01-02T05:57:50.188Z"
       },
       "leans": {
         "center": {
@@ -537,6 +537,18 @@
           "firstSeen": "2026-12-28",
           "lastSeen": "2026-12-28",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHI4STJISHM2RkN5aURXTWZpS2hwWDdCWFJVRmpOblF3N3F1dlozUHFQSi1QOWNya2N4Mmd6TWtCWFZ2OGIwQ3RoWl91bXJWQVV4U2NUMkN4N09naTBvdzJJbkZRYV9ETk8tMTlKd2h5S3NEUVVCYU5VSzh4a0pua2NDVEN0S0lJTjdHcWxxdzc5RjExQnVoaGtoUGd4RHlCdFh2S1B4aGtPWDBQZGo2VndHSTFLSk9u?oc=5"
+        }
+      ],
+      "mostViewed": null
+    },
+    "hr-3382-119": {
+      "outlets7d": [],
+      "unratedOutlets7d": [
+        {
+          "domain": "local3news.com",
+          "firstSeen": "2027-01-02",
+          "lastSeen": "2027-01-02",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbnF6X2UzZVcxV0JURzFWeWN0SkZhM0RQWVZZcWFyYXRsQjlYZWJ6YjNtWG5jaFBLSmJrV1VpcEh3YU1IWkxhQ0R2dzBxM3ZUMnl0WTBNdWRBNThybjJ0eE1vbzR6Nk43S0ZWSnh6Q0NtZFY3RXNoQjJDUHRLMk1XenJ5cEdKeTVwY2xNeDNhdlZWMTFscnQ2M055RTZjWU1reFZxTHBWWTN2WEwzd1BFRGhMemRKU2NjTlViYXhjRmdQdG9qV0xfOXJIZnZMSUlhZWZhSnM0R1l6aEYydFdSSG4tMGRkeHdQd0tHSEsxY3lUbUg1VTJxclYzYTlHUWNvVDFF?oc=5"
         }
       ],
       "mostViewed": null
@@ -1404,6 +1416,12 @@
       "outlets7d": [],
       "unratedOutlets7d": [
         {
+          "domain": "denver7.com",
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2027-01-02",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbDZTZ2k4dTQ2TnVfQ0RTNW5naEZGV0VPNlp0WGt5S1U5SEFqMDgySnluUFdlSWp1Y1RTUDF6NnYyaFpxNDVWOUd4azk1ejc3WkNXTVpJVTZXRFZHZkItXzIxZmY1VkVZQllOWmRhUGpMYVg3Q2F0M3p5N1pLczdkZnRpck8yQnRWM0RpdmgxZ0E2Vm9fMTNPQkYweGZ6d3BVOFRkb0d1V0FZMi1RcTFYR19HUUlYelp4VEpXbWhKZXRZLWZFQVVad3NXZlFaeHZB?oc=5"
+        },
+        {
           "domain": "coyotegulch.blog",
           "firstSeen": "2027-01-01",
           "lastSeen": "2027-01-01",
@@ -1414,12 +1432,6 @@
           "firstSeen": "2026-12-31",
           "lastSeen": "2026-12-31",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1BoLThUX0hIQTMzbnpfOXh3NnZQLWh2eThUUjF3eHNiVXFaT2dMek5wYkpyTUgwM2l1dXZCVUxUcnNoZUMxR3ZPd05wRzhfVDJ4Zllxc2hPdDF5a1pScTNiNngxR0s4WF9CNVpTNXJEMmRNQlBmM2ROZWVheUVXTlBTSQ?oc=5"
-        },
-        {
-          "domain": "denver7.com",
-          "firstSeen": "2026-12-31",
-          "lastSeen": "2026-12-31",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQckR5N3hLbldsRWhsbXVfMTRkVWxkRjJ4U1h4dVN1YTZCS0pjSElrSTQ5NnVtanAtbzVEdmh1MzViQjZmdUFrLWVPTUxiaFdIN3JPbk55aV9Oa3k5ajNGT3hZR0FuN2I0M2xuT2wzUVlTdkhXV21WR2xKWXB0TW5oQTVBa29BVS02dVZUQjRrbjlyQTI5MDhZa1BRV3lUSW1hWS0zUzZrU2dZVW02aW5rTGdyWHZkMThoVGxkQzZSM3k?oc=5"
         }
       ],
       "mostViewed": null
@@ -1568,7 +1580,15 @@
       "mostViewed": null
     },
     "s-4189-119": {
-      "outlets7d": [],
+      "outlets7d": [
+        {
+          "domain": "axios.com",
+          "lean": "center",
+          "firstSeen": "2027-01-02",
+          "lastSeen": "2027-01-02",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWVLdTU0aE9fcTYzWkhRMEJYM2JmMHdtYTVEOHZVN3RhN2hvVWNMcW5CbFJrQmxYQ0VmRlFEQWI4ZmdhMS1MMDFHT09INVNacXE5RkxtbUw1X3I5bkNaWEFWeExfQWk5YkVLNHFjY1FYbUxBS21wajNSUXlzVXQyaUdRUWVWT1pI?oc=5"
+        }
+      ],
       "unratedOutlets7d": [
         {
           "domain": "washingtonsun.com",
@@ -1594,6 +1614,12 @@
     "s-4668-119": {
       "outlets7d": [],
       "unratedOutlets7d": [
+        {
+          "domain": "hottytoddy.com",
+          "firstSeen": "2027-01-02",
+          "lastSeen": "2027-01-02",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW5vbkxteW5jZGI2Z2lzQUxrVi1XNTBOd0FDUkVTRnpvdEN5ZlF6MHVNZzZUc0JrdXhMdGc0Y21RVWFraUc0U2RpcUgzOUhlZDFpZnFrY0F0UG5GcXpWTDdkUG9UUXpnSHJYbXNpQThwRmx3bEpmdThNeWF1SDhOUmwwUGxjSGhxUjV1Y3dyOGxFN295ZmEtcXQxbUFWcC0zc3E4UExFQWRfQm1B?oc=5"
+        },
         {
           "domain": "post-gazette.com",
           "firstSeen": "2026-12-31",
@@ -2149,6 +2175,12 @@
           "firstSeen": "2027-01-02",
           "lastSeen": "2027-01-02",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNk1uRnBkellpaWpscHgtMEo0RE5HZlUxeDJ1bmk3OGlqbXRZOVBaMWJGUFhZdURTcUJxVzB6OWJoRGlqSjRrdmF2eG5GNTExY3dqLUlLLU1iN1VDSVdxUldDWjZ2Q2pEakRmR0RZeVA2ZlMyRWlsWVU5cklfbUZVU01HUmszTUdGdFBFM19n?oc=5"
+        },
+        {
+          "domain": "lawcommentary.com",
+          "firstSeen": "2027-01-02",
+          "lastSeen": "2027-01-02",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81UjlxRFVQU0FEbHA3SFRJcjg4Wk0wckVfcmZBLXRkQk9vb2d5TXVDLUt1Z0h1Sk52Z09hby05VXBfMnBVMk8yVXVmY01ZcF8yZm05eXA1cENkUjA0Sm52MjJvWHRlaWlyRk1tX19TeW5YUFRJSElTS25yMA?oc=5"
         },
         {
           "domain": "legis1.com",
